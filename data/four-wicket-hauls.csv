@@ -1,0 +1,258 @@
+player,player_slug,wickets,runs_conceded,balls,dot_balls,team,opponent,won,date,match_slug
+Glenn McGrath,glenn-mcgrath,4,29,24,10,Delhi Capitals,Royal Challengers Bengaluru,true,2008-04-30,dc-vs-rcb-2008-04-30
+Sohail Tanvir,sohail-tanvir,6,14,24,17,Rajasthan Royals,Chennai Super Kings,true,2008-05-04,csk-vs-rr-2008-05-04
+Lakshmipathy Balaji,lakshmipathy-balaji,5,24,24,13,Chennai Super Kings,Punjab Kings,true,2008-05-10,csk-vs-pbks-2008-05-10
+Shoaib Akhtar,shoaib-akhtar,4,11,18,12,Kolkata Knight Riders,Delhi Capitals,true,2008-05-13,dc-vs-kkr-2008-05-13
+Amit Mishra,amit-mishra,5,17,24,11,Delhi Capitals,Deccan Chargers,true,2008-05-15,dc-vs-deccan-2008-05-15
+Makhaya Ntini,makhaya-ntini,4,21,24,17,Chennai Super Kings,Kolkata Knight Riders,true,2008-05-18,csk-vs-kkr-2008-05-18
+Albie Morkel,albie-morkel,4,32,24,8,Chennai Super Kings,Royal Challengers Bengaluru,false,2008-05-21,csk-vs-rcb-2008-05-21
+Yo Mahesh,yo-mahesh,4,36,24,11,Delhi Capitals,Mumbai Indians,true,2008-05-24,dc-vs-mi-2008-05-24
+Umar Gul,umar-gul,4,23,24,14,Kolkata Knight Riders,Punjab Kings,true,2008-05-25,kkr-vs-pbks-2008-05-25
+Sohail Tanvir,sohail-tanvir,4,14,24,15,Rajasthan Royals,Mumbai Indians,true,2008-05-26,mi-vs-rr-2008-05-26
+Dilhara Fernando,dilhara-fernando,4,18,24,16,Mumbai Indians,Royal Challengers Bengaluru,true,2008-05-28,mi-vs-rcb-2008-05-28
+Anil Kumble,anil-kumble,5,5,19,14,Royal Challengers Bengaluru,Rajasthan Royals,true,2009-04-18,rcb-vs-rr-2009-04-18
+RP Singh,rp-singh,4,22,22,14,Deccan Chargers,Kolkata Knight Riders,true,2009-04-19,deccan-vs-kkr-2009-04-19
+Yusuf Abdulla,yusuf-abdulla,4,31,24,11,Punjab Kings,Royal Challengers Bengaluru,true,2009-04-24,pbks-vs-rcb-2009-04-24
+Lakshmipathy Balaji,lakshmipathy-balaji,4,21,21,9,Chennai Super Kings,Rajasthan Royals,true,2009-04-30,csk-vs-rr-2009-04-30
+Yusuf Abdulla,yusuf-abdulla,4,36,24,13,Punjab Kings,Royal Challengers Bengaluru,false,2009-05-01,pbks-vs-rcb-2009-05-01
+Shadab Jakati,shadab-jakati,4,24,24,12,Chennai Super Kings,Delhi Capitals,true,2009-05-02,csk-vs-dc-2009-05-02
+Shadab Jakati,shadab-jakati,4,22,24,10,Chennai Super Kings,Deccan Chargers,true,2009-05-04,csk-vs-deccan-2009-05-04
+Rohit Sharma,rohit-sharma,4,6,12,6,Deccan Chargers,Mumbai Indians,true,2009-05-06,deccan-vs-mi-2009-05-06
+Amit Singh,amit-singh,4,19,24,14,Rajasthan Royals,Royal Challengers Bengaluru,true,2009-05-07,rcb-vs-rr-2009-05-07
+Rajat Bhatia,rajat-bhatia,4,15,16,6,Delhi Capitals,Deccan Chargers,true,2009-05-13,dc-vs-deccan-2009-05-13
+Harbhajan Singh,harbhajan-singh,4,17,24,12,Mumbai Indians,Delhi Capitals,false,2009-05-21,dc-vs-mi-2009-05-21
+Anil Kumble,anil-kumble,4,16,24,14,Royal Challengers Bengaluru,Deccan Chargers,false,2009-05-24,deccan-vs-rcb-2009-05-24
+Angelo Mathews,angelo-mathews,4,19,24,11,Kolkata Knight Riders,Royal Challengers Bengaluru,true,2010-03-14,kkr-vs-rcb-2010-03-14
+Vinay Kumar,vinay-kumar,4,40,24,10,Royal Challengers Bengaluru,Chennai Super Kings,true,2010-03-23,csk-vs-rcb-2010-03-23
+Lasith Malinga,lasith-malinga,4,22,24,12,Mumbai Indians,Punjab Kings,true,2010-03-30,mi-vs-pbks-2010-03-30
+Shane Warne,shane-warne,4,21,24,13,Rajasthan Royals,Deccan Chargers,true,2010-04-05,deccan-vs-rr-2010-04-05
+Doug Bollinger,doug-bollinger,4,13,24,18,Chennai Super Kings,Deccan Chargers,true,2010-04-22,csk-vs-deccan-2010-04-22
+Anil Kumble,anil-kumble,4,16,21,13,Royal Challengers Bengaluru,Deccan Chargers,true,2010-04-24,deccan-vs-rcb-2010-04-24
+Lasith Malinga,lasith-malinga,5,13,22,16,Mumbai Indians,Delhi Capitals,true,2011-04-10,dc-vs-mi-2011-04-10
+Paul Valthaty,paul-valthaty,4,29,24,9,Punjab Kings,Deccan Chargers,true,2011-04-16,deccan-vs-pbks-2011-04-16
+Yuvraj Singh,yuvraj-singh,4,29,24,12,Pune Warriors,Delhi Capitals,false,2011-04-17,dc-vs-pwi-2011-04-17
+Harbhajan Singh,harbhajan-singh,5,18,24,10,Mumbai Indians,Chennai Super Kings,true,2011-04-22,csk-vs-mi-2011-04-22
+Ishant Sharma,ishant-sharma,5,12,18,13,Deccan Chargers,Kochi Tuskers Kerala,true,2011-04-27,deccan-vs-kochi-2011-04-27
+Sreenath Aravind,sreenath-aravind,4,14,24,14,Royal Challengers Bengaluru,Punjab Kings,true,2011-05-06,pbks-vs-rcb-2011-05-06
+Mitchell Marsh,mitchell-marsh,4,25,24,8,Pune Warriors,Deccan Chargers,true,2011-05-10,deccan-vs-pwi-2011-05-10
+Munaf Patel,munaf-patel,5,21,24,14,Mumbai Indians,Punjab Kings,false,2011-05-10,mi-vs-pbks-2011-05-10
+Bhargav Bhatt,bhargav-bhatt,4,22,17,9,Punjab Kings,Mumbai Indians,true,2011-05-10,mi-vs-pbks-2011-05-10
+RP Singh,rp-singh,4,25,24,17,Kochi Tuskers Kerala,Punjab Kings,false,2011-05-13,kochi-vs-pbks-2011-05-13
+Brad Hodge,brad-hodge,4,13,24,16,Kochi Tuskers Kerala,Rajasthan Royals,true,2011-05-15,kochi-vs-rr-2011-05-15
+Piyush Chawla,piyush-chawla,4,17,24,16,Punjab Kings,Royal Challengers Bengaluru,true,2011-05-17,pbks-vs-rcb-2011-05-17
+Amit Mishra,amit-mishra,4,9,24,17,Deccan Chargers,Punjab Kings,true,2011-05-21,deccan-vs-pbks-2011-05-21
+Ashok Dinda,ashok-dinda,4,18,24,15,Pune Warriors,Mumbai Indians,true,2012-04-06,mi-vs-pwi-2012-04-06
+Kevon Cooper,kevon-cooper,4,26,24,13,Rajasthan Royals,Punjab Kings,true,2012-04-06,pbks-vs-rr-2012-04-06
+Ravindra Jadeja,ravindra-jadeja,5,16,24,17,Chennai Super Kings,Deccan Chargers,true,2012-04-07,csk-vs-deccan-2012-04-07
+Munaf Patel,munaf-patel,4,20,24,13,Mumbai Indians,Deccan Chargers,true,2012-04-09,deccan-vs-mi-2012-04-09
+Lakshmipathy Balaji,lakshmipathy-balaji,4,18,24,14,Kolkata Knight Riders,Royal Challengers Bengaluru,true,2012-04-10,kkr-vs-rcb-2012-04-10
+Kieron Pollard,kieron-pollard,4,44,24,8,Mumbai Indians,Rajasthan Royals,true,2012-04-11,mi-vs-rr-2012-04-11
+Munaf Patel,munaf-patel,4,28,22,11,Mumbai Indians,Rajasthan Royals,true,2012-04-11,mi-vs-rr-2012-04-11
+Dimitri Mascarenhas,dimitri-mascarenhas,5,25,24,11,Punjab Kings,Pune Warriors,true,2012-04-12,pbks-vs-pwi-2012-04-12
+Sunil Narine,sunil-narine,5,19,24,14,Kolkata Knight Riders,Punjab Kings,false,2012-04-15,kkr-vs-pbks-2012-04-15
+Siddharth Trivedi,siddharth-trivedi,4,25,24,8,Rajasthan Royals,Royal Challengers Bengaluru,true,2012-04-15,rcb-vs-rr-2012-04-15
+Parvinder Awana,parvinder-awana,4,34,24,14,Punjab Kings,Royal Challengers Bengaluru,false,2012-04-20,pbks-vs-rcb-2012-04-20
+KP Appanna,kp-appanna,4,19,24,14,Royal Challengers Bengaluru,Rajasthan Royals,true,2012-04-23,rcb-vs-rr-2012-04-23
+Lasith Malinga,lasith-malinga,4,16,22,12,Mumbai Indians,Deccan Chargers,true,2012-04-29,deccan-vs-mi-2012-04-29
+Pawan Negi,pawan-negi,4,18,24,13,Delhi Capitals,Rajasthan Royals,true,2012-05-01,dc-vs-rr-2012-05-01
+Ryan Harris,ryan-harris,4,34,24,11,Punjab Kings,Rajasthan Royals,false,2012-05-05,pbks-vs-rr-2012-05-05
+Ajit Chandila,ajit-chandila,4,13,24,15,Rajasthan Royals,Pune Warriors,true,2012-05-13,pwi-vs-rr-2012-05-13
+Sunil Narine,sunil-narine,4,15,19,12,Kolkata Knight Riders,Mumbai Indians,true,2012-05-16,kkr-vs-mi-2012-05-16
+Morne Morkel,morne-morkel,4,20,24,16,Delhi Capitals,Punjab Kings,true,2012-05-19,dc-vs-pbks-2012-05-19
+Sunil Narine,sunil-narine,4,13,24,14,Kolkata Knight Riders,Delhi Capitals,true,2013-04-03,dc-vs-kkr-2013-04-03
+Umesh Yadav,umesh-yadav,4,24,24,11,Delhi Capitals,Rajasthan Royals,false,2013-04-06,dc-vs-rr-2013-04-06
+Amit Mishra,amit-mishra,4,19,24,10,Sunrisers Hyderabad,Pune Warriors,true,2013-04-17,pwi-vs-srh-2013-04-17
+James Faulkner,james-faulkner,5,20,24,13,Rajasthan Royals,Sunrisers Hyderabad,true,2013-04-27,rr-vs-srh-2013-04-27
+Jaydev Unadkat,jaydev-unadkat,5,25,24,13,Royal Challengers Bengaluru,Delhi Capitals,true,2013-05-10,dc-vs-rcb-2013-05-10
+Darren Sammy,darren-sammy,4,22,24,12,Sunrisers Hyderabad,Punjab Kings,true,2013-05-11,pbks-vs-srh-2013-05-11
+Sunil Narine,sunil-narine,4,22,24,11,Kolkata Knight Riders,Royal Challengers Bengaluru,true,2013-05-12,kkr-vs-rcb-2013-05-12
+James Faulkner,james-faulkner,5,16,24,14,Rajasthan Royals,Sunrisers Hyderabad,false,2013-05-17,rr-vs-srh-2013-05-17
+Zaheer Khan,zaheer-khan,4,17,12,7,Royal Challengers Bengaluru,Chennai Super Kings,true,2013-05-18,csk-vs-rcb-2013-05-18
+Dwayne Bravo,dwayne-bravo,4,42,24,9,Chennai Super Kings,Mumbai Indians,false,2013-05-26,csk-vs-mi-2013-05-26
+Lasith Malinga,lasith-malinga,4,23,24,11,Mumbai Indians,Kolkata Knight Riders,false,2014-04-16,kkr-vs-mi-2014-04-16
+Sunil Narine,sunil-narine,4,20,24,14,Kolkata Knight Riders,Mumbai Indians,true,2014-04-16,kkr-vs-mi-2014-04-16
+Lakshmipathy Balaji,lakshmipathy-balaji,4,13,24,13,Punjab Kings,Sunrisers Hyderabad,true,2014-04-22,pbks-vs-srh-2014-04-22
+Ravindra Jadeja,ravindra-jadeja,4,33,24,9,Chennai Super Kings,Rajasthan Royals,true,2014-04-23,csk-vs-rr-2014-04-23
+Mohit Sharma,mohit-sharma,4,14,24,14,Chennai Super Kings,Mumbai Indians,true,2014-04-25,csk-vs-mi-2014-04-25
+Pravin Tambe,pravin-tambe,4,20,24,14,Rajasthan Royals,Royal Challengers Bengaluru,true,2014-04-26,rcb-vs-rr-2014-04-26
+Ravindra Jadeja,ravindra-jadeja,4,12,24,14,Chennai Super Kings,Kolkata Knight Riders,true,2014-05-02,csk-vs-kkr-2014-05-02
+Bhuvneshwar Kumar,bhuvneshwar-kumar,4,14,24,17,Sunrisers Hyderabad,Rajasthan Royals,true,2014-05-08,rr-vs-srh-2014-05-08
+Yuvraj Singh,yuvraj-singh,4,35,24,6,Royal Challengers Bengaluru,Rajasthan Royals,false,2014-05-11,rcb-vs-rr-2014-05-11
+Sunil Narine,sunil-narine,4,20,24,10,Kolkata Knight Riders,Royal Challengers Bengaluru,true,2014-05-22,kkr-vs-rcb-2014-05-22
+Karn Sharma,karn-sharma,4,38,24,10,Sunrisers Hyderabad,Kolkata Knight Riders,false,2014-05-24,kkr-vs-srh-2014-05-24
+Karanveer Singh,karanveer-singh,4,54,24,9,Punjab Kings,Kolkata Knight Riders,false,2014-06-01,kkr-vs-pbks-2014-06-01
+Imran Tahir,imran-tahir,4,28,24,10,Delhi Capitals,Rajasthan Royals,false,2015-04-12,dc-vs-rr-2015-04-12
+JP Duminy,jp-duminy,4,17,18,7,Delhi Capitals,Sunrisers Hyderabad,true,2015-04-18,dc-vs-srh-2015-04-18
+Sandeep Sharma,sandeep-sharma,4,25,24,15,Punjab Kings,Kolkata Knight Riders,false,2015-04-18,kkr-vs-pbks-2015-04-18
+David Wiese,david-wiese,4,33,24,10,Royal Challengers Bengaluru,Mumbai Indians,false,2015-04-19,mi-vs-rcb-2015-04-19
+Ashish Nehra,ashish-nehra,4,10,24,15,Chennai Super Kings,Royal Challengers Bengaluru,true,2015-04-22,csk-vs-rcb-2015-04-22
+Lasith Malinga,lasith-malinga,4,23,24,14,Mumbai Indians,Sunrisers Hyderabad,true,2015-04-25,mi-vs-srh-2015-04-25
+Brad Hogg,brad-hogg,4,29,24,14,Kolkata Knight Riders,Chennai Super Kings,true,2015-04-30,csk-vs-kkr-2015-04-30
+Nathan Coulter-Nile,nathan-coulter-nile,4,20,24,14,Delhi Capitals,Punjab Kings,true,2015-05-01,dc-vs-pbks-2015-05-01
+Sreenath Aravind,sreenath-aravind,4,27,24,14,Royal Challengers Bengaluru,Punjab Kings,true,2015-05-06,pbks-vs-rcb-2015-05-06
+Mitchell Starc,mitchell-starc,4,15,24,15,Royal Challengers Bengaluru,Punjab Kings,true,2015-05-06,pbks-vs-rcb-2015-05-06
+Piyush Chawla,piyush-chawla,4,32,24,8,Kolkata Knight Riders,Delhi Capitals,true,2015-05-07,dc-vs-kkr-2015-05-07
+Sunil Narine,sunil-narine,4,19,24,13,Kolkata Knight Riders,Punjab Kings,true,2015-05-09,kkr-vs-pbks-2015-05-09
+Ravindra Jadeja,ravindra-jadeja,4,11,24,13,Chennai Super Kings,Rajasthan Royals,true,2015-05-10,csk-vs-rr-2015-05-10
+Chris Morris,chris-morris,4,23,24,11,Rajasthan Royals,Kolkata Knight Riders,true,2015-05-16,kkr-vs-rr-2015-05-16
+Dwayne Bravo,dwayne-bravo,4,22,24,9,Gujarat Lions,Punjab Kings,true,2016-04-11,gl-vs-pbks-2016-04-11
+Amit Mishra,amit-mishra,4,11,18,13,Delhi Capitals,Punjab Kings,true,2016-04-15,dc-vs-pbks-2016-04-15
+Mitchell McClenaghan,mitchell-mcclenaghan,4,21,24,13,Mumbai Indians,Gujarat Lions,false,2016-04-16,gl-vs-mi-2016-04-16
+Bhuvneshwar Kumar,bhuvneshwar-kumar,4,29,24,11,Sunrisers Hyderabad,Gujarat Lions,true,2016-04-21,gl-vs-srh-2016-04-21
+Axar Patel,axar-patel,4,21,24,12,Punjab Kings,Gujarat Lions,true,2016-05-01,gl-vs-pbks-2016-05-01
+Andre Russell,andre-russell,4,20,24,15,Kolkata Knight Riders,Punjab Kings,true,2016-05-04,kkr-vs-pbks-2016-05-04
+Adam Zampa,adam-zampa,6,19,24,11,Rising Pune Supergiant,Sunrisers Hyderabad,false,2016-05-10,rps-vs-srh-2016-05-10
+Marcus Stoinis,marcus-stoinis,4,15,24,13,Punjab Kings,Mumbai Indians,true,2016-05-13,mi-vs-pbks-2016-05-13
+Chris Jordan,chris-jordan,4,11,18,10,Royal Challengers Bengaluru,Gujarat Lions,true,2016-05-14,gl-vs-rcb-2016-05-14
+Yuzvendra Chahal,yuzvendra-chahal,4,25,18,8,Royal Challengers Bengaluru,Punjab Kings,true,2016-05-18,pbks-vs-rcb-2016-05-18
+Dwayne Smith,dwayne-smith,4,8,24,18,Gujarat Lions,Kolkata Knight Riders,true,2016-05-19,gl-vs-kkr-2016-05-19
+Ravichandran Ashwin,ravichandran-ashwin,4,34,24,8,Rising Pune Supergiant,Punjab Kings,true,2016-05-21,pbks-vs-rps-2016-05-21
+Shane Watson,shane-watson,4,29,24,13,Royal Challengers Bengaluru,Gujarat Lions,true,2016-05-24,gl-vs-rcb-2016-05-24
+Dhawal Kulkarni,dhawal-kulkarni,4,14,24,14,Gujarat Lions,Royal Challengers Bengaluru,false,2016-05-24,gl-vs-rcb-2016-05-24
+Umesh Yadav,umesh-yadav,4,33,24,11,Kolkata Knight Riders,Punjab Kings,true,2017-04-13,kkr-vs-pbks-2017-04-13
+Samuel Badree,samuel-badree,4,9,24,17,Royal Challengers Bengaluru,Mumbai Indians,false,2017-04-14,mi-vs-rcb-2017-04-14
+Andrew Tye,andrew-tye,5,17,24,11,Gujarat Lions,Rising Pune Supergiant,true,2017-04-14,gl-vs-rps-2017-04-14
+Bhuvneshwar Kumar,bhuvneshwar-kumar,5,19,24,15,Sunrisers Hyderabad,Punjab Kings,true,2017-04-17,pbks-vs-srh-2017-04-17
+Chris Morris,chris-morris,4,26,24,10,Delhi Capitals,Sunrisers Hyderabad,false,2017-04-19,dc-vs-srh-2017-04-19
+Sandeep Sharma,sandeep-sharma,4,20,24,14,Punjab Kings,Delhi Capitals,true,2017-04-30,dc-vs-pbks-2017-04-30
+Siddarth Kaul,siddarth-kaul,4,29,24,9,Sunrisers Hyderabad,Rising Pune Supergiant,false,2017-05-06,rps-vs-srh-2017-05-06
+Jaydev Unadkat,jaydev-unadkat,5,30,24,12,Rising Pune Supergiant,Sunrisers Hyderabad,true,2017-05-06,rps-vs-srh-2017-05-06
+Mohammed Siraj,mohammed-siraj,4,32,24,10,Sunrisers Hyderabad,Gujarat Lions,true,2017-05-13,gl-vs-srh-2017-05-13
+Karn Sharma,karn-sharma,4,16,24,12,Mumbai Indians,Kolkata Knight Riders,true,2017-05-19,kkr-vs-mi-2017-05-19
+Mayank Markande,mayank-markande,4,23,24,11,Mumbai Indians,Sunrisers Hyderabad,false,2018-04-12,mi-vs-srh-2018-04-12
+Ankit Rajpoot,ankit-rajpoot,5,14,24,17,Punjab Kings,Sunrisers Hyderabad,false,2018-04-26,pbks-vs-srh-2018-04-26
+Andrew Tye,andrew-tye,4,34,24,7,Punjab Kings,Rajasthan Royals,false,2018-05-08,pbks-vs-rr-2018-05-08
+Andrew Tye,andrew-tye,4,41,24,7,Punjab Kings,Kolkata Knight Riders,false,2018-05-12,kkr-vs-pbks-2018-05-12
+Kuldeep Yadav,kuldeep-yadav,4,20,24,8,Kolkata Knight Riders,Rajasthan Royals,true,2018-05-15,kkr-vs-rr-2018-05-15
+Andrew Tye,andrew-tye,4,16,24,15,Punjab Kings,Mumbai Indians,false,2018-05-16,mi-vs-pbks-2018-05-16
+Shreyas Gopal,shreyas-gopal,4,16,24,10,Rajasthan Royals,Royal Challengers Bengaluru,true,2018-05-19,rcb-vs-rr-2018-05-19
+Prasidh Krishna,prasidh-krishna,4,30,24,10,Kolkata Knight Riders,Sunrisers Hyderabad,true,2018-05-19,kkr-vs-srh-2018-05-19
+Lungi Ngidi,lungi-ngidi,4,10,24,16,Chennai Super Kings,Punjab Kings,true,2018-05-20,csk-vs-pbks-2018-05-20
+Yuzvendra Chahal,yuzvendra-chahal,4,38,24,7,Royal Challengers Bengaluru,Mumbai Indians,false,2019-03-28,mi-vs-rcb-2019-03-28
+Mohammad Nabi,mohammad-nabi,4,11,24,16,Sunrisers Hyderabad,Royal Challengers Bengaluru,true,2019-03-31,rcb-vs-srh-2019-03-31
+Sam Curran,sam-curran,4,11,14,8,Punjab Kings,Delhi Capitals,true,2019-04-01,dc-vs-pbks-2019-04-01
+Alzarri Joseph,alzarri-joseph,6,12,22,16,Mumbai Indians,Sunrisers Hyderabad,true,2019-04-06,mi-vs-srh-2019-04-06
+Kagiso Rabada,kagiso-rabada,4,21,24,9,Delhi Capitals,Royal Challengers Bengaluru,true,2019-04-07,dc-vs-rcb-2019-04-07
+Imran Tahir,imran-tahir,4,27,24,9,Chennai Super Kings,Kolkata Knight Riders,true,2019-04-14,csk-vs-kkr-2019-04-14
+Kagiso Rabada,kagiso-rabada,4,22,23,11,Delhi Capitals,Sunrisers Hyderabad,true,2019-04-14,dc-vs-srh-2019-04-14
+Lasith Malinga,lasith-malinga,4,31,24,8,Mumbai Indians,Royal Challengers Bengaluru,true,2019-04-15,mi-vs-rcb-2019-04-15
+Lasith Malinga,lasith-malinga,4,37,22,8,Mumbai Indians,Chennai Super Kings,true,2019-04-26,csk-vs-mi-2019-04-26
+Imran Tahir,imran-tahir,4,12,20,12,Chennai Super Kings,Delhi Capitals,true,2019-05-01,csk-vs-dc-2019-05-01
+Kagiso Rabada,kagiso-rabada,4,24,24,9,Delhi Capitals,Royal Challengers Bengaluru,true,2020-10-05,dc-vs-rcb-2020-10-05
+Jasprit Bumrah,jasprit-bumrah,4,20,24,14,Mumbai Indians,Rajasthan Royals,true,2020-10-06,mi-vs-rr-2020-10-06
+Chris Morris,chris-morris,4,26,24,12,Royal Challengers Bengaluru,Rajasthan Royals,true,2020-10-17,rcb-vs-rr-2020-10-17
+Trent Boult,trent-boult,4,18,24,17,Mumbai Indians,Chennai Super Kings,true,2020-10-23,csk-vs-mi-2020-10-23
+Varun Chakravarthy,varun-chakravarthy,5,20,24,9,Kolkata Knight Riders,Delhi Capitals,true,2020-10-24,dc-vs-kkr-2020-10-24
+Pat Cummins,pat-cummins,4,34,24,13,Kolkata Knight Riders,Rajasthan Royals,true,2020-11-01,kkr-vs-rr-2020-11-01
+Jasprit Bumrah,jasprit-bumrah,4,14,24,17,Mumbai Indians,Delhi Capitals,true,2020-11-05,dc-vs-mi-2020-11-05
+Kagiso Rabada,kagiso-rabada,4,29,24,12,Delhi Capitals,Sunrisers Hyderabad,true,2020-11-08,dc-vs-srh-2020-11-08
+Harshal Patel,harshal-patel,5,27,24,12,Royal Challengers Bengaluru,Mumbai Indians,true,2021-04-09,mi-vs-rcb-2021-04-09
+Andre Russell,andre-russell,5,15,12,6,Kolkata Knight Riders,Mumbai Indians,false,2021-04-13,kkr-vs-mi-2021-04-13
+Rahul Chahar,rahul-chahar,4,27,24,11,Mumbai Indians,Kolkata Knight Riders,true,2021-04-13,kkr-vs-mi-2021-04-13
+Deepak Chahar,deepak-chahar,4,13,24,18,Chennai Super Kings,Punjab Kings,true,2021-04-16,csk-vs-pbks-2021-04-16
+Amit Mishra,amit-mishra,4,24,24,11,Delhi Capitals,Mumbai Indians,true,2021-04-20,dc-vs-mi-2021-04-20
+Deepak Chahar,deepak-chahar,4,29,24,14,Chennai Super Kings,Kolkata Knight Riders,true,2021-04-21,csk-vs-kkr-2021-04-21
+Chris Morris,chris-morris,4,23,24,18,Rajasthan Royals,Kolkata Knight Riders,true,2021-04-24,kkr-vs-rr-2021-04-24
+Arshdeep Singh,arshdeep-singh,5,32,24,11,Punjab Kings,Rajasthan Royals,false,2021-09-21,pbks-vs-rr-2021-09-21
+Harshal Patel,harshal-patel,4,17,19,10,Royal Challengers Bengaluru,Mumbai Indians,true,2021-09-26,mi-vs-rcb-2021-09-26
+Nathan Coulter-Nile,nathan-coulter-nile,4,14,24,16,Mumbai Indians,Rajasthan Royals,true,2021-10-05,mi-vs-rr-2021-10-05
+Shivam Mavi,shivam-mavi,4,21,19,10,Kolkata Knight Riders,Rajasthan Royals,true,2021-10-07,kkr-vs-rr-2021-10-07
+Jason Holder,jason-holder,4,52,24,9,Sunrisers Hyderabad,Mumbai Indians,false,2021-10-08,mi-vs-srh-2021-10-08
+Sunil Narine,sunil-narine,4,21,24,11,Kolkata Knight Riders,Royal Challengers Bengaluru,true,2021-10-11,kkr-vs-rcb-2021-10-11
+Wanindu Hasaranga,wanindu-hasaranga,4,20,24,15,Royal Challengers Bengaluru,Kolkata Knight Riders,true,2022-03-30,kkr-vs-rcb-2022-03-30
+Umesh Yadav,umesh-yadav,4,23,24,13,Kolkata Knight Riders,Punjab Kings,true,2022-04-01,kkr-vs-pbks-2022-04-01
+Lockie Ferguson,lockie-ferguson,4,28,24,12,Gujarat Titans,Delhi Capitals,true,2022-04-02,dc-vs-gt-2022-04-02
+Avesh Khan,avesh-khan,4,24,24,15,Lucknow Super Giants,Sunrisers Hyderabad,true,2022-04-04,lsg-vs-srh-2022-04-04
+Kuldeep Yadav,kuldeep-yadav,4,35,24,8,Delhi Capitals,Kolkata Knight Riders,true,2022-04-10,dc-vs-kkr-2022-04-10
+Yuzvendra Chahal,yuzvendra-chahal,4,41,24,7,Rajasthan Royals,Lucknow Super Giants,true,2022-04-10,lsg-vs-rr-2022-04-10
+Mahesh Theekshana,mahesh-theekshana,4,33,24,10,Chennai Super Kings,Royal Challengers Bengaluru,true,2022-04-12,csk-vs-rcb-2022-04-12
+Odean Smith,odean-smith,4,30,18,9,Punjab Kings,Mumbai Indians,true,2022-04-13,mi-vs-pbks-2022-04-13
+Umran Malik,umran-malik,4,28,24,15,Sunrisers Hyderabad,Punjab Kings,true,2022-04-17,pbks-vs-srh-2022-04-17
+Yuzvendra Chahal,yuzvendra-chahal,5,40,24,7,Rajasthan Royals,Kolkata Knight Riders,true,2022-04-18,kkr-vs-rr-2022-04-18
+Josh Hazlewood,josh-hazlewood,4,25,24,10,Royal Challengers Bengaluru,Lucknow Super Giants,true,2022-04-19,lsg-vs-rcb-2022-04-19
+Daniel Sams,daniel-sams,4,30,24,12,Mumbai Indians,Chennai Super Kings,false,2022-04-21,csk-vs-mi-2022-04-21
+Andre Russell,andre-russell,4,5,6,4,Kolkata Knight Riders,Gujarat Titans,false,2022-04-23,gt-vs-kkr-2022-04-23
+Kuldeep Sen,kuldeep-sen,4,20,21,11,Rajasthan Royals,Royal Challengers Bengaluru,true,2022-04-26,rcb-vs-rr-2022-04-26
+Umran Malik,umran-malik,5,25,24,12,Sunrisers Hyderabad,Gujarat Titans,false,2022-04-27,gt-vs-srh-2022-04-27
+Kuldeep Yadav,kuldeep-yadav,4,14,18,8,Delhi Capitals,Kolkata Knight Riders,true,2022-04-28,dc-vs-kkr-2022-04-28
+Kagiso Rabada,kagiso-rabada,4,38,24,12,Punjab Kings,Lucknow Super Giants,false,2022-04-29,lsg-vs-pbks-2022-04-29
+Mohsin Khan,mohsin-khan,4,16,24,15,Lucknow Super Giants,Delhi Capitals,true,2022-05-01,dc-vs-lsg-2022-05-01
+Mukesh Choudhary,mukesh-choudhary,4,46,24,9,Chennai Super Kings,Sunrisers Hyderabad,true,2022-05-01,csk-vs-srh-2022-05-01
+Kagiso Rabada,kagiso-rabada,4,33,24,13,Punjab Kings,Gujarat Titans,true,2022-05-03,gt-vs-pbks-2022-05-03
+Wanindu Hasaranga,wanindu-hasaranga,5,18,24,14,Royal Challengers Bengaluru,Sunrisers Hyderabad,true,2022-05-08,rcb-vs-srh-2022-05-08
+Jasprit Bumrah,jasprit-bumrah,5,10,24,18,Mumbai Indians,Kolkata Knight Riders,false,2022-05-09,kkr-vs-mi-2022-05-09
+Rashid Khan,rashid-khan,4,24,23,11,Gujarat Titans,Lucknow Super Giants,true,2022-05-10,gt-vs-lsg-2022-05-10
+Harshal Patel,harshal-patel,4,34,24,10,Royal Challengers Bengaluru,Punjab Kings,false,2022-05-13,pbks-vs-rcb-2022-05-13
+Shardul Thakur,shardul-thakur,4,36,24,10,Delhi Capitals,Punjab Kings,true,2022-05-16,dc-vs-pbks-2022-05-16
+Mark Wood,mark-wood,5,14,24,17,Lucknow Super Giants,Delhi Capitals,true,2023-04-01,dc-vs-lsg-2023-04-01
+Yuzvendra Chahal,yuzvendra-chahal,4,17,24,11,Rajasthan Royals,Sunrisers Hyderabad,true,2023-04-02,rr-vs-srh-2023-04-02
+Moeen Ali,moeen-ali,4,26,24,10,Chennai Super Kings,Lucknow Super Giants,true,2023-04-03,csk-vs-lsg-2023-04-03
+Nathan Ellis,nathan-ellis,4,30,24,11,Punjab Kings,Rajasthan Royals,true,2023-04-05,pbks-vs-rr-2023-04-05
+Varun Chakravarthy,varun-chakravarthy,4,15,22,13,Kolkata Knight Riders,Royal Challengers Bengaluru,true,2023-04-06,kkr-vs-rcb-2023-04-06
+Mayank Markande,mayank-markande,4,15,24,15,Sunrisers Hyderabad,Punjab Kings,true,2023-04-09,pbks-vs-srh-2023-04-09
+Mohammed Siraj,mohammed-siraj,4,21,24,13,Royal Challengers Bengaluru,Punjab Kings,true,2023-04-20,pbks-vs-rcb-2023-04-20
+Arshdeep Singh,arshdeep-singh,4,29,24,12,Punjab Kings,Mumbai Indians,true,2023-04-22,mi-vs-pbks-2023-04-22
+Yash Thakur,yash-thakur,4,37,23,9,Lucknow Super Giants,Punjab Kings,true,2023-04-28,lsg-vs-pbks-2023-04-28
+Mitchell Marsh,mitchell-marsh,4,27,24,12,Delhi Capitals,Sunrisers Hyderabad,false,2023-04-29,dc-vs-srh-2023-04-29
+Mohammed Shami,mohammed-shami,4,11,24,19,Gujarat Titans,Delhi Capitals,false,2023-05-02,dc-vs-gt-2023-05-02
+Mohit Sharma,mohit-sharma,4,29,24,9,Gujarat Titans,Lucknow Super Giants,true,2023-05-07,gt-vs-lsg-2023-05-07
+Yuzvendra Chahal,yuzvendra-chahal,4,29,24,11,Rajasthan Royals,Sunrisers Hyderabad,false,2023-05-07,rr-vs-srh-2023-05-07
+Yuzvendra Chahal,yuzvendra-chahal,4,25,24,11,Rajasthan Royals,Kolkata Knight Riders,true,2023-05-11,kkr-vs-rr-2023-05-11
+Rashid Khan,rashid-khan,4,30,24,10,Gujarat Titans,Mumbai Indians,false,2023-05-12,gt-vs-mi-2023-05-12
+Harpreet Brar,harpreet-brar,4,30,24,11,Punjab Kings,Delhi Capitals,true,2023-05-13,dc-vs-pbks-2023-05-13
+Bhuvneshwar Kumar,bhuvneshwar-kumar,5,30,24,11,Sunrisers Hyderabad,Gujarat Titans,false,2023-05-15,gt-vs-srh-2023-05-15
+Mohit Sharma,mohit-sharma,4,28,24,12,Gujarat Titans,Sunrisers Hyderabad,true,2023-05-15,gt-vs-srh-2023-05-15
+Mohammed Shami,mohammed-shami,4,21,24,13,Gujarat Titans,Sunrisers Hyderabad,true,2023-05-15,gt-vs-srh-2023-05-15
+Akash Madhwal,akash-madhwal,4,37,24,7,Mumbai Indians,Sunrisers Hyderabad,true,2023-05-21,mi-vs-srh-2023-05-21
+Naveen-ul-Haq,naveen-ul-haq,4,38,24,10,Lucknow Super Giants,Mumbai Indians,false,2023-05-24,lsg-vs-mi-2023-05-24
+Akash Madhwal,akash-madhwal,5,5,21,17,Mumbai Indians,Lucknow Super Giants,true,2023-05-24,lsg-vs-mi-2023-05-24
+Mohit Sharma,mohit-sharma,5,10,14,9,Gujarat Titans,Mumbai Indians,true,2023-05-26,gt-vs-mi-2023-05-26
+Mustafizur Rahman,mustafizur-rahman,4,29,24,12,Chennai Super Kings,Royal Challengers Bengaluru,true,2024-03-22,csk-vs-rcb-2024-03-22
+Gerald Coetzee,gerald-coetzee,4,34,24,11,Mumbai Indians,Delhi Capitals,true,2024-04-07,dc-vs-mi-2024-04-07
+Yash Thakur,yash-thakur,5,30,23,14,Lucknow Super Giants,Gujarat Titans,true,2024-04-07,gt-vs-lsg-2024-04-07
+Arshdeep Singh,arshdeep-singh,4,29,24,12,Punjab Kings,Sunrisers Hyderabad,false,2024-04-09,pbks-vs-srh-2024-04-09
+Jasprit Bumrah,jasprit-bumrah,5,21,24,13,Mumbai Indians,Royal Challengers Bengaluru,true,2024-04-11,mi-vs-rcb-2024-04-11
+Matheesha Pathirana,matheesha-pathirana,4,28,24,12,Chennai Super Kings,Mumbai Indians,true,2024-04-14,csk-vs-mi-2024-04-14
+Kuldeep Yadav,kuldeep-yadav,4,55,24,8,Delhi Capitals,Sunrisers Hyderabad,false,2024-04-20,dc-vs-srh-2024-04-20
+T Natarajan,t-natarajan,4,19,24,14,Sunrisers Hyderabad,Delhi Capitals,true,2024-04-20,dc-vs-srh-2024-04-20
+Ravisrinivasan Sai Kishore,ravisrinivasan-sai-kishore,4,33,24,11,Gujarat Titans,Punjab Kings,true,2024-04-21,gt-vs-pbks-2024-04-21
+Sandeep Sharma,sandeep-sharma,5,18,24,13,Rajasthan Royals,Mumbai Indians,true,2024-04-22,mi-vs-rr-2024-04-22
+Tushar Deshpande,tushar-deshpande,4,27,18,6,Chennai Super Kings,Sunrisers Hyderabad,true,2024-04-28,csk-vs-srh-2024-04-28
+Mitchell Starc,mitchell-starc,4,33,23,12,Kolkata Knight Riders,Mumbai Indians,true,2024-05-03,kkr-vs-mi-2024-05-03
+Joshua Little,joshua-little,4,45,24,9,Gujarat Titans,Royal Challengers Bengaluru,false,2024-05-04,gt-vs-rcb-2024-05-04
+Noor Ahmad,noor-ahmad,4,18,24,12,Chennai Super Kings,Mumbai Indians,true,2025-03-23,csk-vs-mi-2025-03-23
+Shardul Thakur,shardul-thakur,4,34,24,11,Lucknow Super Giants,Sunrisers Hyderabad,true,2025-03-27,lsg-vs-srh-2025-03-27
+Mitchell Starc,mitchell-starc,5,35,22,12,Delhi Capitals,Sunrisers Hyderabad,true,2025-03-30,dc-vs-srh-2025-03-30
+Wanindu Hasaranga,wanindu-hasaranga,4,35,24,12,Rajasthan Royals,Chennai Super Kings,true,2025-03-30,csk-vs-rr-2025-03-30
+Ashwani Kumar,ashwani-kumar,4,24,18,10,Mumbai Indians,Kolkata Knight Riders,true,2025-03-31,kkr-vs-mi-2025-03-31
+Hardik Pandya,hardik-pandya,5,36,24,10,Mumbai Indians,Lucknow Super Giants,false,2025-04-04,lsg-vs-mi-2025-04-04
+Mohammed Siraj,mohammed-siraj,4,17,24,17,Gujarat Titans,Sunrisers Hyderabad,true,2025-04-06,gt-vs-srh-2025-04-06
+Krunal Pandya,krunal-pandya,4,45,24,8,Royal Challengers Bengaluru,Mumbai Indians,true,2025-04-07,mi-vs-rcb-2025-04-07
+Harshal Patel,harshal-patel,4,42,24,7,Sunrisers Hyderabad,Punjab Kings,true,2025-04-12,pbks-vs-srh-2025-04-12
+Yuzvendra Chahal,yuzvendra-chahal,4,28,24,14,Punjab Kings,Kolkata Knight Riders,true,2025-04-15,kkr-vs-pbks-2025-04-15
+Prasidh Krishna,prasidh-krishna,4,41,24,8,Gujarat Titans,Delhi Capitals,true,2025-04-19,dc-vs-gt-2025-04-19
+Mukesh Kumar,mukesh-kumar,4,33,24,11,Delhi Capitals,Lucknow Super Giants,true,2025-04-22,dc-vs-lsg-2025-04-22
+Trent Boult,trent-boult,4,26,24,12,Mumbai Indians,Sunrisers Hyderabad,true,2025-04-23,mi-vs-srh-2025-04-23
+Josh Hazlewood,josh-hazlewood,4,33,24,15,Royal Challengers Bengaluru,Rajasthan Royals,true,2025-04-24,rcb-vs-rr-2025-04-24
+Harshal Patel,harshal-patel,4,28,24,14,Sunrisers Hyderabad,Chennai Super Kings,true,2025-04-25,csk-vs-srh-2025-04-25
+Jasprit Bumrah,jasprit-bumrah,4,22,24,14,Mumbai Indians,Lucknow Super Giants,true,2025-04-27,lsg-vs-mi-2025-04-27
+Yuzvendra Chahal,yuzvendra-chahal,4,32,18,5,Punjab Kings,Chennai Super Kings,true,2025-04-30,csk-vs-pbks-2025-04-30
+Noor Ahmad,noor-ahmad,4,31,24,9,Chennai Super Kings,Kolkata Knight Riders,true,2025-05-07,csk-vs-kkr-2025-05-07
+Blessing Muzarabani,blessing-muzarabani,4,41,24,7,Kolkata Knight Riders,Sunrisers Hyderabad,false,2026-04-02,kkr-vs-srh-2026-04-02
+Ravi Bishnoi,ravi-bishnoi,4,41,24,9,Rajasthan Royals,Gujarat Titans,true,2026-04-04,gt-vs-rr-2026-04-04
+Jamie Overton,jamie-overton,4,18,24,13,Chennai Super Kings,Delhi Capitals,true,2026-04-11,csk-vs-dc-2026-04-11
+Prasidh Krishna,prasidh-krishna,4,28,24,13,Gujarat Titans,Lucknow Super Giants,true,2026-04-12,gt-vs-lsg-2026-04-12
+Sakib Hussain,sakib-hussain,4,24,24,14,Sunrisers Hyderabad,Rajasthan Royals,true,2026-04-13,rr-vs-srh-2026-04-13
+Praful Hinge,praful-hinge,4,34,24,14,Sunrisers Hyderabad,Rajasthan Royals,true,2026-04-13,rr-vs-srh-2026-04-13
+Rasikh Salam,rasikh-salam,4,24,24,13,Royal Challengers Bengaluru,Lucknow Super Giants,true,2026-04-15,lsg-vs-rcb-2026-04-15
+Ashwani Kumar,ashwani-kumar,4,24,24,14,Mumbai Indians,Gujarat Titans,true,2026-04-20,gt-vs-mi-2026-04-20
+Eshan Malinga,eshan-malinga,4,32,24,10,Sunrisers Hyderabad,Delhi Capitals,true,2026-04-21,dc-vs-srh-2026-04-21
+Akeal Hosein,akeal-hosein,4,17,24,14,Chennai Super Kings,Mumbai Indians,true,2026-04-23,csk-vs-mi-2026-04-23
+Mohsin Khan,mohsin-khan,5,23,24,14,Lucknow Super Giants,Kolkata Knight Riders,false,2026-04-26,kkr-vs-lsg-2026-04-26
+Josh Hazlewood,josh-hazlewood,4,12,21,15,Royal Challengers Bengaluru,Delhi Capitals,true,2026-04-27,dc-vs-rcb-2026-04-27
+Jason Holder,jason-holder,4,24,24,10,Gujarat Titans,Punjab Kings,true,2026-05-03,gt-vs-pbks-2026-05-03
+Rashid Khan,rashid-khan,4,33,24,12,Gujarat Titans,Rajasthan Royals,true,2026-05-09,gt-vs-rr-2026-05-09
+Bhuvneshwar Kumar,bhuvneshwar-kumar,4,23,24,12,Royal Challengers Bengaluru,Mumbai Indians,true,2026-05-10,mi-vs-rcb-2026-05-10
+Corbin Bosch,corbin-bosch,4,26,24,14,Mumbai Indians,Royal Challengers Bengaluru,false,2026-05-10,mi-vs-rcb-2026-05-10
+Shardul Thakur,shardul-thakur,4,39,24,12,Mumbai Indians,Punjab Kings,true,2026-05-14,mi-vs-pbks-2026-05-14
+Mitchell Starc,mitchell-starc,4,40,24,9,Delhi Capitals,Rajasthan Royals,true,2026-05-17,dc-vs-rr-2026-05-17

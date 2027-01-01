@@ -1,0 +1,126 @@
+player,player_slug,balls_to_mark,final_score,balls,team,opponent,date,match_slug
+Chris Gayle,chris-gayle,30,175,66,Royal Challengers Bengaluru,Pune Warriors,2013-04-23,pwi-vs-rcb-2013-04-23
+Vaibhav Suryavanshi,vaibhav-suryavanshi,35,101,38,Rajasthan Royals,Gujarat Titans,2025-04-28,gt-vs-rr-2025-04-28
+Vaibhav Suryavanshi,vaibhav-suryavanshi,36,103,37,Rajasthan Royals,Sunrisers Hyderabad,2026-04-25,rr-vs-srh-2026-04-25
+Yusuf Pathan,yusuf-pathan,37,100,37,Rajasthan Royals,Mumbai Indians,2010-03-13,mi-vs-rr-2010-03-13
+Heinrich Klaasen,heinrich-klaasen,37,105,39,Sunrisers Hyderabad,Kolkata Knight Riders,2025-05-25,kkr-vs-srh-2025-05-25
+David Miller,david-miller,38,101,38,Punjab Kings,Royal Challengers Bengaluru,2013-05-06,pbks-vs-rcb-2013-05-06
+Travis Head,travis-head,39,102,41,Sunrisers Hyderabad,Royal Challengers Bengaluru,2024-04-15,rcb-vs-srh-2024-04-15
+Priyansh Arya,priyansh-arya,39,103,42,Punjab Kings,Chennai Super Kings,2025-04-08,csk-vs-pbks-2025-04-08
+Abhishek Sharma,abhishek-sharma,40,141,55,Sunrisers Hyderabad,Punjab Kings,2025-04-12,pbks-vs-srh-2025-04-12
+Will Jacks,will-jacks,41,100,41,Royal Challengers Bengaluru,Gujarat Titans,2024-04-28,gt-vs-rcb-2024-04-28
+Adam Gilchrist,adam-gilchrist,42,109,47,Deccan Chargers,Mumbai Indians,2008-04-27,deccan-vs-mi-2008-04-27
+AB de Villiers,ab-de-villiers,43,129,52,Royal Challengers Bengaluru,Gujarat Lions,2016-05-14,gl-vs-rcb-2016-05-14
+David Warner,david-warner,43,126,59,Sunrisers Hyderabad,Kolkata Knight Riders,2017-04-30,kkr-vs-srh-2017-04-30
+Ryan Rickelton,ryan-rickelton,44,123,55,Mumbai Indians,Sunrisers Hyderabad,2026-04-29,mi-vs-srh-2026-04-29
+Sanath Jayasuriya,sanath-jayasuriya,45,114,48,Mumbai Indians,Chennai Super Kings,2008-05-14,csk-vs-mi-2008-05-14
+Mayank Agarwal,mayank-agarwal,45,106,50,Punjab Kings,Rajasthan Royals,2020-09-27,pbks-vs-rr-2020-09-27
+Jonny Bairstow,jonny-bairstow,45,108,48,Punjab Kings,Kolkata Knight Riders,2024-04-26,kkr-vs-pbks-2024-04-26
+Ishan Kishan,ishan-kishan,45,106,47,Sunrisers Hyderabad,Rajasthan Royals,2025-03-23,rr-vs-srh-2025-03-23
+Tilak Varma,tilak-varma,45,101,45,Mumbai Indians,Gujarat Titans,2026-04-20,gt-vs-mi-2026-04-20
+Murali Vijay,murali-vijay,46,127,56,Chennai Super Kings,Rajasthan Royals,2010-04-03,csk-vs-rr-2010-04-03
+Chris Gayle,chris-gayle,46,107,49,Royal Challengers Bengaluru,Punjab Kings,2011-05-06,pbks-vs-rcb-2011-05-06
+Chris Gayle,chris-gayle,46,117,57,Royal Challengers Bengaluru,Punjab Kings,2015-05-06,pbks-vs-rcb-2015-05-06
+Andrew Symonds,andrew-symonds,47,117,53,Deccan Chargers,Rajasthan Royals,2008-04-24,deccan-vs-rr-2008-04-24
+AB de Villiers,ab-de-villiers,47,133,59,Royal Challengers Bengaluru,Mumbai Indians,2015-05-10,mi-vs-rcb-2015-05-10
+Virat Kohli,virat-kohli,47,113,50,Royal Challengers Bengaluru,Punjab Kings,2016-05-18,pbks-vs-rcb-2016-05-18
+Cameron Green,cameron-green,47,100,47,Mumbai Indians,Sunrisers Hyderabad,2023-05-21,mi-vs-srh-2023-05-21
+Abhishek Sharma,abhishek-sharma,47,135,68,Sunrisers Hyderabad,Delhi Capitals,2026-04-21,dc-vs-srh-2026-04-21
+KL Rahul,kl-rahul,47,152,67,Delhi Capitals,Punjab Kings,2026-04-25,dc-vs-pbks-2026-04-25
+Finn Allen,finn-allen,47,100,47,Kolkata Knight Riders,Delhi Capitals,2026-05-08,dc-vs-kkr-2026-05-08
+Shubman Gill,shubman-gill,47,104,53,Gujarat Titans,Rajasthan Royals,2026-05-29,gt-vs-rr-2026-05-29
+Virender Sehwag,virender-sehwag,48,119,56,Delhi Capitals,Deccan Chargers,2011-05-05,dc-vs-deccan-2011-05-05
+Quinton de Kock,quinton-de-kock,48,108,51,Delhi Capitals,Royal Challengers Bengaluru,2016-04-17,dc-vs-rcb-2016-04-17
+Wriddhiman Saha,wriddhiman-saha,49,115,55,Punjab Kings,Kolkata Knight Riders,2014-06-01,kkr-vs-pbks-2014-06-01
+Rajat Patidar,rajat-patidar,49,112,54,Royal Challengers Bengaluru,Lucknow Super Giants,2022-05-25,lsg-vs-rcb-2022-05-25
+Venkatesh Iyer,venkatesh-iyer,49,104,51,Kolkata Knight Riders,Mumbai Indians,2023-04-16,kkr-vs-mi-2023-04-16
+Suryakumar Yadav,suryakumar-yadav,49,103,49,Mumbai Indians,Gujarat Titans,2023-05-12,gt-vs-mi-2023-05-12
+Heinrich Klaasen,heinrich-klaasen,49,104,51,Sunrisers Hyderabad,Royal Challengers Bengaluru,2023-05-18,rcb-vs-srh-2023-05-18
+Shubman Gill,shubman-gill,49,129,60,Gujarat Titans,Mumbai Indians,2023-05-26,gt-vs-mi-2023-05-26
+Sunil Narine,sunil-narine,49,109,56,Kolkata Knight Riders,Rajasthan Royals,2024-04-16,kkr-vs-rr-2024-04-16
+Mitchell Marsh,mitchell-marsh,49,111,56,Lucknow Super Giants,Royal Challengers Bengaluru,2026-05-07,lsg-vs-rcb-2026-05-07
+Michael Hussey,michael-hussey,50,116,54,Chennai Super Kings,Punjab Kings,2008-04-19,csk-vs-pbks-2008-04-19
+Virender Sehwag,virender-sehwag,50,122,58,Punjab Kings,Chennai Super Kings,2014-05-30,csk-vs-pbks-2014-05-30
+Sai Sudharsan,sai-sudharsan,50,103,51,Gujarat Titans,Chennai Super Kings,2024-05-10,csk-vs-gt-2024-05-10
+Shubman Gill,shubman-gill,50,104,55,Gujarat Titans,Chennai Super Kings,2024-05-10,csk-vs-gt-2024-05-10
+AB de Villiers,ab-de-villiers,51,105,54,Delhi Capitals,Chennai Super Kings,2009-04-23,csk-vs-dc-2009-04-23
+Murali Vijay,murali-vijay,51,113,58,Chennai Super Kings,Delhi Capitals,2012-05-25,csk-vs-dc-2012-05-25
+Shane Watson,shane-watson,51,106,57,Chennai Super Kings,Rajasthan Royals,2018-04-20,csk-vs-rr-2018-04-20
+Shane Watson,shane-watson,51,117,57,Chennai Super Kings,Sunrisers Hyderabad,2018-05-27,csk-vs-srh-2018-05-27
+Devdutt Padikkal,devdutt-padikkal,51,101,52,Royal Challengers Bengaluru,Rajasthan Royals,2021-04-22,rcb-vs-rr-2021-04-22
+Suryakumar Yadav,suryakumar-yadav,51,102,51,Mumbai Indians,Sunrisers Hyderabad,2024-05-06,mi-vs-srh-2024-05-06
+Shreyas Iyer,shreyas-iyer,51,101,51,Punjab Kings,Lucknow Super Giants,2026-05-23,lsg-vs-pbks-2026-05-23
+Paul Valthaty,paul-valthaty,52,120,63,Punjab Kings,Chennai Super Kings,2011-04-13,csk-vs-pbks-2011-04-13
+David Warner,david-warner,52,109,54,Delhi Capitals,Deccan Chargers,2012-05-10,dc-vs-deccan-2012-05-10
+Rohit Sharma,rohit-sharma,52,109,60,Mumbai Indians,Kolkata Knight Riders,2012-05-12,kkr-vs-mi-2012-05-12
+Jonny Bairstow,jonny-bairstow,52,114,56,Sunrisers Hyderabad,Royal Challengers Bengaluru,2019-03-31,rcb-vs-srh-2019-03-31
+Shubman Gill,shubman-gill,52,104,52,Gujarat Titans,Royal Challengers Bengaluru,2023-05-21,gt-vs-rcb-2023-05-21
+Sanju Samson,sanju-samson,52,115,56,Chennai Super Kings,Delhi Capitals,2026-04-11,csk-vs-dc-2026-04-11
+Brendon McCullum,brendon-mccullum,53,158,73,Kolkata Knight Riders,Royal Challengers Bengaluru,2008-04-18,kkr-vs-rcb-2008-04-18
+Adam Gilchrist,adam-gilchrist,53,106,55,Punjab Kings,Royal Challengers Bengaluru,2011-05-17,pbks-vs-rcb-2011-05-17
+Chris Gayle,chris-gayle,53,128,62,Royal Challengers Bengaluru,Delhi Capitals,2012-05-17,dc-vs-rcb-2012-05-17
+Suresh Raina,suresh-raina,53,100,53,Chennai Super Kings,Punjab Kings,2013-05-02,csk-vs-pbks-2013-05-02
+Steve Smith,steve-smith,53,101,54,Rising Pune Supergiant,Gujarat Lions,2016-04-29,gl-vs-rps-2016-04-29
+Virat Kohli,virat-kohli,53,109,55,Royal Challengers Bengaluru,Gujarat Lions,2016-05-14,gl-vs-rcb-2016-05-14
+Yashasvi Jaiswal,yashasvi-jaiswal,53,124,62,Rajasthan Royals,Mumbai Indians,2023-04-30,mi-vs-rr-2023-04-30
+Quinton de Kock,quinton-de-kock,53,112,60,Mumbai Indians,Punjab Kings,2026-04-16,mi-vs-pbks-2026-04-16
+Sanju Samson,sanju-samson,54,102,55,Rajasthan Royals,Sunrisers Hyderabad,2019-03-29,rr-vs-srh-2019-03-29
+David Warner,david-warner,54,100,55,Sunrisers Hyderabad,Royal Challengers Bengaluru,2019-03-31,rcb-vs-srh-2019-03-31
+Sanju Samson,sanju-samson,54,119,63,Rajasthan Royals,Punjab Kings,2021-04-12,pbks-vs-rr-2021-04-12
+Rishabh Pant,rishabh-pant,54,118,61,Lucknow Super Giants,Royal Challengers Bengaluru,2025-05-27,lsg-vs-rcb-2025-05-27
+Sanju Samson,sanju-samson,54,101,54,Chennai Super Kings,Mumbai Indians,2026-04-23,csk-vs-mi-2026-04-23
+Mahela Jayawardene,mahela-jayawardene,55,110,59,Punjab Kings,Kolkata Knight Riders,2010-04-04,kkr-vs-pbks-2010-04-04
+Chris Gayle,chris-gayle,55,102,55,Royal Challengers Bengaluru,Kolkata Knight Riders,2011-04-22,kkr-vs-rcb-2011-04-22
+Harry Brook,harry-brook,55,100,55,Sunrisers Hyderabad,Kolkata Knight Riders,2023-04-14,kkr-vs-srh-2023-04-14
+Jos Buttler,jos-buttler,55,107,60,Rajasthan Royals,Kolkata Knight Riders,2024-04-16,kkr-vs-rr-2024-04-16
+Brendon McCullum,brendon-mccullum,56,100,56,Chennai Super Kings,Sunrisers Hyderabad,2015-04-11,csk-vs-srh-2015-04-11
+Virat Kohli,virat-kohli,56,108,58,Royal Challengers Bengaluru,Rising Pune Supergiant,2016-05-07,rcb-vs-rps-2016-05-07
+Rishabh Pant,rishabh-pant,56,128,63,Delhi Capitals,Sunrisers Hyderabad,2018-05-10,dc-vs-srh-2018-05-10
+Jos Buttler,jos-buttler,56,124,64,Rajasthan Royals,Sunrisers Hyderabad,2021-05-02,rr-vs-srh-2021-05-02
+KL Rahul,kl-rahul,56,103,60,Lucknow Super Giants,Mumbai Indians,2022-04-16,lsg-vs-mi-2022-04-16
+Shubman Gill,shubman-gill,56,101,58,Gujarat Titans,Sunrisers Hyderabad,2023-05-15,gt-vs-srh-2023-05-15
+Marcus Stoinis,marcus-stoinis,56,124,63,Lucknow Super Giants,Chennai Super Kings,2024-04-23,csk-vs-lsg-2024-04-23
+Ruturaj Gaikwad,ruturaj-gaikwad,56,108,60,Chennai Super Kings,Lucknow Super Giants,2024-04-23,csk-vs-lsg-2024-04-23
+Sai Sudharsan,sai-sudharsan,56,108,61,Gujarat Titans,Delhi Capitals,2025-05-18,dc-vs-gt-2025-05-18
+Mitchell Marsh,mitchell-marsh,56,117,64,Lucknow Super Giants,Gujarat Titans,2025-05-22,gt-vs-lsg-2025-05-22
+Shane Watson,shane-watson,57,104,59,Rajasthan Royals,Kolkata Knight Riders,2015-05-16,kkr-vs-rr-2015-05-16
+Virat Kohli,virat-kohli,57,100,58,Royal Challengers Bengaluru,Kolkata Knight Riders,2019-04-19,kkr-vs-rcb-2019-04-19
+Shikhar Dhawan,shikhar-dhawan,57,101,58,Delhi Capitals,Chennai Super Kings,2020-10-17,csk-vs-dc-2020-10-17
+Shikhar Dhawan,shikhar-dhawan,57,106,61,Delhi Capitals,Punjab Kings,2020-10-20,dc-vs-pbks-2020-10-20
+Jos Buttler,jos-buttler,57,116,65,Rajasthan Royals,Delhi Capitals,2022-04-22,dc-vs-rr-2022-04-22
+Sai Sudharsan,sai-sudharsan,57,100,58,Gujarat Titans,Royal Challengers Bengaluru,2026-04-24,gt-vs-rcb-2026-04-24
+Cooper Connolly,cooper-connolly,57,107,59,Punjab Kings,Sunrisers Hyderabad,2026-05-06,pbks-vs-srh-2026-05-06
+Shaun Marsh,shaun-marsh,58,115,69,Punjab Kings,Rajasthan Royals,2008-05-28,pbks-vs-rr-2008-05-28
+Ajinkya Rahane,ajinkya-rahane,58,103,60,Rajasthan Royals,Royal Challengers Bengaluru,2012-04-15,rcb-vs-rr-2012-04-15
+Hashim Amla,hashim-amla,58,104,60,Punjab Kings,Mumbai Indians,2017-04-20,mi-vs-pbks-2017-04-20
+Chris Gayle,chris-gayle,58,104,63,Punjab Kings,Sunrisers Hyderabad,2018-04-19,pbks-vs-srh-2018-04-19
+Ajinkya Rahane,ajinkya-rahane,58,105,63,Rajasthan Royals,Delhi Capitals,2019-04-22,dc-vs-rr-2019-04-22
+Jos Buttler,jos-buttler,58,100,58,Rajasthan Royals,Royal Challengers Bengaluru,2024-04-06,rcb-vs-rr-2024-04-06
+Virat Kohli,virat-kohli,58,105,60,Royal Challengers Bengaluru,Kolkata Knight Riders,2026-05-13,kkr-vs-rcb-2026-05-13
+Hashim Amla,hashim-amla,59,104,60,Punjab Kings,Gujarat Lions,2017-05-07,gl-vs-pbks-2017-05-07
+Ben Stokes,ben-stokes,59,107,60,Rajasthan Royals,Mumbai Indians,2020-10-25,mi-vs-rr-2020-10-25
+Jos Buttler,jos-buttler,59,103,61,Rajasthan Royals,Kolkata Knight Riders,2022-04-18,kkr-vs-rr-2022-04-18
+Quinton de Kock,quinton-de-kock,59,140,70,Lucknow Super Giants,Kolkata Knight Riders,2022-05-18,kkr-vs-lsg-2022-05-18
+Jos Buttler,jos-buttler,59,106,60,Rajasthan Royals,Royal Challengers Bengaluru,2022-05-27,rcb-vs-rr-2022-05-27
+Yashasvi Jaiswal,yashasvi-jaiswal,59,104,60,Rajasthan Royals,Mumbai Indians,2024-04-22,mi-vs-rr-2024-04-22
+Shane Watson,shane-watson,60,101,61,Rajasthan Royals,Chennai Super Kings,2013-04-22,csk-vs-rr-2013-04-22
+Ruturaj Gaikwad,ruturaj-gaikwad,60,101,60,Chennai Super Kings,Rajasthan Royals,2021-10-02,csk-vs-rr-2021-10-02
+Virat Kohli,virat-kohli,60,101,61,Royal Challengers Bengaluru,Gujarat Titans,2023-05-21,gt-vs-rcb-2023-05-21
+KL Rahul,kl-rahul,60,112,65,Delhi Capitals,Gujarat Titans,2025-05-18,dc-vs-gt-2025-05-18
+Lendl Simmons,lendl-simmons,61,100,61,Mumbai Indians,Punjab Kings,2014-05-21,mi-vs-pbks-2014-05-21
+Ben Stokes,ben-stokes,61,103,63,Rising Pune Supergiant,Gujarat Lions,2017-05-01,gl-vs-rps-2017-05-01
+KL Rahul,kl-rahul,61,103,62,Lucknow Super Giants,Mumbai Indians,2022-04-24,lsg-vs-mi-2022-04-24
+Prabhsimran Singh,prabhsimran-singh,61,103,65,Punjab Kings,Delhi Capitals,2023-05-13,dc-vs-pbks-2023-05-13
+Rohit Sharma,rohit-sharma,61,105,63,Mumbai Indians,Chennai Super Kings,2024-04-14,csk-vs-mi-2024-04-14
+Sanju Samson,sanju-samson,62,102,63,Delhi Capitals,Rising Pune Supergiant,2017-04-11,dc-vs-rps-2017-04-11
+Ambati Rayudu,ambati-rayudu,62,100,62,Chennai Super Kings,Sunrisers Hyderabad,2018-05-13,csk-vs-srh-2018-05-13
+KL Rahul,kl-rahul,62,132,69,Punjab Kings,Royal Challengers Bengaluru,2020-09-24,pbks-vs-rcb-2020-09-24
+Virat Kohli,virat-kohli,62,100,63,Royal Challengers Bengaluru,Sunrisers Hyderabad,2023-05-18,rcb-vs-srh-2023-05-18
+Virat Kohli,virat-kohli,63,100,63,Royal Challengers Bengaluru,Gujarat Lions,2016-04-24,gl-vs-rcb-2016-04-24
+KL Rahul,kl-rahul,63,100,64,Punjab Kings,Mumbai Indians,2019-04-10,mi-vs-pbks-2019-04-10
+Kevin Pietersen,kevin-pietersen,64,103,64,Delhi Capitals,Deccan Chargers,2012-04-19,dc-vs-deccan-2012-04-19
+David Warner,david-warner,66,107,69,Delhi Capitals,Kolkata Knight Riders,2010-03-29,dc-vs-kkr-2010-03-29
+Sachin Tendulkar,sachin-tendulkar,66,100,66,Mumbai Indians,Kochi Tuskers Kerala,2011-04-15,kochi-vs-mi-2011-04-15
+Jos Buttler,jos-buttler,66,100,68,Rajasthan Royals,Mumbai Indians,2022-04-02,mi-vs-rr-2022-04-02
+Manish Pandey,manish-pandey,67,114,73,Royal Challengers Bengaluru,Deccan Chargers,2009-05-21,deccan-vs-rcb-2009-05-21
+Virat Kohli,virat-kohli,67,113,72,Royal Challengers Bengaluru,Rajasthan Royals,2024-04-06,rcb-vs-rr-2024-04-06

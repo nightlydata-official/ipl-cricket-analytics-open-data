@@ -1,0 +1,16 @@
+team,team_slug,code,active,matches,won,lost,finals,titles,first_season,last_season
+Chennai Super Kings,chennai-super-kings,CSK,true,266,148,117,10,5,2008,2026
+Delhi Capitals,delhi-capitals,DC,true,281,129,148,1,0,2008,2026
+Gujarat Titans,gujarat-titans,GT,true,77,47,30,3,1,2022,2026
+Kolkata Knight Riders,kolkata-knight-riders,KKR,true,278,142,134,4,3,2008,2026
+Lucknow Super Giants,lucknow-super-giants,LSG,true,72,34,37,0,0,2022,2026
+Mumbai Indians,mumbai-indians,MI,true,291,157,134,6,5,2008,2026
+Punjab Kings,punjab-kings,PBKS,true,278,129,146,2,0,2008,2026
+Rajasthan Royals,rajasthan-royals,RR,true,251,125,124,2,1,2008,2026
+Royal Challengers Bengaluru,royal-challengers-bengaluru,RCB,true,286,145,138,5,2,2008,2026
+Sunrisers Hyderabad,sunrisers-hyderabad,SRH,true,211,103,107,3,1,2013,2026
+Deccan Chargers,deccan-chargers,DEC,false,75,29,46,1,1,2008,2012
+Gujarat Lions,gujarat-lions,GL,false,30,13,17,0,0,2016,2017
+Kochi Tuskers Kerala,kochi-tuskers-kerala,KTK,false,14,6,8,0,0,2011,2011
+Pune Warriors,pune-warriors,PWI,false,46,12,33,0,0,2011,2013
+Rising Pune Supergiant,rising-pune-supergiant,RPS,false,30,15,15,1,0,2016,2017

@@ -1,0 +1,46 @@
+{
+ "title": "IPL Cricket Analytics Open Data",
+ "upload_type": "dataset",
+ "description": "<p>Indian Premier League (IPL) cricket worked out from every ball since 2008: careers and seasons, batter against bowler, powerplay, middle and death overs, partnerships, grounds, toss, chases, league tables recomputed, what each player was worth in runs and in win chance, results with and without a player.</p><p>The tables are computed by Cricket Nightly and published under CC BY 4.0. They contain information from a ball-by-ball archive made available under the Open Data Commons Attribution License (ODC-By) v1.0, https://opendatacommons.org/licenses/by/1-0/: the archive is credited on https://cricketnightly.com/data-license. Keep both credits when you pass the data on.</p>",
+ "creators": [
+  {
+   "name": "Cricket Nightly",
+   "affiliation": "CR OU OÜ"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "2027.01.01",
+ "keywords": [
+  "cricket",
+  "ipl",
+  "indian premier league",
+  "t20",
+  "sports",
+  "sports analytics",
+  "tabular",
+  "open data"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://cricketnightly.com/open-data",
+   "relation": "isDocumentedBy",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/nightlydata-official/ipl-cricket-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/nightlydata/ipl-cricket-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://www.kaggle.com/datasets/nightlydata/ipl-cricket-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+team,player,player_slug,matches_with,wins_with,matches_without,wins_without
+Delhi Capitals,Jake Fraser-McGurk,jake-fraser-mcgurk,15,11,12,3
+Delhi Capitals,Mukesh Kumar,mukesh-kumar,32,19,9,2
+Delhi Capitals,Mitchell Starc,mitchell-starc,16,10,11,4
+Delhi Capitals,Abishek Porel,abishek-porel,30,16,11,5
+Delhi Capitals,Vipraj Nigam,vipraj-nigam,18,9,9,5
+Delhi Capitals,Karun Nair,karun-nair,9,4,18,10
+Delhi Capitals,Sameer Rizvi,sameer-rizvi,16,7,11,7
+Delhi Capitals,T Natarajan,t-natarajan,11,4,16,10
+Gujarat Titans,Arshad Khan,arshad-khan,17,11,15,8
+Gujarat Titans,Nishant Sindhu,nishant-sindhu,8,5,9,5
+Gujarat Titans,Ravisrinivasan Sai Kishore,ravisrinivasan-sai-kishore,23,13,21,11
+Gujarat Titans,Shahrukh Khan,shahrukh-khan,31,17,13,7
+Gujarat Titans,Kagiso Rabada,kagiso-rabada,21,12,11,7
+Gujarat Titans,Washington Sundar,washington-sundar,23,13,9,6
+Mumbai Indians,Will Jacks,will-jacks,20,10,10,3
+Mumbai Indians,Trent Boult,trent-boult,21,10,9,3
+Mumbai Indians,Mitchell Santner,mitchell-santner,17,8,13,5
+Mumbai Indians,Deepak Chahar,deepak-chahar,22,10,8,3
+Mumbai Indians,Corbin Bosch,corbin-bosch,9,4,21,9
+Mumbai Indians,Ashwani Kumar,ashwani-kumar,10,4,20,9
+Rajasthan Royals,Nandre Burger,nandre-burger,18,12,13,6
+Rajasthan Royals,Shimron Hetmyer,shimron-hetmyer,34,18,11,4
+Rajasthan Royals,Sandeep Sharma,sandeep-sharma,26,13,19,9
+Rajasthan Royals,Yash Raj Punja,yash-raj-punja,8,4,8,5
+Rajasthan Royals,Donavon Ferreira,donavon-ferreira,17,8,14,10
+Rajasthan Royals,Shubham Dubey,shubham-dubey,20,6,25,16
+Rajasthan Royals,Tushar Deshpande,tushar-deshpande,17,4,13,9
+Chennai Super Kings,Jamie Overton,jamie-overton,13,7,15,3
+Chennai Super Kings,Dewald Brevis,dewald-brevis,17,8,11,2
+Chennai Super Kings,Urvil Patel,urvil-patel,10,5,18,5
+Chennai Super Kings,Ruturaj Gaikwad,ruturaj-gaikwad,33,14,9,3
+Chennai Super Kings,Rachin Ravindra,rachin-ravindra,18,7,10,4
+Chennai Super Kings,Mukesh Choudhary,mukesh-choudhary,11,4,31,13
+Chennai Super Kings,Ayush Mhatre,ayush-mhatre,13,4,15,6
+Chennai Super Kings,Khaleel Ahmed,khaleel-ahmed,19,6,9,4
+Chennai Super Kings,Matheesha Pathirana,matheesha-pathirana,18,6,10,5
+Kolkata Knight Riders,Rovman Powell,rovman-powell,11,6,14,5
+Kolkata Knight Riders,Vaibhav Arora,vaibhav-arora,31,17,8,5
+Kolkata Knight Riders,Manish Pandey,manish-pandey,10,5,29,17
+Kolkata Knight Riders,Anukul Roy,anukul-roy,17,8,22,14
+Lucknow Super Giants,Mayank Yadav,mayank-yadav,10,6,32,11
+Lucknow Super Giants,Manimaran Siddharth,manimaran-siddharth,9,5,33,12
+Lucknow Super Giants,Avesh Khan,avesh-khan,20,8,8,2
+Lucknow Super Giants,Shahbaz Ahmed,shahbaz-ahmed,8,3,20,7
+Lucknow Super Giants,Himmat Singh,himmat-singh,9,3,19,7
+Lucknow Super Giants,Prince Yadav,prince-yadav,20,6,8,4
+Lucknow Super Giants,Mohsin Khan,mohsin-khan,17,5,11,6
+Royal Challengers Bengaluru,Romario Shepherd,romario-shepherd,23,17,8,5
+Royal Challengers Bengaluru,Jacob Bethell,jacob-bethell,9,7,22,15
+Royal Challengers Bengaluru,Rasikh Salam,rasikh-salam,14,10,17,12
+Royal Challengers Bengaluru,Phil Salt,phil-salt,19,13,12,9
+Sunrisers Hyderabad,Harsh Dubey,harsh-dubey,11,8,17,7
+Sunrisers Hyderabad,Jaydev Unadkat,jaydev-unadkat,21,11,23,13
+Sunrisers Hyderabad,Harshal Patel,harshal-patel,17,7,11,8
+Punjab Kings,Vijaykumar Vyshak,vijaykumar-vyshak,14,11,15,6
+Punjab Kings,Xavier Bartlett,xavier-bartlett,12,9,17,8
+Punjab Kings,Azmatullah Omarzai,azmatullah-omarzai,11,6,18,11
+Punjab Kings,Harpreet Brar,harpreet-brar,22,9,21,13
+Punjab Kings,Suryansh Shedge,suryansh-shedge,12,5,17,12

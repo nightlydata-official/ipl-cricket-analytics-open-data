@@ -1,0 +1,3040 @@
+{
+ "name": "ipl-cricket-analytics-open-data",
+ "title": "IPL Cricket Analytics Open Data",
+ "description": "Indian Premier League (IPL) cricket worked out from every ball since 2008: careers and seasons, batter against bowler, powerplay, middle and death overs, partnerships, grounds, toss, chases, league tables recomputed, what each player was worth in runs and in win chance, results with and without a player.",
+ "version": "2027.01.01",
+ "created": "2027-01-01T15:52:20.234Z",
+ "homepage": "https://cricketnightly.com/open-data",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "notice": "The tables are computed by Cricket Nightly and published under CC BY 4.0. They contain information from a ball-by-ball archive made available under the Open Data Commons Attribution License (ODC-By) v1.0, https://opendatacommons.org/licenses/by/1-0/: the archive is credited on https://cricketnightly.com/data-license. Keep both credits when you pass the data on.",
+ "sources": [
+  {
+   "title": "Cricket Nightly",
+   "path": "https://cricketnightly.com"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Cricket Nightly",
+   "path": "https://cricketnightly.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "cricket",
+  "ipl",
+  "indian premier league",
+  "t20",
+  "sports",
+  "sports analytics",
+  "tabular",
+  "open data"
+ ],
+ "point_in_time": {
+  "as_of_utc": "2027-01-01T15:52:20.234Z",
+  "data_as_of_utc": "2026-12-31T12:12:43.671Z",
+  "last_match_date": "2026-05-31",
+  "code_version": null,
+  "model_versions": {
+   "game_model": "in-play win estimate 2026"
+  },
+  "note": "as_of_utc is when this answer was built; data_as_of_utc is the last import of the archive behind it."
+ },
+ "resources": [
+  {
+   "name": "player-value",
+   "path": "data/player-value.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every player in every season: runs beyond an ordinary player on the same balls and win chance added, batting and bowling",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "batting_runs_above_ordinary",
+      "description": "Runs made beyond an ordinary batter on the same balls",
+      "type": "number"
+     },
+     {
+      "name": "batting_win_chance_added",
+      "description": "Win chance added with the bat, 1 = a whole match",
+      "type": "number"
+     },
+     {
+      "name": "bowling_runs_saved",
+      "description": "Runs conceded fewer than an ordinary bowler on the same balls",
+      "type": "number"
+     },
+     {
+      "name": "bowling_win_chance_added",
+      "description": "Win chance added with the ball, 1 = a whole match",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "batting-pairs-value",
+   "path": "data/batting-pairs-value.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Batting pairs by runs added beyond an ordinary pair, last three seasons",
+   "schema": {
+    "fields": [
+     {
+      "name": "batter_one",
+      "description": "First of the pair",
+      "type": "string"
+     },
+     {
+      "name": "batter_two",
+      "description": "Second of the pair",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "runs_above_ordinary",
+      "description": "Runs beyond an ordinary pair on the same balls",
+      "type": "number"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "stands",
+      "description": "Stands together",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "with-and-without",
+   "path": "data/with-and-without.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Each side's wins with and without its players, last three seasons",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "matches_with",
+      "description": "Matches with the player in the side",
+      "type": "integer"
+     },
+     {
+      "name": "wins_with",
+      "description": "Wins with the player",
+      "type": "integer"
+     },
+     {
+      "name": "matches_without",
+      "description": "Matches without the player",
+      "type": "integer"
+     },
+     {
+      "name": "wins_without",
+      "description": "Wins without the player",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ground-factors",
+   "path": "data/ground-factors.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Runs, sixes and wickets at each ground against an ordinary one (100), since 2022",
+   "schema": {
+    "fields": [
+     {
+      "name": "venue",
+      "description": "Venue",
+      "type": "string"
+     },
+     {
+      "name": "venue_slug",
+      "description": "Address of the ground on cricketnightly.com/grounds/",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "runs_factor",
+      "description": "Runs, 100 = ordinary ground",
+      "type": "integer"
+     },
+     {
+      "name": "sixes_factor",
+      "description": "Sixes, 100 = ordinary ground",
+      "type": "integer"
+     },
+     {
+      "name": "wickets_factor",
+      "description": "Wickets, 100 = ordinary ground",
+      "type": "integer"
+     },
+     {
+      "name": "average_first_innings",
+      "description": "Average first innings, full matches",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "toss-by-season",
+   "path": "data/toss-by-season.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Toss choice and results by season",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "won_by_toss_winner",
+      "description": "Matches won by the side that won the toss",
+      "type": "integer"
+     },
+     {
+      "name": "toss_winner_fielded",
+      "description": "Toss winners who chose to field",
+      "type": "integer"
+     },
+     {
+      "name": "won_by_chasing",
+      "description": "Matches won by the side batting second",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "teams",
+   "path": "data/teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every franchise, dissolved ones included: matches, wins, finals, titles, first and last season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "team_slug",
+      "description": "Address of the franchise on cricketnightly.com/clubs/",
+      "type": "string"
+     },
+     {
+      "name": "code",
+      "description": "Short code of the franchise",
+      "type": "string"
+     },
+     {
+      "name": "active",
+      "description": "True if the franchise still plays",
+      "type": "boolean"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Matches lost",
+      "type": "integer"
+     },
+     {
+      "name": "finals",
+      "description": "Finals played",
+      "type": "integer"
+     },
+     {
+      "name": "titles",
+      "description": "Titles won",
+      "type": "integer"
+     },
+     {
+      "name": "first_season",
+      "description": "First season counted",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Last season counted",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "seasons",
+   "path": "data/seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every season: champion, runner-up, matches, scoring rate, average first innings, sixes, hundreds.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "champion",
+      "description": "Winner of the final",
+      "type": "string"
+     },
+     {
+      "name": "runner_up",
+      "description": "Loser of the final",
+      "type": "string"
+     },
+     {
+      "name": "runs_per_over",
+      "description": "Runs per six legal balls, extras included",
+      "type": "number"
+     },
+     {
+      "name": "average_first_innings",
+      "description": "Average first innings, full matches",
+      "type": "number"
+     },
+     {
+      "name": "totals_of_200",
+      "description": "Totals of 200 or more",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     },
+     {
+      "name": "fours",
+      "description": "Fours",
+      "type": "integer"
+     },
+     {
+      "name": "hundreds",
+      "description": "Scores of 100 or more",
+      "type": "integer"
+     },
+     {
+      "name": "fifties",
+      "description": "Scores from 50 to 99",
+      "type": "integer"
+     },
+     {
+      "name": "highest_total",
+      "description": "Highest total of a side",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "standings",
+   "path": "data/standings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "League tables of every season, recomputed: points, wins, no-results, net run rate.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "position",
+      "description": "Place in the league table, or in the batting order",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "team_slug",
+      "description": "Address of the franchise on cricketnightly.com/clubs/",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "League matches played, washed-out ones included",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Matches lost",
+      "type": "integer"
+     },
+     {
+      "name": "no_result",
+      "description": "Matches without a result",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "Points: 2 a win, 1 a no-result",
+      "type": "integer"
+     },
+     {
+      "name": "net_run_rate",
+      "description": "Net run rate, recomputed",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "matches",
+   "path": "data/matches.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every match: date, sides, ground, toss, totals, result, player of the match.",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "stage",
+      "description": "league, playoff round or Final",
+      "type": "string"
+     },
+     {
+      "name": "match_number",
+      "description": "Number of the league match",
+      "type": "integer"
+     },
+     {
+      "name": "team_a",
+      "description": "First side",
+      "type": "string"
+     },
+     {
+      "name": "team_b",
+      "description": "Second side",
+      "type": "string"
+     },
+     {
+      "name": "ground",
+      "description": "Ground (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "toss_winner",
+      "description": "Side that won the toss",
+      "type": "string"
+     },
+     {
+      "name": "toss_decision",
+      "description": "bat or field",
+      "type": "string"
+     },
+     {
+      "name": "batted_first",
+      "description": "Side batting first",
+      "type": "string"
+     },
+     {
+      "name": "first_innings_runs",
+      "description": "Runs, first innings",
+      "type": "integer"
+     },
+     {
+      "name": "first_innings_wickets",
+      "description": "Wickets, first innings",
+      "type": "integer"
+     },
+     {
+      "name": "first_innings_overs",
+      "description": "Overs, first innings",
+      "type": "string"
+     },
+     {
+      "name": "second_innings_runs",
+      "description": "Runs, second innings",
+      "type": "integer"
+     },
+     {
+      "name": "second_innings_wickets",
+      "description": "Wickets, second innings",
+      "type": "integer"
+     },
+     {
+      "name": "second_innings_overs",
+      "description": "Overs, second innings",
+      "type": "string"
+     },
+     {
+      "name": "winner",
+      "description": "Winning side",
+      "type": "string"
+     },
+     {
+      "name": "result",
+      "description": "runs, wickets, super over, tie or no result",
+      "type": "string"
+     },
+     {
+      "name": "margin",
+      "description": "Margin in runs or wickets",
+      "type": "integer"
+     },
+     {
+      "name": "rain_adjusted",
+      "description": "True if the target was adjusted for rain",
+      "type": "boolean"
+     },
+     {
+      "name": "super_over",
+      "description": "True if a super over was played",
+      "type": "boolean"
+     },
+     {
+      "name": "player_of_the_match",
+      "description": "Player of the match",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "finals",
+   "path": "data/finals.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every final: sides, totals, margin, ground.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "champion",
+      "description": "Winner of the final",
+      "type": "string"
+     },
+     {
+      "name": "runner_up",
+      "description": "Loser of the final",
+      "type": "string"
+     },
+     {
+      "name": "first_innings_runs",
+      "description": "Runs, first innings",
+      "type": "integer"
+     },
+     {
+      "name": "second_innings_runs",
+      "description": "Runs, second innings",
+      "type": "integer"
+     },
+     {
+      "name": "result",
+      "description": "runs, wickets, super over, tie or no result",
+      "type": "string"
+     },
+     {
+      "name": "margin",
+      "description": "Margin in runs or wickets",
+      "type": "integer"
+     },
+     {
+      "name": "ground",
+      "description": "Ground (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "players",
+   "path": "data/players.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every player: names, seasons, matches, wins, number of franchises.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "scorecard_name",
+      "description": "Name as printed on scorecards",
+      "type": "string"
+     },
+     {
+      "name": "first_season",
+      "description": "First season counted",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Last season counted",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     },
+     {
+      "name": "teams",
+      "description": "Number of franchises",
+      "type": "integer"
+     },
+     {
+      "name": "finals_won",
+      "description": "Finals won while playing in them",
+      "type": "integer"
+     },
+     {
+      "name": "player_of_the_match_awards",
+      "description": "Player-of-the-match awards",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "career-batting",
+   "path": "data/career-batting.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career batting of every player.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "not_outs",
+      "description": "Innings not out",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "average",
+      "description": "Runs per dismissal (batting), runs per wicket (bowling)",
+      "type": "number"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     },
+     {
+      "name": "fifties",
+      "description": "Scores from 50 to 99",
+      "type": "integer"
+     },
+     {
+      "name": "hundreds",
+      "description": "Scores of 100 or more",
+      "type": "integer"
+     },
+     {
+      "name": "ducks",
+      "description": "Times out for 0",
+      "type": "integer"
+     },
+     {
+      "name": "fours",
+      "description": "Fours",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     },
+     {
+      "name": "highest_score",
+      "description": "Highest score",
+      "type": "integer"
+     },
+     {
+      "name": "high_score_not_out",
+      "description": "True if the highest score was not out",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "career-bowling",
+   "path": "data/career-bowling.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career bowling of every player who bowled.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "spells",
+      "description": "Innings bowled",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "maidens",
+      "description": "Maiden overs",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded",
+      "description": "Runs conceded (byes and leg-byes not charged to the bowler)",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "average",
+      "description": "Runs per dismissal (batting), runs per wicket (bowling)",
+      "type": "number"
+     },
+     {
+      "name": "economy",
+      "description": "Runs conceded per over",
+      "type": "number"
+     },
+     {
+      "name": "balls_per_wicket",
+      "description": "Legal balls per wicket",
+      "type": "number"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     },
+     {
+      "name": "wides",
+      "description": "Wides",
+      "type": "integer"
+     },
+     {
+      "name": "no_balls",
+      "description": "No-balls",
+      "type": "integer"
+     },
+     {
+      "name": "best_wickets",
+      "description": "Wickets of the best figures",
+      "type": "integer"
+     },
+     {
+      "name": "best_runs",
+      "description": "Runs of the best figures",
+      "type": "integer"
+     },
+     {
+      "name": "four_wicket_hauls",
+      "description": "Matches with exactly four wickets",
+      "type": "integer"
+     },
+     {
+      "name": "five_wicket_hauls",
+      "description": "Matches with five wickets or more",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-batting",
+   "path": "data/season-batting.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Batting of every player in every season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "not_outs",
+      "description": "Innings not out",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "average",
+      "description": "Runs per dismissal (batting), runs per wicket (bowling)",
+      "type": "number"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     },
+     {
+      "name": "fifties",
+      "description": "Scores from 50 to 99",
+      "type": "integer"
+     },
+     {
+      "name": "hundreds",
+      "description": "Scores of 100 or more",
+      "type": "integer"
+     },
+     {
+      "name": "ducks",
+      "description": "Times out for 0",
+      "type": "integer"
+     },
+     {
+      "name": "fours",
+      "description": "Fours",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     },
+     {
+      "name": "highest_score",
+      "description": "Highest score",
+      "type": "integer"
+     },
+     {
+      "name": "high_score_not_out",
+      "description": "True if the highest score was not out",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "season-bowling",
+   "path": "data/season-bowling.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Bowling of every player in every season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "spells",
+      "description": "Innings bowled",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "maidens",
+      "description": "Maiden overs",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded",
+      "description": "Runs conceded (byes and leg-byes not charged to the bowler)",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "average",
+      "description": "Runs per dismissal (batting), runs per wicket (bowling)",
+      "type": "number"
+     },
+     {
+      "name": "economy",
+      "description": "Runs conceded per over",
+      "type": "number"
+     },
+     {
+      "name": "balls_per_wicket",
+      "description": "Legal balls per wicket",
+      "type": "number"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     },
+     {
+      "name": "wides",
+      "description": "Wides",
+      "type": "integer"
+     },
+     {
+      "name": "no_balls",
+      "description": "No-balls",
+      "type": "integer"
+     },
+     {
+      "name": "best_wickets",
+      "description": "Wickets of the best figures",
+      "type": "integer"
+     },
+     {
+      "name": "best_runs",
+      "description": "Runs of the best figures",
+      "type": "integer"
+     },
+     {
+      "name": "four_wicket_hauls",
+      "description": "Matches with exactly four wickets",
+      "type": "integer"
+     },
+     {
+      "name": "five_wicket_hauls",
+      "description": "Matches with five wickets or more",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fielding",
+   "path": "data/fielding.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Catches, stumpings and run-outs by season (season 0 = career).",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "catches",
+      "description": "Catches, not as a substitute",
+      "type": "integer"
+     },
+     {
+      "name": "stumpings",
+      "description": "Stumpings",
+      "type": "integer"
+     },
+     {
+      "name": "run_outs",
+      "description": "Run-outs in which the player took part",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "batting-by-phase",
+   "path": "data/batting-by-phase.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career batting in powerplay, middle and death overs, 30 balls or more in the phase.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "phase",
+      "description": "powerplay (overs 1-6), middle (7-15), death (16-20)",
+      "type": "string"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "times_out",
+      "description": "Dismissals",
+      "type": "integer"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     },
+     {
+      "name": "fours",
+      "description": "Fours",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "bowling-by-phase",
+   "path": "data/bowling-by-phase.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career bowling in powerplay, middle and death overs, 30 balls or more in the phase.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "phase",
+      "description": "powerplay (overs 1-6), middle (7-15), death (16-20)",
+      "type": "string"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded",
+      "description": "Runs conceded (byes and leg-byes not charged to the bowler)",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "economy",
+      "description": "Runs conceded per over",
+      "type": "number"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "batting-by-opponent",
+   "path": "data/batting-by-opponent.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career batting of every player against every franchise.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opposing franchise",
+      "type": "string"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "times_out",
+      "description": "Dismissals",
+      "type": "integer"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     },
+     {
+      "name": "highest_score",
+      "description": "Highest score",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "bowling-by-opponent",
+   "path": "data/bowling-by-opponent.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career bowling of every player against every franchise.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opposing franchise",
+      "type": "string"
+     },
+     {
+      "name": "spells",
+      "description": "Innings bowled",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded",
+      "description": "Runs conceded (byes and leg-byes not charged to the bowler)",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "economy",
+      "description": "Runs conceded per over",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "batting-by-position",
+   "path": "data/batting-by-position.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career batting of every player at each place in the order.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Place in the league table, or in the batting order",
+      "type": "integer"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "times_out",
+      "description": "Dismissals",
+      "type": "integer"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     },
+     {
+      "name": "highest_score",
+      "description": "Highest score",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "batting-by-venue",
+   "path": "data/batting-by-venue.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career batting of every player at each ground, three innings or more.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "ground",
+      "description": "Ground (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "times_out",
+      "description": "Dismissals",
+      "type": "integer"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     },
+     {
+      "name": "highest_score",
+      "description": "Highest score",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "chasing-and-setting",
+   "path": "data/chasing-and-setting.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career batting split between first innings and chases.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "situation",
+      "description": "batting first or chasing",
+      "type": "string"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "times_out",
+      "description": "Dismissals",
+      "type": "integer"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dismissals",
+   "path": "data/dismissals.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "How every batter has been dismissed.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "how_out",
+      "description": "Kind of dismissal",
+      "type": "string"
+     },
+     {
+      "name": "times",
+      "description": "Number of times",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "wicket-types",
+   "path": "data/wicket-types.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The kinds of wicket of every bowler.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "description": "Kind of wicket",
+      "type": "string"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "duels",
+   "path": "data/duels.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Batter against bowler, every pair with 12 balls or more between them.",
+   "schema": {
+    "fields": [
+     {
+      "name": "batter",
+      "description": "Batter",
+      "type": "string"
+     },
+     {
+      "name": "batter_slug",
+      "description": "Address of the batter on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "bowler",
+      "description": "Bowler",
+      "type": "string"
+     },
+     {
+      "name": "bowler_slug",
+      "description": "Address of the bowler on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "dismissals",
+      "description": "Times the bowler dismissed the batter",
+      "type": "integer"
+     },
+     {
+      "name": "strike_rate",
+      "description": "Runs per 100 balls faced",
+      "type": "number"
+     },
+     {
+      "name": "average",
+      "description": "Runs per dismissal (batting), runs per wicket (bowling)",
+      "type": "number"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     },
+     {
+      "name": "fours",
+      "description": "Fours",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     },
+     {
+      "name": "first_season",
+      "description": "First season counted",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Last season counted",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "player-of-the-match",
+   "path": "data/player-of-the-match.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every player-of-the-match award.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "hundreds",
+   "path": "data/hundreds.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every hundred.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "not_out",
+      "description": "True if not out",
+      "type": "boolean"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "fours",
+      "description": "Fours",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opposing franchise",
+      "type": "string"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "boolean"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "four-wicket-hauls",
+   "path": "data/four-wicket-hauls.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every haul of four wickets or more.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded",
+      "description": "Runs conceded (byes and leg-byes not charged to the bowler)",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "dot_balls",
+      "description": "Balls without a run",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opposing franchise",
+      "type": "string"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "boolean"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fastest-fifties",
+   "path": "data/fastest-fifties.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every fifty with the balls it took to reach 50.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "balls_to_mark",
+      "description": "Balls faced to reach the mark",
+      "type": "integer"
+     },
+     {
+      "name": "final_score",
+      "description": "Score at the end of the innings",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opposing franchise",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "fastest-hundreds",
+   "path": "data/fastest-hundreds.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every hundred with the balls it took to reach 100.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "balls_to_mark",
+      "description": "Balls faced to reach the mark",
+      "type": "integer"
+     },
+     {
+      "name": "final_score",
+      "description": "Score at the end of the innings",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opposing franchise",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "partnerships",
+   "path": "data/partnerships.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every stand of 50 or more.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_a",
+      "description": "First batter of the pair",
+      "type": "string"
+     },
+     {
+      "name": "player_b",
+      "description": "Second batter of the pair",
+      "type": "string"
+     },
+     {
+      "name": "wicket",
+      "description": "Wicket of the stand, 1 = opening",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "balls",
+      "description": "Balls: faced (no wides) for batters, legal for bowlers",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opposing franchise",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "description": "Date of the match",
+      "type": "string"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "batting-pairs",
+   "path": "data/batting-pairs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Runs added together by every pair with five stands or more.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_a",
+      "description": "First batter of the pair",
+      "type": "string"
+     },
+     {
+      "name": "player_b",
+      "description": "Second batter of the pair",
+      "type": "string"
+     },
+     {
+      "name": "stands",
+      "description": "Stands together",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "runs_per_stand",
+      "description": "Average stand",
+      "type": "number"
+     },
+     {
+      "name": "best_stand",
+      "description": "Best stand",
+      "type": "integer"
+     },
+     {
+      "name": "stands_of_50",
+      "description": "Stands of 50 or more",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-seasons",
+   "path": "data/team-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every franchise in every season: results, scoring rate with bat and ball.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "team_slug",
+      "description": "Address of the franchise on cricketnightly.com/clubs/",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Matches lost",
+      "type": "integer"
+     },
+     {
+      "name": "runs_scored",
+      "description": "Runs scored",
+      "type": "integer"
+     },
+     {
+      "name": "runs_per_over",
+      "description": "Runs per six legal balls, extras included",
+      "type": "number"
+     },
+     {
+      "name": "wickets_lost",
+      "description": "Wickets lost",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded",
+      "description": "Runs conceded (byes and leg-byes not charged to the bowler)",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded_per_over",
+      "description": "Runs conceded per over, extras included",
+      "type": "number"
+     },
+     {
+      "name": "wickets_taken",
+      "description": "Wickets taken, run-outs included",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "head-to-head",
+   "path": "data/head-to-head.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every pair of franchises: matches, wins each, playoff meetings.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team_a",
+      "description": "First side",
+      "type": "string"
+     },
+     {
+      "name": "team_b",
+      "description": "Second side",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "team_a_won",
+      "description": "Wins of team A",
+      "type": "integer"
+     },
+     {
+      "name": "team_b_won",
+      "description": "Wins of team B",
+      "type": "integer"
+     },
+     {
+      "name": "playoff_matches",
+      "description": "Meetings in playoffs and finals",
+      "type": "integer"
+     },
+     {
+      "name": "first_season",
+      "description": "First season counted",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Last season counted",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-phases",
+   "path": "data/team-phases.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every franchise by season and phase, batting and bowling.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "discipline",
+      "description": "batting or bowling",
+      "type": "string"
+     },
+     {
+      "name": "phase",
+      "description": "powerplay (overs 1-6), middle (7-15), death (16-20)",
+      "type": "string"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "runs_per_over",
+      "description": "Runs per six legal balls, extras included",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-venues",
+   "path": "data/team-venues.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every franchise at every ground.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "ground",
+      "description": "Ground (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Matches lost",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-toss",
+   "path": "data/team-toss.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every franchise and the toss: what it chose and how it ended.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "toss",
+      "description": "Toss won or lost, and the choice",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     },
+     {
+      "name": "lost",
+      "description": "Matches lost",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "venues",
+   "path": "data/venues.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every ground: matches, average scores, share of chases won, highest total.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ground",
+      "description": "Ground (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "venue_slug",
+      "description": "Address of the ground on cricketnightly.com/grounds/",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "country",
+      "description": "Country",
+      "type": "string"
+     },
+     {
+      "name": "first_season",
+      "description": "First season counted",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Last season counted",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "average_first_innings",
+      "description": "Average first innings, full matches",
+      "type": "number"
+     },
+     {
+      "name": "average_second_innings",
+      "description": "Average second innings, full matches",
+      "type": "number"
+     },
+     {
+      "name": "decided",
+      "description": "Matches with a winner",
+      "type": "integer"
+     },
+     {
+      "name": "won_by_chasing",
+      "description": "Matches won by the side batting second",
+      "type": "integer"
+     },
+     {
+      "name": "highest_total",
+      "description": "Highest total of a side",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "venue-seasons",
+   "path": "data/venue-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every ground season by season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ground",
+      "description": "Ground (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "average_first_innings",
+      "description": "Average first innings, full matches",
+      "type": "number"
+     },
+     {
+      "name": "average_second_innings",
+      "description": "Average second innings, full matches",
+      "type": "number"
+     },
+     {
+      "name": "decided",
+      "description": "Matches with a winner",
+      "type": "integer"
+     },
+     {
+      "name": "won_by_chasing",
+      "description": "Matches won by the side batting second",
+      "type": "integer"
+     },
+     {
+      "name": "highest_total",
+      "description": "Highest total of a side",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "venue-phases",
+   "path": "data/venue-phases.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scoring rate and wickets by phase at every ground.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ground",
+      "description": "Ground (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "phase",
+      "description": "powerplay (overs 1-6), middle (7-15), death (16-20)",
+      "type": "string"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "runs_per_over",
+      "description": "Runs per six legal balls, extras included",
+      "type": "number"
+     },
+     {
+      "name": "balls_per_wicket",
+      "description": "Legal balls per wicket",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "over-profile",
+   "path": "data/over-profile.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "What each of the 20 overs is worth, season by season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "over_number",
+      "description": "Over, 1 to 20",
+      "type": "integer"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     },
+     {
+      "name": "runs_per_over",
+      "description": "Runs per six legal balls, extras included",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "phase-seasons",
+   "path": "data/phase-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scoring rate and wickets by phase in every season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "phase",
+      "description": "powerplay (overs 1-6), middle (7-15), death (16-20)",
+      "type": "string"
+     },
+     {
+      "name": "runs",
+      "description": "Runs",
+      "type": "integer"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     },
+     {
+      "name": "runs_per_over",
+      "description": "Runs per six legal balls, extras included",
+      "type": "number"
+     },
+     {
+      "name": "sixes",
+      "description": "Sixes",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "toss-seasons",
+   "path": "data/toss-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The toss in every season: the choice and the result.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "toss_decision",
+      "description": "bat or field",
+      "type": "string"
+     },
+     {
+      "name": "matches",
+      "description": "Matches",
+      "type": "integer"
+     },
+     {
+      "name": "won_by_toss_winner",
+      "description": "Matches won by the side that won the toss",
+      "type": "integer"
+     },
+     {
+      "name": "decided",
+      "description": "Matches with a winner",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "chase-by-target",
+   "path": "data/chase-by-target.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Chases won by size of target, full matches only.",
+   "schema": {
+    "fields": [
+     {
+      "name": "target_from",
+      "description": "Smallest target of the band",
+      "type": "integer"
+     },
+     {
+      "name": "target_to",
+      "description": "Largest target of the band",
+      "type": "integer"
+     },
+     {
+      "name": "chases",
+      "description": "Chases",
+      "type": "integer"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "powerplay-wickets",
+   "path": "data/powerplay-wickets.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Total and result by wickets lost in the powerplay.",
+   "schema": {
+    "fields": [
+     {
+      "name": "wickets_lost",
+      "description": "Wickets lost",
+      "type": "integer"
+     },
+     {
+      "name": "innings",
+      "description": "Innings batted, or 1 or 2 for the innings of the match",
+      "type": "integer"
+     },
+     {
+      "name": "cases",
+      "description": "Innings counted",
+      "type": "integer"
+     },
+     {
+      "name": "average_total",
+      "description": "Average total",
+      "type": "number"
+     },
+     {
+      "name": "won",
+      "description": "Matches or chases won",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dismissal-seasons",
+   "path": "data/dismissal-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "How wickets fell in every season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "kind",
+      "description": "Kind of wicket",
+      "type": "string"
+     },
+     {
+      "name": "wickets",
+      "description": "Wickets",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "extras",
+   "path": "data/extras.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Wides, no-balls, byes and leg-byes by season and bowling side.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "IPL season, calendar year (0 = career)",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "wides",
+      "description": "Wides",
+      "type": "integer"
+     },
+     {
+      "name": "no_balls",
+      "description": "No-balls",
+      "type": "integer"
+     },
+     {
+      "name": "byes",
+      "description": "Byes",
+      "type": "integer"
+     },
+     {
+      "name": "leg_byes",
+      "description": "Leg-byes",
+      "type": "integer"
+     },
+     {
+      "name": "runs_conceded",
+      "description": "Runs conceded (byes and leg-byes not charged to the bowler)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "rare-nights",
+   "path": "data/rare-nights.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "How often the rarest feats have happened.",
+   "schema": {
+    "fields": [
+     {
+      "name": "feat",
+      "description": "The feat",
+      "type": "string"
+     },
+     {
+      "name": "times",
+      "description": "Number of times",
+      "type": "integer"
+     },
+     {
+      "name": "out_of",
+      "description": "Matches or innings in which it could have happened",
+      "type": "integer"
+     },
+     {
+      "name": "seasons",
+      "description": "Seasons in which it happened",
+      "type": "string"
+     },
+     {
+      "name": "latest",
+      "description": "Latest author",
+      "type": "string"
+     },
+     {
+      "name": "latest_season",
+      "description": "Season of the latest case",
+      "type": "integer"
+     },
+     {
+      "name": "match_slug",
+      "description": "Address of the match on cricketnightly.com/matches/",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "milestones",
+   "path": "data/milestones.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Round numbers within reach next season at the recent pace of each player.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "measure",
+      "description": "What is counted",
+      "type": "string"
+     },
+     {
+      "name": "now",
+      "description": "Count today",
+      "type": "integer"
+     },
+     {
+      "name": "target",
+      "description": "Round number",
+      "type": "integer"
+     },
+     {
+      "name": "missing",
+      "description": "Distance from the round number",
+      "type": "integer"
+     },
+     {
+      "name": "recent_pace_per_match",
+      "description": "Pace of the last two seasons played",
+      "type": "number"
+     },
+     {
+      "name": "matches_needed",
+      "description": "Matches needed at that pace",
+      "type": "integer"
+     },
+     {
+      "name": "would_be_first",
+      "description": "True if nobody has reached it",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "squads",
+   "path": "data/squads.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Squads for the coming season, as far as announced.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Franchise (latest name)",
+      "type": "string"
+     },
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "came_by",
+      "description": "How the player joined the squad",
+      "type": "string"
+     },
+     {
+      "name": "captain",
+      "description": "True for the captain",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "similar-players",
+   "path": "data/similar-players.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The five most similar records of every batter or bowler with 300 balls or more.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player",
+      "description": "Player, the name in common use",
+      "type": "string"
+     },
+     {
+      "name": "player_slug",
+      "description": "Address of the player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "discipline",
+      "description": "batting or bowling",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "description": "Rank, 1 = most similar",
+      "type": "integer"
+     },
+     {
+      "name": "similar_player",
+      "description": "Similar player",
+      "type": "string"
+     },
+     {
+      "name": "similar_player_slug",
+      "description": "Address of the similar player on cricketnightly.com/players/",
+      "type": "string"
+     },
+     {
+      "name": "similarity",
+      "description": "Similarity from 0 to 100 (100 = identical record)",
+      "type": "number"
+     }
+    ]
+   }
+  }
+ ]
+}

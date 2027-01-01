@@ -1,0 +1,1333 @@
+player,player_slug,situation,innings,runs,balls,times_out,strike_rate
+Aakash Chopra,aakash-chopra,batting first,5,51,68,5,75
+Aakash Chopra,aakash-chopra,chasing,1,2,3,1,66.67
+Aaron Finch,aaron-finch,batting first,48,1104,888,44,124.32
+Aaron Finch,aaron-finch,chasing,42,987,743,39,132.84
+AB de Villiers,ab-de-villiers,batting first,88,3163,1953,69,161.96
+AB de Villiers,ab-de-villiers,chasing,82,1999,1450,61,137.86
+Abdul Basith,abdul-basith,chasing,1,1,1,0,100
+Abdul Samad,abdul-samad,batting first,31,497,320,22,155.31
+Abdul Samad,abdul-samad,chasing,29,360,256,22,140.63
+Abdur Razzak,abdur-razzak,chasing,1,0,2,0,0
+Abhijeet Tomar,abhijeet-tomar,chasing,1,4,8,1,50
+Abhimanyu Mithun,abhimanyu-mithun,batting first,3,8,5,1,160
+Abhimanyu Mithun,abhimanyu-mithun,chasing,5,26,21,4,123.81
+Abhinav Manohar,abhinav-manohar,batting first,14,236,177,14,133.33
+Abhinav Manohar,abhinav-manohar,chasing,6,56,58,5,96.55
+Abhinav Mukund,abhinav-mukund,batting first,1,19,21,1,90.48
+Abhinav Mukund,abhinav-mukund,chasing,1,0,1,1,0
+Abhishek Jhunjhunwala,abhishek-jhunjhunwala,batting first,8,142,129,6,110.08
+Abhishek Jhunjhunwala,abhishek-jhunjhunwala,chasing,8,75,81,7,92.59
+Abhishek Nayar,abhishek-nayar,batting first,23,357,304,17,117.43
+Abhishek Nayar,abhishek-nayar,chasing,27,315,273,21,115.38
+Abhishek Raut,abhishek-raut,batting first,8,79,69,4,114.49
+Abhishek Raut,abhishek-raut,chasing,8,115,98,5,117.35
+Abhishek Sharma,abhishek-sharma,batting first,47,1239,711,41,174.26
+Abhishek Sharma,abhishek-sharma,chasing,42,1140,678,40,168.14
+Abishek Porel,abishek-porel,batting first,16,457,298,14,153.36
+Abishek Porel,abishek-porel,chasing,17,312,231,16,135.06
+Abu Nechim,abu-nechim,batting first,1,4,2,1,200
+Abu Nechim,abu-nechim,chasing,5,32,24,0,133.33
+Adam Gilchrist,adam-gilchrist,batting first,41,943,740,40,127.43
+Adam Gilchrist,adam-gilchrist,chasing,39,1126,755,36,149.14
+Adam Milne,adam-milne,batting first,3,3,4,0,75
+Adam Milne,adam-milne,chasing,4,22,27,4,81.48
+Adam Voges,adam-voges,batting first,5,138,99,2,139.39
+Adam Voges,adam-voges,chasing,2,43,44,2,97.73
+Adam Zampa,adam-zampa,batting first,2,8,10,2,80
+Adam Zampa,adam-zampa,chasing,3,7,14,3,50
+Adil Rashid,adil-rashid,batting first,1,4,3,1,133.33
+Adil Rashid,adil-rashid,chasing,1,18,13,1,138.46
+Aditya Dole,aditya-dole,batting first,1,4,4,1,100
+Aditya Dole,aditya-dole,chasing,1,30,18,1,166.67
+Aditya Tare,aditya-tare,batting first,17,197,164,15,120.12
+Aditya Tare,aditya-tare,chasing,11,142,109,9,130.28
+Adrian Barath,adrian-barath,chasing,3,42,42,2,100
+Aiden Blizzard,aiden-blizzard,batting first,2,43,29,2,148.28
+Aiden Blizzard,aiden-blizzard,chasing,5,77,61,5,126.23
+Aiden Markram,aiden-markram,batting first,34,845,628,29,134.55
+Aiden Markram,aiden-markram,chasing,32,826,605,26,136.53
+Ajantha Mendis,ajantha-mendis,batting first,1,1,1,0,100
+Ajantha Mendis,ajantha-mendis,chasing,2,2,5,2,40
+Ajinkya Rahane,ajinkya-rahane,batting first,100,2762,2142,93,128.94
+Ajinkya Rahane,ajinkya-rahane,chasing,97,2605,2131,85,122.24
+Ajit Agarkar,ajit-agarkar,batting first,13,117,95,6,123.16
+Ajit Agarkar,ajit-agarkar,chasing,9,62,59,4,105.08
+Ajit Chandila,ajit-chandila,batting first,2,4,7,0,57.14
+Akash Deep,akash-deep,batting first,3,8,4,1,200
+Akash Deep,akash-deep,chasing,2,17,10,2,170
+Akash Madhwal,akash-madhwal,batting first,1,4,5,0,80
+Akash Madhwal,akash-madhwal,chasing,1,4,9,0,44.44
+Akeal Hosein,akeal-hosein,batting first,4,21,13,0,161.54
+Akila Dananjaya,akila-dananjaya,batting first,1,4,5,0,80
+Akshat Raghuwanshi,akshat-raghuwanshi,batting first,2,29,25,2,116
+Akshath Reddy,akshath-reddy,batting first,5,48,57,4,84.21
+Akshath Reddy,akshath-reddy,chasing,6,116,103,6,112.62
+Akshdeep Nath,akshdeep-nath,batting first,6,66,67,6,98.51
+Akshdeep Nath,akshdeep-nath,chasing,4,24,31,4,77.42
+Albie Morkel,albie-morkel,batting first,43,515,382,26,134.82
+Albie Morkel,albie-morkel,chasing,25,459,304,14,150.99
+Alex Carey,alex-carey,batting first,2,28,22,1,127.27
+Alex Carey,alex-carey,chasing,1,4,7,1,57.14
+Alex Hales,alex-hales,batting first,3,52,53,3,98.11
+Alex Hales,alex-hales,chasing,3,96,65,3,147.69
+Alfonso Thomas,alfonso-thomas,batting first,1,0,2,0,0
+Alfonso Thomas,alfonso-thomas,chasing,3,20,17,2,117.65
+Ali Murtaza,ali-murtaza,batting first,1,2,5,0,40
+Ali Murtaza,ali-murtaza,chasing,2,8,9,1,88.89
+Allah Ghazanfar,allah-ghazanfar,chasing,1,2,3,0,66.67
+Alzarri Joseph,alzarri-joseph,batting first,4,5,6,0,83.33
+Alzarri Joseph,alzarri-joseph,chasing,3,22,26,1,84.62
+Aman Hakim Khan,aman-hakim-khan,batting first,4,68,57,4,119.3
+Aman Hakim Khan,aman-hakim-khan,chasing,6,47,47,5,100
+Ambati Rayudu,ambati-rayudu,batting first,96,2147,1620,78,132.53
+Ambati Rayudu,ambati-rayudu,chasing,91,2201,1789,76,123.03
+Amit Mishra,amit-mishra,batting first,26,145,162,17,89.51
+Amit Mishra,amit-mishra,chasing,31,236,257,15,91.83
+Amit Paunikar,amit-paunikar,batting first,3,24,31,3,77.42
+Amit Paunikar,amit-paunikar,chasing,2,25,27,2,92.59
+Amit Singh,amit-singh,batting first,2,1,4,1,25
+Amit Singh,amit-singh,chasing,3,1,6,3,16.67
+Amit Uniyal,amit-uniyal,batting first,1,4,6,0,66.67
+Amit Uniyal,amit-uniyal,chasing,1,0,1,1,0
+André Nel,andre-nel,batting first,1,0,0,1,
+Andre Russell,andre-russell,batting first,61,1521,854,47,178.1
+Andre Russell,andre-russell,chasing,54,1130,668,47,169.16
+Andrew Flintoff,andrew-flintoff,batting first,1,22,13,0,169.23
+Andrew Flintoff,andrew-flintoff,chasing,2,40,40,2,100
+Andrew McDonald,andrew-mcdonald,batting first,5,74,54,3,137.04
+Andrew McDonald,andrew-mcdonald,chasing,4,49,46,2,106.52
+Andrew Symonds,andrew-symonds,batting first,19,622,456,13,136.4
+Andrew Symonds,andrew-symonds,chasing,17,352,294,14,119.73
+Andrew Tye,andrew-tye,batting first,7,38,39,5,97.44
+Andrew Tye,andrew-tye,chasing,6,53,37,4,143.24
+Angelo Mathews,angelo-mathews,batting first,25,410,311,17,131.83
+Angelo Mathews,angelo-mathews,chasing,17,314,264,14,118.94
+Angkrish Raghuvanshi,angkrish-raghuvanshi,batting first,19,624,405,17,154.07
+Angkrish Raghuvanshi,angkrish-raghuvanshi,chasing,11,261,203,9,128.57
+Aniket Choudhary,aniket-choudhary,batting first,1,15,12,0,125
+Aniket Choudhary,aniket-choudhary,chasing,2,10,8,1,125
+Aniket Verma,aniket-verma,batting first,15,281,161,12,174.53
+Aniket Verma,aniket-verma,chasing,5,34,35,3,97.14
+Anil Kumble,anil-kumble,batting first,7,11,15,2,73.33
+Anil Kumble,anil-kumble,chasing,10,24,32,1,75
+Anirudh Singh,anirudh-singh,batting first,2,40,40,2,100
+Anirudh Singh,anirudh-singh,chasing,2,23,26,2,88.46
+Anirudha Srikkanth,anirudha-srikkanth,batting first,10,109,96,6,113.54
+Anirudha Srikkanth,anirudha-srikkanth,chasing,3,27,17,2,158.82
+Ankeet Chavan,ankeet-chavan,batting first,2,8,9,1,88.89
+Ankeet Chavan,ankeet-chavan,chasing,1,4,2,1,200
+Ankit Bawne,ankit-bawne,batting first,1,12,12,0,100
+Ankit Rajpoot,ankit-rajpoot,batting first,3,7,16,3,43.75
+Ankit Rajpoot,ankit-rajpoot,chasing,4,19,25,2,76
+Ankit Sharma,ankit-sharma,batting first,5,58,47,4,123.4
+Ankit Sharma,ankit-sharma,chasing,5,29,20,3,145
+Ankit Soni,ankit-soni,batting first,3,7,9,2,77.78
+Anmolpreet Singh,anmolpreet-singh,batting first,4,80,67,4,119.4
+Anmolpreet Singh,anmolpreet-singh,chasing,5,59,48,5,122.92
+Anrich Nortje,anrich-nortje,batting first,6,17,15,3,113.33
+Anrich Nortje,anrich-nortje,chasing,12,32,35,4,91.43
+Anshul Kamboj,anshul-kamboj,batting first,5,17,21,2,80.95
+Anshul Kamboj,anshul-kamboj,chasing,5,57,31,1,183.87
+Anuj Rawat,anuj-rawat,batting first,12,166,122,8,136.07
+Anuj Rawat,anuj-rawat,chasing,9,152,145,8,104.83
+Anukul Roy,anukul-roy,batting first,7,31,26,4,119.23
+Anukul Roy,anukul-roy,chasing,7,47,38,4,123.68
+Anureet Singh,anureet-singh,batting first,3,11,8,0,137.5
+Anureet Singh,anureet-singh,chasing,5,25,39,4,64.1
+Anustup Majumdar,anustup-majumdar,batting first,1,30,20,1,150
+Anustup Majumdar,anustup-majumdar,chasing,3,57,56,3,101.79
+Arindam Ghosh,arindam-ghosh,batting first,1,7,7,1,100
+Arindam Ghosh,arindam-ghosh,chasing,1,0,1,1,0
+Arjun Tendulkar,arjun-tendulkar,batting first,1,5,5,0,100
+Arjun Tendulkar,arjun-tendulkar,chasing,1,13,9,1,144.44
+Arjun Yadav,arjun-yadav,batting first,5,46,35,5,131.43
+Arjun Yadav,arjun-yadav,chasing,1,3,4,0,75
+Arshad Khan,arshad-khan,batting first,8,58,42,5,138.1
+Arshad Khan,arshad-khan,chasing,6,89,57,2,156.14
+Arshdeep Singh,arshdeep-singh,batting first,8,23,29,3,79.31
+Arshdeep Singh,arshdeep-singh,chasing,7,9,18,3,50
+Arshin Kulkarni,arshin-kulkarni,batting first,2,17,25,2,68
+Arshin Kulkarni,arshin-kulkarni,chasing,2,9,8,2,112.5
+Arun Karthik,arun-karthik,batting first,3,24,25,1,96
+Arun Karthik,arun-karthik,chasing,5,27,26,4,103.85
+Asad Pathan,asad-pathan,batting first,3,2,6,2,33.33
+Asad Pathan,asad-pathan,chasing,4,37,17,3,217.65
+Ashish Nehra,ashish-nehra,batting first,12,6,18,3,33.33
+Ashish Nehra,ashish-nehra,chasing,10,35,44,4,79.55
+Ashish Reddy,ashish-reddy,batting first,13,166,113,7,146.9
+Ashish Reddy,ashish-reddy,chasing,10,114,80,8,142.5
+Ashley Noffke,ashley-noffke,chasing,1,9,10,1,90
+Ashok Dinda,ashok-dinda,batting first,8,7,22,5,31.82
+Ashok Dinda,ashok-dinda,chasing,9,19,26,5,73.08
+Ashok Menaria,ashok-menaria,batting first,15,250,228,14,109.65
+Ashok Menaria,ashok-menaria,chasing,8,151,128,7,117.97
+Ashok Sharma,ashok-sharma,chasing,2,1,4,0,25
+Ashton Turner,ashton-turner,batting first,1,0,1,1,0
+Ashton Turner,ashton-turner,chasing,5,24,27,4,88.89
+Ashutosh Sharma,ashutosh-sharma,batting first,11,203,131,9,154.96
+Ashutosh Sharma,ashutosh-sharma,chasing,15,361,203,10,177.83
+Ashwani Kumar,ashwani-kumar,chasing,1,1,6,0,16.67
+Atharva Taide,atharva-taide,batting first,4,109,68,4,160.29
+Atharva Taide,atharva-taide,chasing,6,151,109,6,138.53
+Auqib Nabi,auqib-nabi,chasing,2,14,4,1,350
+Avesh Khan,avesh-khan,batting first,8,17,14,2,121.43
+Avesh Khan,avesh-khan,chasing,10,51,29,2,175.86
+Axar Patel,axar-patel,batting first,67,1031,811,45,127.13
+Axar Patel,axar-patel,chasing,68,1058,751,51,140.88
+Ayush Badoni,ayush-badoni,batting first,31,740,511,24,144.81
+Ayush Badoni,ayush-badoni,chasing,25,438,325,22,134.77
+Ayush Mhatre,ayush-mhatre,batting first,9,316,174,9,181.61
+Ayush Mhatre,ayush-mhatre,chasing,4,125,66,4,189.39
+Azhar Bilakhia,azhar-bilakhia,batting first,3,29,39,3,74.36
+Azhar Bilakhia,azhar-bilakhia,chasing,4,40,46,2,86.96
+Azhar Mahmood,azhar-mahmood,batting first,12,236,176,11,134.09
+Azhar Mahmood,azhar-mahmood,chasing,9,152,127,8,119.69
+Azmatullah Omarzai,azmatullah-omarzai,batting first,6,111,67,5,165.67
+Azmatullah Omarzai,azmatullah-omarzai,chasing,5,40,34,5,117.65
+Baba Indrajith,baba-indrajith,batting first,1,6,8,1,75
+Baba Indrajith,baba-indrajith,chasing,2,15,22,2,68.18
+Balachandra Akhil,balachandra-akhil,batting first,5,31,27,3,114.81
+Balachandra Akhil,balachandra-akhil,chasing,6,45,28,3,160.71
+Basil Thampi,basil-thampi,batting first,6,21,24,1,87.5
+Basil Thampi,basil-thampi,chasing,2,11,11,0,100
+Ben Cutting,ben-cutting,batting first,11,145,83,7,174.7
+Ben Cutting,ben-cutting,chasing,6,93,58,4,160.34
+Ben Dunk,ben-dunk,batting first,1,15,14,1,107.14
+Ben Dunk,ben-dunk,chasing,2,25,21,2,119.05
+Ben Hilfenhaus,ben-hilfenhaus,batting first,1,0,0,0,
+Ben Laughlin,ben-laughlin,batting first,1,1,3,0,33.33
+Ben Laughlin,ben-laughlin,chasing,3,4,10,2,40
+Ben Rohrer,ben-rohrer,batting first,3,91,67,2,135.82
+Ben Rohrer,ben-rohrer,chasing,5,102,73,4,139.73
+Ben Stokes,ben-stokes,batting first,20,351,297,18,118.18
+Ben Stokes,ben-stokes,chasing,24,584,401,20,145.64
+Beuran Hendricks,beuran-hendricks,batting first,2,1,3,1,33.33
+Beuran Hendricks,beuran-hendricks,chasing,1,0,0,0,
+Bhanuka Rajapaksa,bhanuka-rajapaksa,batting first,9,181,129,8,140.31
+Bhanuka Rajapaksa,bhanuka-rajapaksa,chasing,4,96,62,4,154.84
+Bharat Chipli,bharat-chipli,batting first,13,158,139,9,113.67
+Bharat Chipli,bharat-chipli,chasing,8,122,112,6,108.93
+Bhargav Bhatt,bhargav-bhatt,batting first,1,6,2,0,300
+Bhargav Bhatt,bhargav-bhatt,chasing,1,0,5,1,0
+Bhuvneshwar Kumar,bhuvneshwar-kumar,batting first,39,137,147,17,93.2
+Bhuvneshwar Kumar,bhuvneshwar-kumar,chasing,39,217,230,21,94.35
+Billy Stanlake,billy-stanlake,chasing,1,5,2,0,250
+Biplab Samantray,biplab-samantray,batting first,6,110,99,4,111.11
+Biplab Samantray,biplab-samantray,chasing,2,15,14,1,107.14
+Bipul Sharma,bipul-sharma,batting first,9,68,50,4,136
+Bipul Sharma,bipul-sharma,chasing,8,119,73,4,163.01
+Bodapati Sumanth,bodapati-sumanth,batting first,2,13,16,0,81.25
+Bodapati Sumanth,bodapati-sumanth,chasing,2,22,21,1,104.76
+BR Sharath,br-sharath,chasing,1,2,5,1,40
+Brad Haddin,brad-haddin,batting first,1,18,11,1,163.64
+Brad Hodge,brad-hodge,batting first,32,654,550,21,118.91
+Brad Hodge,brad-hodge,chasing,31,746,568,21,131.34
+Brad Hogg,brad-hogg,batting first,1,0,0,0,
+Brad Hogg,brad-hogg,chasing,5,22,22,3,100
+Brainder Sran,brainder-sran,batting first,5,2,3,0,66.67
+Brainder Sran,brainder-sran,chasing,4,8,11,1,72.73
+Brendon McCullum,brendon-mccullum,batting first,59,1681,1281,56,131.23
+Brendon McCullum,brendon-mccullum,chasing,50,1199,905,48,132.49
+Brett Lee,brett-lee,batting first,11,64,50,5,128
+Brett Lee,brett-lee,chasing,8,60,47,5,127.66
+Brijesh Sharma,brijesh-sharma,batting first,1,1,3,0,33.33
+Brijesh Sharma,brijesh-sharma,chasing,1,1,1,0,100
+C Ganapathy,c-ganapathy,chasing,1,0,0,0,
+Callum Ferguson,callum-ferguson,batting first,4,42,51,4,82.35
+Callum Ferguson,callum-ferguson,chasing,4,56,66,2,84.85
+Cameron Green,cameron-green,batting first,21,618,407,13,151.84
+Cameron Green,cameron-green,chasing,21,411,274,14,150
+Cameron White,cameron-white,batting first,26,666,473,19,140.8
+Cameron White,cameron-white,chasing,19,288,282,17,102.13
+Carlos Brathwaite,carlos-brathwaite,batting first,10,147,83,9,177.11
+Carlos Brathwaite,carlos-brathwaite,chasing,4,34,28,4,121.43
+Chamara Kapugedera,chamara-kapugedera,batting first,2,8,14,2,57.14
+Chamara Kapugedera,chamara-kapugedera,chasing,1,8,9,1,88.89
+Chamara Silva,chamara-silva,batting first,2,23,12,1,191.67
+Chamara Silva,chamara-silva,chasing,1,17,14,1,121.43
+Chaminda Vaas,chaminda-vaas,batting first,8,62,58,6,106.9
+Chaminda Vaas,chaminda-vaas,chasing,3,19,15,2,126.67
+Chandan Madan,chandan-madan,batting first,1,15,19,1,78.95
+Charl Langeveldt,charl-langeveldt,chasing,2,8,9,2,88.89
+Chetan Sakariya,chetan-sakariya,batting first,4,15,20,4,75
+Chetan Sakariya,chetan-sakariya,chasing,4,5,11,2,45.45
+Chetanya Nanda,chetanya-nanda,chasing,1,0,1,1,0
+Cheteshwar Pujara,cheteshwar-pujara,batting first,12,208,207,12,100.48
+Cheteshwar Pujara,cheteshwar-pujara,chasing,10,182,184,7,98.91
+Chris Gayle,chris-gayle,batting first,76,2873,1873,71,153.39
+Chris Gayle,chris-gayle,chasing,65,2092,1460,54,143.29
+Chris Jordan,chris-jordan,batting first,7,53,49,5,108.16
+Chris Jordan,chris-jordan,chasing,6,28,28,5,100
+Chris Lynn,chris-lynn,batting first,19,619,459,18,134.86
+Chris Lynn,chris-lynn,chasing,23,710,486,21,146.09
+Chris Morris,chris-morris,batting first,24,283,189,16,149.74
+Chris Morris,chris-morris,chasing,27,335,209,12,160.29
+Chris Woakes,chris-woakes,batting first,6,49,49,4,100
+Chris Woakes,chris-woakes,chasing,6,29,28,2,103.57
+Clint McKay,clint-mckay,batting first,1,8,15,1,53.33
+CM Gautam,cm-gautam,batting first,6,78,70,5,111.43
+CM Gautam,cm-gautam,chasing,7,91,80,5,113.75
+Colin de Grandhomme,colin-de-grandhomme,batting first,10,133,78,8,170.51
+Colin de Grandhomme,colin-de-grandhomme,chasing,11,170,147,8,115.65
+Colin Ingram,colin-ingram,batting first,5,78,61,4,127.87
+Colin Ingram,colin-ingram,chasing,10,127,119,8,106.72
+Colin Munro,colin-munro,batting first,7,118,86,7,137.21
+Colin Munro,colin-munro,chasing,5,59,55,5,107.27
+Cooper Connolly,cooper-connolly,batting first,5,176,110,5,160
+Cooper Connolly,cooper-connolly,chasing,8,315,191,6,164.92
+Corbin Bosch,corbin-bosch,batting first,5,95,59,2,161.02
+Corbin Bosch,corbin-bosch,chasing,1,2,4,1,50
+Corey Anderson,corey-anderson,batting first,16,307,251,12,122.31
+Corey Anderson,corey-anderson,chasing,13,231,172,10,134.3
+D'Arcy Short,d-arcy-short,batting first,5,67,69,5,97.1
+D'Arcy Short,d-arcy-short,chasing,2,48,30,2,160
+Dale Steyn,dale-steyn,batting first,21,91,68,10,133.82
+Dale Steyn,dale-steyn,chasing,16,76,92,12,82.61
+Damien Martyn,damien-martyn,batting first,1,19,24,1,79.17
+Dan Christian,dan-christian,batting first,26,327,280,21,116.79
+Dan Christian,dan-christian,chasing,15,133,118,10,112.71
+Daniel Harris,daniel-harris,batting first,2,66,58,2,113.79
+Daniel Harris,daniel-harris,chasing,2,45,43,2,104.65
+Daniel Sams,daniel-sams,batting first,4,15,9,2,166.67
+Daniel Sams,daniel-sams,chasing,9,29,35,7,82.86
+Daniel Vettori,daniel-vettori,batting first,8,59,58,5,101.72
+Daniel Vettori,daniel-vettori,chasing,9,62,55,3,112.73
+Danish Malewar,danish-malewar,batting first,1,2,4,1,50
+Danish Malewar,danish-malewar,chasing,1,0,1,1,0
+Darren Bravo,darren-bravo,chasing,1,6,5,0,120
+Darren Lehmann,darren-lehmann,batting first,1,1,2,1,50
+Darren Lehmann,darren-lehmann,chasing,1,17,16,1,106.25
+Darren Sammy,darren-sammy,batting first,12,220,178,11,123.6
+Darren Sammy,darren-sammy,chasing,8,75,63,4,119.05
+Darshan Nalkande,darshan-nalkande,chasing,2,12,12,2,100
+Daryl Mitchell,daryl-mitchell,batting first,9,181,151,7,119.87
+Daryl Mitchell,daryl-mitchell,chasing,6,170,116,6,146.55
+Dasun Shanaka,dasun-shanaka,batting first,5,56,42,4,133.33
+Dasun Shanaka,dasun-shanaka,chasing,3,33,30,3,110
+David Hussey,david-hussey,batting first,36,739,617,30,119.77
+David Hussey,david-hussey,chasing,25,583,458,19,127.29
+David Miller,david-miller,batting first,73,1373,1024,51,134.08
+David Miller,david-miller,chasing,72,1915,1333,41,143.66
+David Payne,david-payne,batting first,1,6,5,0,120
+David Warner,david-warner,batting first,87,3280,2383,78,137.64
+David Warner,david-warner,chasing,97,3285,2314,84,141.96
+David Wiese,david-wiese,batting first,5,48,28,2,171.43
+David Wiese,david-wiese,chasing,6,100,73,3,136.99
+David Willey,david-willey,batting first,1,4,2,0,200
+David Willey,david-willey,chasing,4,49,60,2,81.67
+Davy Jacobs,davy-jacobs,batting first,5,69,76,5,90.79
+Davy Jacobs,davy-jacobs,chasing,2,23,22,2,104.55
+Dawid Malan,dawid-malan,batting first,1,26,26,1,100
+Debabrata Das,debabrata-das,batting first,10,184,160,8,115
+Debabrata Das,debabrata-das,chasing,12,120,101,6,118.81
+Deepak Chahar,deepak-chahar,batting first,9,51,42,2,121.43
+Deepak Chahar,deepak-chahar,chasing,12,91,61,8,149.18
+Deepak Hooda,deepak-hooda,batting first,53,852,628,44,135.67
+Deepak Hooda,deepak-hooda,chasing,48,644,544,41,118.38
+Devdutt Padikkal,devdutt-padikkal,batting first,53,1323,1006,52,131.51
+Devdutt Padikkal,devdutt-padikkal,chasing,36,947,699,33,135.48
+Devon Conway,devon-conway,batting first,18,716,489,16,146.42
+Devon Conway,devon-conway,chasing,10,364,284,9,128.17
+Devraj Patil,devraj-patil,batting first,1,4,1,1,400
+Devraj Patil,devraj-patil,chasing,1,9,12,1,75
+Dewald Brevis,dewald-brevis,batting first,13,347,229,13,151.53
+Dewald Brevis,dewald-brevis,chasing,11,259,186,11,139.25
+Dhawal Kulkarni,dhawal-kulkarni,batting first,9,25,23,5,108.7
+Dhawal Kulkarni,dhawal-kulkarni,chasing,14,79,85,4,92.94
+Dhruv Jurel,dhruv-jurel,batting first,23,532,352,19,151.14
+Dhruv Jurel,dhruv-jurel,chasing,28,663,423,19,156.74
+Dhruv Shorey,dhruv-shorey,chasing,2,13,17,2,76.47
+Digvesh Rathi,digvesh-rathi,batting first,2,0,3,0,0
+Digvesh Rathi,digvesh-rathi,chasing,2,3,5,1,60
+Dilhara Fernando,dilhara-fernando,chasing,2,4,3,0,133.33
+Dillon du Preez,dillon-du-preez,batting first,1,10,13,1,76.92
+Dimitri Mascarenhas,dimitri-mascarenhas,batting first,5,44,47,4,93.62
+Dimitri Mascarenhas,dimitri-mascarenhas,chasing,6,35,31,5,112.9
+Dinesh Karthik,dinesh-karthik,batting first,122,2743,1996,100,137.42
+Dinesh Karthik,dinesh-karthik,chasing,112,2099,1581,84,132.76
+Dinesh Salunkhe,dinesh-salunkhe,batting first,1,26,20,0,130
+Dinesh Salunkhe,dinesh-salunkhe,chasing,2,7,4,2,175
+Dirk Nannes,dirk-nannes,chasing,3,4,13,1,30.77
+Dishant Yagnik,dishant-yagnik,batting first,12,138,100,7,138
+Dishant Yagnik,dishant-yagnik,chasing,5,32,37,3,86.49
+Doddapaneni Kalyankrishna,doddapaneni-kalyankrishna,batting first,1,3,8,1,37.5
+Dominic Thornely,dominic-thornely,batting first,3,38,47,2,80.85
+Dominic Thornely,dominic-thornely,chasing,1,1,6,0,16.67
+Domnic Joseph,domnic-joseph,batting first,1,1,3,1,33.33
+Domnic Joseph,domnic-joseph,chasing,1,0,0,0,
+Donavon Ferreira,donavon-ferreira,batting first,11,184,106,9,173.58
+Donavon Ferreira,donavon-ferreira,chasing,5,142,85,3,167.06
+Doug Bollinger,doug-bollinger,batting first,3,21,22,1,95.45
+Doug Bollinger,doug-bollinger,chasing,1,0,1,0,0
+Doug Bracewell,doug-bracewell,chasing,1,12,9,0,133.33
+Dushmantha Chameera,dushmantha-chameera,batting first,5,18,16,2,112.5
+Dushmantha Chameera,dushmantha-chameera,chasing,7,35,29,2,120.69
+Dwaine Pretorius,dwaine-pretorius,batting first,1,0,1,1,0
+Dwaine Pretorius,dwaine-pretorius,chasing,4,44,27,3,162.96
+Dwaraka Ravi Teja,dwaraka-ravi-teja,batting first,15,227,178,9,127.53
+Dwaraka Ravi Teja,dwaraka-ravi-teja,chasing,10,148,139,10,106.47
+Dwayne Bravo,dwayne-bravo,batting first,57,851,622,35,136.82
+Dwayne Bravo,dwayne-bravo,chasing,56,709,582,34,121.82
+Dwayne Smith,dwayne-smith,batting first,47,1105,898,46,123.05
+Dwayne Smith,dwayne-smith,chasing,42,1280,866,38,147.81
+Eklavya Dwivedi,eklavya-dwivedi,batting first,2,24,14,2,171.43
+Eoin Morgan,eoin-morgan,batting first,40,732,581,35,125.99
+Eoin Morgan,eoin-morgan,chasing,35,673,565,27,119.12
+Eshan Malinga,eshan-malinga,batting first,1,2,6,0,33.33
+Eshan Malinga,eshan-malinga,chasing,2,5,11,1,45.45
+Evin Lewis,evin-lewis,batting first,17,440,311,17,141.48
+Evin Lewis,evin-lewis,chasing,9,214,166,7,128.92
+Fabian Allen,fabian-allen,batting first,1,6,11,1,54.55
+Fabian Allen,fabian-allen,chasing,3,8,8,1,100
+Faf du Plessis,faf-du-plessis,batting first,76,2550,1896,71,134.49
+Faf du Plessis,faf-du-plessis,chasing,71,2223,1619,65,137.31
+Faiz Fazal,faiz-fazal,batting first,7,161,140,7,115
+Faiz Fazal,faiz-fazal,chasing,4,22,33,3,66.67
+Farhaan Behardien,farhaan-behardien,batting first,1,5,5,1,100
+Farhaan Behardien,farhaan-behardien,chasing,2,9,8,1,112.5
+Farveez Maharoof,farveez-maharoof,batting first,7,97,62,6,156.45
+Farveez Maharoof,farveez-maharoof,chasing,7,80,61,4,131.15
+Fazalhaq Farooqi,fazalhaq-farooqi,chasing,3,5,15,0,33.33
+Fidel Edwards,fidel-edwards,batting first,2,4,5,1,80
+Finn Allen,finn-allen,batting first,5,163,75,5,217.33
+Finn Allen,finn-allen,chasing,6,186,88,5,211.36
+Gautam Gambhir,gautam-gambhir,batting first,63,1757,1356,63,129.57
+Gautam Gambhir,gautam-gambhir,chasing,89,2460,2048,73,120.12
+George Bailey,george-bailey,batting first,21,417,308,16,135.39
+George Bailey,george-bailey,chasing,16,246,236,11,104.24
+George Garton,george-garton,batting first,2,0,1,1,0
+George Garton,george-garton,chasing,1,2,3,0,66.67
+George Linde,george-linde,batting first,2,23,17,2,135.29
+George Linde,george-linde,chasing,1,8,4,1,200
+Gerald Coetzee,gerald-coetzee,batting first,3,5,12,2,41.67
+Gerald Coetzee,gerald-coetzee,chasing,4,26,21,4,123.81
+Glenn Maxwell,glenn-maxwell,batting first,79,1655,1082,74,152.96
+Glenn Maxwell,glenn-maxwell,chasing,56,1164,735,44,158.37
+Glenn McGrath,glenn-mcgrath,chasing,3,4,5,1,80
+Glenn Phillips,glenn-phillips,batting first,6,49,48,5,102.08
+Glenn Phillips,glenn-phillips,chasing,7,83,61,6,136.07
+Gnaneshwara Rao,gnaneshwara-rao,chasing,1,19,17,1,111.76
+Graeme Smith,graeme-smith,batting first,11,369,285,10,129.47
+Graeme Smith,graeme-smith,chasing,18,370,383,16,96.61
+Graham Napier,graham-napier,batting first,1,15,16,1,93.75
+Gulbadin Naib,gulbadin-naib,batting first,1,19,15,1,126.67
+Gurkeerat Singh,gurkeerat-singh,batting first,19,267,213,15,125.35
+Gurkeerat Singh,gurkeerat-singh,chasing,13,244,209,9,116.75
+Halhadar Das,halhadar-das,chasing,1,2,5,1,40
+Hanuma Vihari,hanuma-vihari,batting first,11,105,128,10,82.03
+Hanuma Vihari,hanuma-vihari,chasing,12,179,193,10,92.75
+Harbhajan Singh,harbhajan-singh,batting first,44,447,299,22,149.5
+Harbhajan Singh,harbhajan-singh,chasing,46,386,305,31,126.56
+Hardik Pandya,hardik-pandya,batting first,80,1707,1174,57,145.4
+Hardik Pandya,hardik-pandya,chasing,70,1248,846,49,147.52
+Hardus Viljoen,hardus-viljoen,batting first,2,3,6,1,50
+Hardus Viljoen,hardus-viljoen,chasing,1,0,1,1,0
+Harmeet Singh,harmeet-singh,batting first,2,14,6,1,233.33
+Harmeet Singh,harmeet-singh,chasing,4,4,6,3,66.67
+Harpreet Brar,harpreet-brar,batting first,17,180,144,7,125
+Harpreet Brar,harpreet-brar,chasing,10,69,62,5,111.29
+Harpreet Singh,harpreet-singh,batting first,3,68,66,3,103.03
+Harpreet Singh,harpreet-singh,chasing,5,55,53,4,103.77
+Harry Brook,harry-brook,batting first,6,148,94,4,157.45
+Harry Brook,harry-brook,chasing,5,42,60,5,70
+Harry Gurney,harry-gurney,batting first,1,1,5,0,20
+Harsh Dubey,harsh-dubey,batting first,5,13,9,2,144.44
+Harshal Patel,harshal-patel,batting first,26,154,132,18,116.67
+Harshal Patel,harshal-patel,chasing,23,126,106,14,118.87
+Harshit Rana,harshit-rana,batting first,5,9,17,3,52.94
+Harshit Rana,harshit-rana,chasing,5,50,39,3,128.21
+Hashim Amla,hashim-amla,batting first,8,426,278,7,153.24
+Hashim Amla,hashim-amla,chasing,8,151,129,6,117.05
+Heinrich Klaasen,heinrich-klaasen,batting first,36,1437,837,30,171.68
+Heinrich Klaasen,heinrich-klaasen,chasing,24,667,425,20,156.94
+Herschelle Gibbs,herschelle-gibbs,batting first,18,472,405,16,116.54
+Herschelle Gibbs,herschelle-gibbs,chasing,18,414,402,16,102.99
+Himmat Singh,himmat-singh,batting first,2,57,43,1,132.56
+Himmat Singh,himmat-singh,chasing,3,35,26,2,134.62
+Hrithik Shokeen,hrithik-shokeen,batting first,4,48,42,2,114.29
+Hrithik Shokeen,hrithik-shokeen,chasing,2,18,23,1,78.26
+Imran Tahir,imran-tahir,batting first,3,20,18,1,111.11
+Imran Tahir,imran-tahir,chasing,6,13,19,3,68.42
+Iqbal Abdulla,iqbal-abdulla,batting first,5,9,14,0,64.29
+Iqbal Abdulla,iqbal-abdulla,chasing,8,79,70,2,112.86
+Irfan Pathan,irfan-pathan,batting first,43,562,481,25,116.84
+Irfan Pathan,irfan-pathan,chasing,39,577,465,28,124.09
+Ish Sodhi,ish-sodhi,batting first,2,7,17,2,41.18
+Ishan Kishan,ishan-kishan,batting first,67,1907,1334,63,142.95
+Ishan Kishan,ishan-kishan,chasing,60,1693,1174,55,144.21
+Ishan Malhotra,ishan-malhotra,batting first,1,7,4,0,175
+Ishank Jaggi,ishank-jaggi,batting first,5,68,80,4,85
+Ishank Jaggi,ishank-jaggi,chasing,2,8,17,1,47.06
+Ishant Sharma,ishant-sharma,batting first,13,32,30,4,106.67
+Ishant Sharma,ishant-sharma,chasing,15,25,39,2,64.1
+Ishwar Pandey,ishwar-pandey,chasing,1,0,2,1,0
+Isuru Udana,isuru-udana,batting first,3,14,8,2,175
+Isuru Udana,isuru-udana,chasing,1,1,3,1,33.33
+J Arunkumar,j-arunkumar,batting first,1,1,3,1,33.33
+J Arunkumar,j-arunkumar,chasing,2,22,20,2,110
+Jacob Bethell,jacob-bethell,batting first,3,71,45,3,157.78
+Jacob Bethell,jacob-bethell,chasing,6,92,71,6,129.58
+Jacob Oram,jacob-oram,batting first,10,97,100,7,97
+Jacob Oram,jacob-oram,chasing,2,9,8,1,112.5
+Jacques Kallis,jacques-kallis,batting first,39,934,830,38,112.53
+Jacques Kallis,jacques-kallis,chasing,57,1493,1392,47,107.26
+Jagadeesha Suchith,jagadeesha-suchith,batting first,5,10,8,1,125
+Jagadeesha Suchith,jagadeesha-suchith,chasing,5,60,53,3,113.21
+Jake Fraser-McGurk,jake-fraser-mcgurk,batting first,7,178,81,7,219.75
+Jake Fraser-McGurk,jake-fraser-mcgurk,chasing,8,207,112,8,184.82
+James Faulkner,james-faulkner,batting first,21,225,183,13,122.95
+James Faulkner,james-faulkner,chasing,24,302,206,12,146.6
+James Franklin,james-franklin,batting first,5,118,88,4,134.09
+James Franklin,james-franklin,chasing,11,209,213,7,98.12
+James Hopes,james-hopes,batting first,7,154,122,7,126.23
+James Hopes,james-hopes,chasing,12,263,184,9,142.93
+James Pattinson,james-pattinson,batting first,2,15,13,1,115.38
+Jamie Overton,jamie-overton,batting first,5,87,58,3,150
+Jamie Overton,jamie-overton,chasing,3,64,35,2,182.86
+Jaskaran Singh,jaskaran-singh,batting first,1,3,3,0,100
+Jaskaran Singh,jaskaran-singh,chasing,4,5,8,1,62.5
+Jason Behrendorff,jason-behrendorff,chasing,2,6,9,0,66.67
+Jason Holder,jason-holder,batting first,17,156,118,13,132.2
+Jason Holder,jason-holder,chasing,17,168,145,13,115.86
+Jason Roy,jason-roy,batting first,13,272,231,12,117.75
+Jason Roy,jason-roy,chasing,8,342,212,7,161.32
+Jasprit Bumrah,jasprit-bumrah,batting first,14,32,33,1,96.97
+Jasprit Bumrah,jasprit-bumrah,chasing,19,43,53,7,81.13
+Javon Searles,javon-searles,batting first,2,8,6,1,133.33
+Jayant Yadav,jayant-yadav,batting first,5,40,36,4,111.11
+Jaydev Unadkat,jaydev-unadkat,batting first,16,88,76,6,115.79
+Jaydev Unadkat,jaydev-unadkat,chasing,17,113,93,10,121.51
+Jeevan Mendis,jeevan-mendis,batting first,1,11,9,1,122.22
+Jeevan Mendis,jeevan-mendis,chasing,2,12,18,2,66.67
+Jerome Taylor,jerome-taylor,batting first,1,1,2,0,50
+Jerome Taylor,jerome-taylor,chasing,1,2,1,1,200
+Jesse Ryder,jesse-ryder,batting first,14,297,215,14,138.14
+Jesse Ryder,jesse-ryder,chasing,15,307,243,14,126.34
+Jhye Richardson,jhye-richardson,batting first,2,15,24,2,62.5
+Jhye Richardson,jhye-richardson,chasing,1,2,2,1,100
+Jimmy Neesham,jimmy-neesham,batting first,4,28,36,4,77.78
+Jimmy Neesham,jimmy-neesham,chasing,6,64,57,5,112.28
+Jitesh Sharma,jitesh-sharma,batting first,33,677,449,26,150.78
+Jitesh Sharma,jitesh-sharma,chasing,26,430,277,22,155.23
+Joe Denly,joe-denly,batting first,1,0,1,1,0
+Joe Root,joe-root,chasing,1,10,15,1,66.67
+Jofra Archer,jofra-archer,batting first,20,156,98,11,159.18
+Jofra Archer,jofra-archer,chasing,22,170,127,14,133.86
+Joginder Sharma,joginder-sharma,batting first,3,16,11,2,145.45
+Joginder Sharma,joginder-sharma,chasing,3,20,19,2,105.26
+Johan Botha,johan-botha,batting first,16,138,129,11,106.98
+Johan Botha,johan-botha,chasing,12,271,230,9,117.83
+Johan van der Wath,johan-van-der-wath,chasing,3,18,16,2,112.5
+Jonny Bairstow,jonny-bairstow,batting first,21,609,421,21,144.66
+Jonny Bairstow,jonny-bairstow,chasing,31,1065,725,27,146.9
+Jos Buttler,jos-buttler,batting first,62,2236,1561,56,143.24
+Jos Buttler,jos-buttler,chasing,74,2410,1542,61,156.29
+Josh Hazlewood,josh-hazlewood,batting first,5,5,17,1,29.41
+Josh Hazlewood,josh-hazlewood,chasing,3,14,13,0,107.69
+Josh Inglis,josh-inglis,batting first,10,338,173,9,195.38
+Josh Inglis,josh-inglis,chasing,6,206,141,5,146.1
+Josh Philippe,josh-philippe,batting first,4,78,74,3,105.41
+Josh Philippe,josh-philippe,chasing,1,0,3,1,0
+JP Duminy,jp-duminy,batting first,49,1342,1040,28,129.04
+JP Duminy,jp-duminy,chasing,28,687,596,23,115.27
+Justin Kemp,justin-kemp,chasing,2,26,24,2,108.33
+Kagiso Rabada,kagiso-rabada,batting first,18,90,86,7,104.65
+Kagiso Rabada,kagiso-rabada,chasing,19,172,153,13,112.42
+Kamindu Mendis,kamindu-mendis,batting first,1,1,5,1,20
+Kamindu Mendis,kamindu-mendis,chasing,4,91,64,2,142.19
+Kamlesh Nagarkoti,kamlesh-nagarkoti,batting first,4,15,21,2,71.43
+Kamlesh Nagarkoti,kamlesh-nagarkoti,chasing,3,7,12,2,58.33
+Kamran Akmal,kamran-akmal,batting first,1,53,28,0,189.29
+Kamran Akmal,kamran-akmal,chasing,5,75,50,5,150
+Kamran Khan,kamran-khan,batting first,1,0,0,0,
+Kamran Khan,kamran-khan,chasing,1,3,5,1,60
+Kane Richardson,kane-richardson,batting first,2,9,17,1,52.94
+Kane Richardson,kane-richardson,chasing,2,27,22,2,122.73
+Kane Williamson,kane-williamson,batting first,36,1051,783,29,134.23
+Kane Williamson,kane-williamson,chasing,41,1077,911,31,118.22
+Karan Goel,karan-goel,batting first,9,121,113,8,107.08
+Karan Goel,karan-goel,chasing,8,97,118,7,82.2
+Karan Sharma,karan-sharma,batting first,2,12,21,2,57.14
+Karan Sharma,karan-sharma,chasing,1,4,4,1,100
+Karanveer Singh,karanveer-singh,chasing,4,12,17,1,70.59
+Karn Sharma,karn-sharma,batting first,25,142,132,15,107.58
+Karn Sharma,karn-sharma,chasing,16,210,163,11,128.83
+Kartik Sharma,kartik-sharma,batting first,6,155,107,6,144.86
+Kartik Sharma,kartik-sharma,chasing,5,140,109,3,128.44
+Kartik Tyagi,kartik-tyagi,batting first,3,8,8,2,100
+Kartik Tyagi,kartik-tyagi,chasing,7,16,18,5,88.89
+Karun Nair,karun-nair,batting first,39,813,639,38,127.23
+Karun Nair,karun-nair,chasing,39,899,665,35,135.19
+KC Cariappa,kc-cariappa,batting first,2,10,6,1,166.67
+KC Cariappa,kc-cariappa,chasing,3,14,15,2,93.33
+Kedar Jadhav,kedar-jadhav,batting first,41,620,455,25,136.26
+Kedar Jadhav,kedar-jadhav,chasing,40,588,526,29,111.79
+Keemo Paul,keemo-paul,batting first,4,13,20,4,65
+Keemo Paul,keemo-paul,chasing,2,5,4,1,125
+Kemar Roach,kemar-roach,chasing,1,10,9,1,111.11
+Keshav Maharaj,keshav-maharaj,chasing,1,1,2,1,50
+Kevin Pietersen,kevin-pietersen,batting first,14,361,268,12,134.7
+Kevin Pietersen,kevin-pietersen,chasing,22,640,475,15,134.74
+Kevon Cooper,kevon-cooper,batting first,8,54,30,4,180
+Kevon Cooper,kevon-cooper,chasing,6,62,38,5,163.16
+Khaleel Ahmed,khaleel-ahmed,batting first,2,1,2,0,50
+Khaleel Ahmed,khaleel-ahmed,chasing,5,1,7,5,14.29
+Kieron Pollard,kieron-pollard,batting first,98,1862,1291,67,144.23
+Kieron Pollard,kieron-pollard,chasing,73,1550,1025,52,151.22
+KL Rahul,kl-rahul,batting first,78,2927,2115,65,138.39
+KL Rahul,kl-rahul,chasing,72,2888,2064,61,139.92
+KM Asif,km-asif,chasing,1,0,2,1,0
+KP Appanna,kp-appanna,batting first,1,0,1,0,0
+KP Appanna,kp-appanna,chasing,2,2,3,1,66.67
+Krish Bhagat,krish-bhagat,batting first,1,3,6,0,50
+Krish Bhagat,krish-bhagat,chasing,1,7,15,1,46.67
+Krishnakant Upadhyay,krishnakant-upadhyay,chasing,2,12,9,0,133.33
+Krishnappa Gowtham,krishnappa-gowtham,batting first,12,69,45,9,153.33
+Krishnappa Gowtham,krishnappa-gowtham,chasing,15,178,103,9,172.82
+Krunal Pandya,krunal-pandya,batting first,76,1019,779,48,130.81
+Krunal Pandya,krunal-pandya,chasing,51,963,702,37,137.18
+KS Bharat,ks-bharat,batting first,4,57,59,3,96.61
+KS Bharat,ks-bharat,chasing,5,142,104,4,136.54
+Kuldeep Sen,kuldeep-sen,chasing,1,0,3,0,0
+Kuldeep Yadav,kuldeep-yadav,batting first,17,84,85,7,98.82
+Kuldeep Yadav,kuldeep-yadav,chasing,25,126,168,11,75
+Kuldip Yadav,kuldip-yadav,batting first,1,0,4,0,0
+Kumar Kartikeya,kumar-kartikeya,batting first,1,1,1,1,100
+Kumar Kartikeya,kumar-kartikeya,chasing,3,11,16,3,68.75
+Kumar Kushagra,kumar-kushagra,batting first,1,1,3,1,33.33
+Kumar Kushagra,kumar-kushagra,chasing,3,20,18,3,111.11
+Kumar Sangakkara,kumar-sangakkara,batting first,38,1088,878,36,123.92
+Kumar Sangakkara,kumar-sangakkara,chasing,30,599,514,29,116.54
+Kunal Singh Rathore,kunal-singh-rathore,chasing,1,0,5,1,0
+Kusal Mendis,kusal-mendis,chasing,1,20,10,1,200
+Kusal Perera,kusal-perera,batting first,2,14,13,2,107.69
+Kwena Maphaka,kwena-maphaka,chasing,1,8,2,0,400
+Kyle Abbott,kyle-abbott,batting first,2,13,7,0,185.71
+Kyle Abbott,kyle-abbott,chasing,1,0,1,1,0
+Kyle Jamieson,kyle-jamieson,batting first,6,41,43,3,95.35
+Kyle Jamieson,kyle-jamieson,chasing,4,36,30,2,120
+Kyle Mayers,kyle-mayers,batting first,5,221,144,5,153.47
+Kyle Mayers,kyle-mayers,chasing,8,158,119,8,132.77
+Lakshmipathy Balaji,lakshmipathy-balaji,batting first,8,20,29,4,68.97
+Lakshmipathy Balaji,lakshmipathy-balaji,chasing,7,16,20,4,80
+Lalit Yadav,lalit-yadav,batting first,6,61,71,5,85.92
+Lalit Yadav,lalit-yadav,chasing,15,244,219,11,111.42
+Lasith Malinga,lasith-malinga,batting first,9,18,26,6,69.23
+Lasith Malinga,lasith-malinga,chasing,16,70,73,10,95.89
+Laxmi Ratan Shukla,laxmi-ratan-shukla,batting first,20,268,203,16,132.02
+Laxmi Ratan Shukla,laxmi-ratan-shukla,chasing,14,137,147,11,93.2
+Lee Carseldine,lee-carseldine,batting first,2,25,17,1,147.06
+Lee Carseldine,lee-carseldine,chasing,3,56,51,3,109.8
+Lendl Simmons,lendl-simmons,batting first,18,663,539,18,123.01
+Lendl Simmons,lendl-simmons,chasing,11,416,313,9,132.91
+Lhuan-dre Pretorius,lhuan-dre-pretorius,chasing,2,7,8,2,87.5
+Liam Livingstone,liam-livingstone,batting first,29,643,442,28,145.48
+Liam Livingstone,liam-livingstone,chasing,20,423,245,14,172.65
+Liam Plunkett,liam-plunkett,batting first,1,1,2,0,50
+Liam Plunkett,liam-plunkett,chasing,1,0,1,1,0
+Liton Das,liton-das,batting first,1,4,4,1,100
+Lizaad Williams,lizaad-williams,batting first,1,1,2,0,50
+Lockie Ferguson,lockie-ferguson,batting first,5,49,34,2,144.12
+Lockie Ferguson,lockie-ferguson,chasing,6,23,13,1,176.92
+Love Ablish,love-ablish,chasing,1,0,2,0,0
+Luke Pomersbach,luke-pomersbach,batting first,6,119,82,4,145.12
+Luke Pomersbach,luke-pomersbach,chasing,10,183,164,7,111.59
+Luke Ronchi,luke-ronchi,batting first,3,21,23,3,91.3
+Luke Ronchi,luke-ronchi,chasing,2,13,11,2,118.18
+Luke Wood,luke-wood,chasing,1,9,3,0,300
+Luke Wright,luke-wright,batting first,3,78,33,2,236.36
+Luke Wright,luke-wright,chasing,3,28,27,3,103.7
+Lungi Ngidi,lungi-ngidi,batting first,1,1,1,0,100
+Lungi Ngidi,lungi-ngidi,chasing,3,3,8,2,37.5
+MA Khote,ma-khote,batting first,1,7,10,0,70
+MA Khote,ma-khote,chasing,2,17,12,2,141.67
+Madhav Tiwari,madhav-tiwari,chasing,2,21,12,1,175
+Mahela Jayawardene,mahela-jayawardene,batting first,35,760,629,31,120.83
+Mahela Jayawardene,mahela-jayawardene,chasing,43,1042,833,32,125.09
+Mahesh Rawat,mahesh-rawat,batting first,5,6,14,3,42.86
+Mahesh Rawat,mahesh-rawat,chasing,7,49,55,2,89.09
+Mahesh Theekshana,mahesh-theekshana,batting first,3,3,8,1,37.5
+Mahesh Theekshana,mahesh-theekshana,chasing,3,14,26,2,53.85
+Mahipal Lomror,mahipal-lomror,batting first,24,372,261,19,142.53
+Mahipal Lomror,mahipal-lomror,chasing,11,155,112,10,138.39
+Makhaya Ntini,makhaya-ntini,batting first,1,11,12,1,91.67
+Makhaya Ntini,makhaya-ntini,chasing,1,0,6,0,0
+Manan Vohra,manan-vohra,batting first,26,549,455,25,120.66
+Manan Vohra,manan-vohra,chasing,25,534,374,24,142.78
+Manav Suthar,manav-suthar,batting first,1,1,2,1,50
+Mandeep Singh,mandeep-singh,batting first,53,893,749,48,119.23
+Mandeep Singh,mandeep-singh,chasing,45,813,639,34,127.23
+Manish Pandey,manish-pandey,batting first,69,1881,1510,61,124.57
+Manish Pandey,manish-pandey,chasing,95,2131,1783,75,119.52
+Manoj Bhandage,manoj-bhandage,batting first,1,1,4,1,25
+Manoj Tiwary,manoj-tiwary,batting first,43,890,735,27,121.09
+Manoj Tiwary,manoj-tiwary,chasing,42,805,714,32,112.75
+Manpreet Gony,manpreet-gony,batting first,9,68,38,5,178.95
+Manpreet Gony,manpreet-gony,chasing,8,31,33,5,93.94
+Manpreet Juneja,manpreet-juneja,batting first,4,54,67,4,80.6
+Manpreet Juneja,manpreet-juneja,chasing,3,71,61,3,116.39
+Manvinder Bisla,manvinder-bisla,batting first,13,268,233,13,115.02
+Manvinder Bisla,manvinder-bisla,chasing,26,530,469,25,113.01
+Marchant de Lange,marchant-de-lange,batting first,1,1,2,1,50
+Marco Jansen,marco-jansen,batting first,14,133,116,8,114.66
+Marco Jansen,marco-jansen,chasing,12,59,58,7,101.72
+Marcus Stoinis,marcus-stoinis,batting first,62,1270,867,48,146.48
+Marcus Stoinis,marcus-stoinis,chasing,46,972,653,30,148.85
+Mark Boucher,mark-boucher,batting first,11,150,135,8,111.11
+Mark Boucher,mark-boucher,chasing,13,244,174,6,140.23
+Mark Wood,mark-wood,chasing,3,12,8,2,150
+Marlon Samuels,marlon-samuels,batting first,6,116,105,6,110.48
+Marlon Samuels,marlon-samuels,chasing,8,45,67,7,67.16
+Martin Guptill,martin-guptill,batting first,10,182,147,10,123.81
+Martin Guptill,martin-guptill,chasing,3,88,49,2,179.59
+Mashrafe Mortaza,mashrafe-mortaza,batting first,1,2,2,0,100
+Matt Henry,matt-henry,batting first,1,5,7,1,71.43
+Matt Henry,matt-henry,chasing,1,2,3,1,66.67
+Matthew Breetzke,matthew-breetzke,batting first,1,14,12,1,116.67
+Matthew Hayden,matthew-hayden,batting first,19,617,449,19,137.42
+Matthew Hayden,matthew-hayden,chasing,13,490,356,11,137.64
+Matthew Short,matthew-short,batting first,5,77,70,5,110
+Matthew Short,matthew-short,chasing,4,100,73,4,136.99
+Matthew Wade,matthew-wade,batting first,7,77,76,7,101.32
+Matthew Wade,matthew-wade,chasing,7,106,101,7,104.95
+Mayank Agarwal,mayank-agarwal,batting first,63,1298,989,61,131.24
+Mayank Agarwal,mayank-agarwal,chasing,62,1458,1075,59,135.63
+Mayank Dagar,mayank-dagar,chasing,1,0,1,1,0
+Mayank Markande,mayank-markande,batting first,6,23,17,1,135.29
+Mayank Markande,mayank-markande,chasing,5,25,25,2,100
+Mayank Rawat,mayank-rawat,batting first,1,0,0,0,
+Mayank Yadav,mayank-yadav,chasing,1,5,5,1,100
+Michael Bracewell,michael-bracewell,batting first,2,35,25,1,140
+Michael Bracewell,michael-bracewell,chasing,2,23,22,1,104.55
+Michael Clarke,michael-clarke,batting first,1,16,18,1,88.89
+Michael Clarke,michael-clarke,chasing,5,82,76,5,107.89
+Michael Hussey,michael-hussey,batting first,35,1313,1038,30,126.49
+Michael Hussey,michael-hussey,chasing,23,664,574,21,115.68
+Michael Klinger,michael-klinger,batting first,2,53,51,2,103.92
+Michael Klinger,michael-klinger,chasing,2,20,26,2,76.92
+Michael Lumb,michael-lumb,batting first,7,105,85,7,123.53
+Michael Lumb,michael-lumb,chasing,5,173,109,5,158.72
+Misbah-ul-Haq,misbah-ul-haq,batting first,6,83,52,5,159.62
+Misbah-ul-Haq,misbah-ul-haq,chasing,2,34,29,2,117.24
+Mitchell Johnson,mitchell-johnson,batting first,18,100,102,7,98.04
+Mitchell Johnson,mitchell-johnson,chasing,12,67,62,6,108.06
+Mitchell Marsh,mitchell-marsh,batting first,31,1148,740,30,155.14
+Mitchell Marsh,mitchell-marsh,chasing,31,707,509,30,138.9
+Mitchell McClenaghan,mitchell-mcclenaghan,batting first,13,22,25,4,88
+Mitchell McClenaghan,mitchell-mcclenaghan,chasing,11,63,45,9,140
+Mitchell Owen,mitchell-owen,batting first,1,0,2,1,0
+Mitchell Santner,mitchell-santner,batting first,10,45,48,2,93.75
+Mitchell Santner,mitchell-santner,chasing,11,91,75,6,121.33
+Mitchell Starc,mitchell-starc,batting first,15,47,58,6,81.03
+Mitchell Starc,mitchell-starc,chasing,10,64,63,6,101.59
+Mithun Manhas,mithun-manhas,batting first,15,222,192,11,115.63
+Mithun Manhas,mithun-manhas,chasing,23,292,278,12,105.04
+Moeen Ali,moeen-ali,batting first,38,839,561,33,149.55
+Moeen Ali,moeen-ali,chasing,21,328,274,20,119.71
+Mohammad Ashraful,mohammad-ashraful,batting first,1,2,10,1,20
+Mohammad Asif,mohammad-asif,chasing,2,3,6,2,50
+Mohammad Hafeez,mohammad-hafeez,batting first,6,38,58,5,65.52
+Mohammad Hafeez,mohammad-hafeez,chasing,2,26,25,2,104
+Mohammad Kaif,mohammad-kaif,batting first,9,87,93,8,93.55
+Mohammad Kaif,mohammad-kaif,chasing,13,172,157,10,109.55
+Mohammad Nabi,mohammad-nabi,batting first,11,111,76,10,146.05
+Mohammad Nabi,mohammad-nabi,chasing,8,104,74,6,140.54
+Mohammed Shami,mohammed-shami,batting first,20,41,50,10,82
+Mohammed Shami,mohammed-shami,chasing,16,74,61,9,121.31
+Mohammed Siraj,mohammed-siraj,batting first,13,27,39,6,69.23
+Mohammed Siraj,mohammed-siraj,chasing,15,90,100,6,90
+Mohit Rathee,mohit-rathee,batting first,1,1,2,0,50
+Mohit Sharma,mohit-sharma,batting first,17,55,74,12,74.32
+Mohit Sharma,mohit-sharma,chasing,16,70,62,6,112.9
+Mohnish Mishra,mohnish-mishra,batting first,7,88,84,7,104.76
+Mohnish Mishra,mohnish-mishra,chasing,10,149,124,9,120.16
+Mohsin Khan,mohsin-khan,batting first,3,15,8,2,187.5
+Mohsin Khan,mohsin-khan,chasing,4,10,20,3,50
+Moises Henriques,moises-henriques,batting first,38,729,556,25,131.12
+Moises Henriques,moises-henriques,chasing,16,271,232,11,116.81
+Morne Morkel,morne-morkel,batting first,7,10,20,4,50
+Morne Morkel,morne-morkel,chasing,16,116,70,7,165.71
+Morné van Wyk,morne-van-wyk,batting first,4,135,97,2,139.18
+Morné van Wyk,morne-van-wyk,chasing,1,32,35,1,91.43
+MS Dhoni,ms-dhoni,batting first,141,3103,2229,83,139.21
+MS Dhoni,ms-dhoni,chasing,101,2336,1728,59,135.19
+Mujeeb Ur Rahman,mujeeb-ur-rahman,batting first,3,0,3,1,0
+Mujeeb Ur Rahman,mujeeb-ur-rahman,chasing,4,12,12,2,100
+Mukesh Choudhary,mukesh-choudhary,batting first,1,4,4,1,100
+Mukesh Choudhary,mukesh-choudhary,chasing,2,4,4,0,100
+Mukesh Kumar,mukesh-kumar,chasing,5,10,18,1,55.56
+Mukul Choudhary,mukul-choudhary,batting first,4,72,56,4,128.57
+Mukul Choudhary,mukul-choudhary,chasing,6,98,64,2,153.13
+Munaf Patel,munaf-patel,batting first,7,10,18,2,55.56
+Munaf Patel,munaf-patel,chasing,8,29,23,4,126.09
+Murali Kartik,murali-kartik,batting first,10,78,72,5,108.33
+Murali Kartik,murali-kartik,chasing,6,35,36,2,97.22
+Murali Vijay,murali-vijay,batting first,55,1502,1164,55,129.04
+Murali Vijay,murali-vijay,chasing,51,1117,985,46,113.4
+Murugan Ashwin,murugan-ashwin,batting first,6,21,32,5,65.63
+Murugan Ashwin,murugan-ashwin,chasing,7,14,18,4,77.78
+Musheer Khan,musheer-khan,batting first,1,0,3,1,0
+Mustafizur Rahman,mustafizur-rahman,batting first,4,9,8,0,112.5
+Mustafizur Rahman,mustafizur-rahman,chasing,6,4,16,2,25
+Muttiah Muralitharan,muttiah-muralitharan,batting first,5,13,18,3,72.22
+Muttiah Muralitharan,muttiah-muralitharan,chasing,4,7,12,3,58.33
+Naman Dhir,naman-dhir,batting first,16,426,268,13,158.96
+Naman Dhir,naman-dhir,chasing,17,284,165,13,172.12
+Naman Ojha,naman-ojha,batting first,50,829,692,43,119.8
+Naman Ojha,naman-ojha,chasing,44,725,621,32,116.75
+Nandre Burger,nandre-burger,batting first,2,11,4,1,275
+Nandre Burger,nandre-burger,chasing,1,3,5,0,60
+Narayan Jagadeesan,narayan-jagadeesan,batting first,6,86,87,5,98.85
+Narayan Jagadeesan,narayan-jagadeesan,chasing,4,76,60,4,126.67
+Nathan Coulter-Nile,nathan-coulter-nile,batting first,13,62,60,8,103.33
+Nathan Coulter-Nile,nathan-coulter-nile,chasing,4,20,12,3,166.67
+Nathan Ellis,nathan-ellis,batting first,4,18,23,3,78.26
+Nathan Ellis,nathan-ellis,chasing,1,1,2,1,50
+Nathan McCullum,nathan-mccullum,batting first,1,11,6,0,183.33
+Nathan McCullum,nathan-mccullum,chasing,1,15,16,1,93.75
+Nathan Rimmington,nathan-rimmington,batting first,1,1,1,0,100
+Navdeep Saini,navdeep-saini,batting first,4,13,14,2,92.86
+Navdeep Saini,navdeep-saini,chasing,3,20,23,2,86.96
+Naveen-ul-Haq,naveen-ul-haq,batting first,2,2,3,0,66.67
+Naveen-ul-Haq,naveen-ul-haq,chasing,4,16,22,1,72.73
+Nayan Doshi,nayan-doshi,batting first,1,0,13,1,0
+Nehal Wadhera,nehal-wadhera,batting first,16,392,277,16,141.52
+Nehal Wadhera,nehal-wadhera,chasing,21,392,283,17,138.52
+Nic Maddinson,nic-maddinson,chasing,3,20,21,3,95.24
+Nicholas Pooran,nicholas-pooran,batting first,53,1277,792,45,161.24
+Nicholas Pooran,nicholas-pooran,chasing,48,1250,748,35,167.11
+Nikhil Naik,nikhil-naik,batting first,2,29,44,2,65.91
+Nikhil Naik,nikhil-naik,chasing,2,2,6,2,33.33
+Niraj Patel,niraj-patel,batting first,1,14,22,1,63.64
+Niraj Patel,niraj-patel,chasing,5,107,97,3,110.31
+Nishant Sindhu,nishant-sindhu,batting first,2,42,32,2,131.25
+Nishant Sindhu,nishant-sindhu,chasing,3,21,18,3,116.67
+Nithish Kumar Reddy,nithish-kumar-reddy,batting first,22,536,374,18,143.32
+Nithish Kumar Reddy,nithish-kumar-reddy,chasing,13,251,167,9,150.3
+Nitin Saini,nitin-saini,batting first,5,54,57,5,94.74
+Nitin Saini,nitin-saini,chasing,5,86,84,5,102.38
+Nitish Rana,nitish-rana,batting first,57,1420,1001,55,141.86
+Nitish Rana,nitish-rana,chasing,64,1658,1234,56,134.36
+Noor Ahmad,noor-ahmad,batting first,8,7,30,6,23.33
+Noor Ahmad,noor-ahmad,chasing,9,24,28,5,85.71
+Nuwan Kulasekara,nuwan-kulasekara,chasing,1,5,3,0,166.67
+Nuwan Zoysa,nuwan-zoysa,batting first,1,1,2,1,50
+Nuwan Zoysa,nuwan-zoysa,chasing,1,10,7,0,142.86
+Obed McCoy,obed-mccoy,batting first,1,8,5,1,160
+Odean Smith,odean-smith,batting first,5,26,36,3,72.22
+Odean Smith,odean-smith,chasing,1,25,8,0,312.5
+Owais Shah,owais-shah,batting first,12,373,283,8,131.8
+Owais Shah,owais-shah,chasing,10,133,106,7,125.47
+Paidikalva Vijaykumar,paidikalva-vijaykumar,batting first,1,0,0,0,
+Paidikalva Vijaykumar,paidikalva-vijaykumar,chasing,1,1,1,0,100
+Pankaj Singh,pankaj-singh,batting first,2,1,2,1,50
+Pankaj Singh,pankaj-singh,chasing,3,6,10,1,60
+Paras Dogra,paras-dogra,batting first,9,63,79,9,79.75
+Paras Dogra,paras-dogra,chasing,3,64,59,2,108.47
+Pardeep Sahu,pardeep-sahu,batting first,2,19,13,1,146.15
+Parthiv Patel,parthiv-patel,batting first,70,1389,1153,67,120.47
+Parthiv Patel,parthiv-patel,chasing,67,1459,1205,59,121.08
+Parvez Rasool,parvez-rasool,batting first,2,4,5,0,80
+Parvez Rasool,parvez-rasool,chasing,3,13,15,2,86.67
+Parvinder Awana,parvinder-awana,batting first,5,5,11,1,45.45
+Parvinder Awana,parvinder-awana,chasing,2,0,3,1,0
+Pat Cummins,pat-cummins,batting first,31,331,248,16,133.47
+Pat Cummins,pat-cummins,chasing,22,311,173,17,179.77
+Pathum Nissanka,pathum-nissanka,batting first,3,80,51,3,156.86
+Pathum Nissanka,pathum-nissanka,chasing,7,198,124,7,159.68
+Paul Collingwood,paul-collingwood,batting first,4,148,106,3,139.62
+Paul Collingwood,paul-collingwood,chasing,3,55,50,2,110
+Paul Valthaty,paul-valthaty,batting first,12,205,202,12,101.49
+Paul Valthaty,paul-valthaty,chasing,11,300,216,10,138.89
+Pawan Negi,pawan-negi,batting first,20,246,185,15,132.97
+Pawan Negi,pawan-negi,chasing,15,119,104,11,114.42
+Peter Handscomb,peter-handscomb,batting first,1,6,12,1,50
+Phil Salt,phil-salt,batting first,23,594,344,22,172.67
+Phil Salt,phil-salt,chasing,17,664,377,15,176.13
+Pinal Shah,pinal-shah,batting first,7,57,66,6,86.36
+Pinal Shah,pinal-shah,chasing,3,35,25,2,140
+Piyush Chawla,piyush-chawla,batting first,51,335,317,28,105.68
+Piyush Chawla,piyush-chawla,chasing,41,289,246,28,117.48
+Prabhsimran Singh,prabhsimran-singh,batting first,32,959,613,31,156.44
+Prabhsimran Singh,prabhsimran-singh,chasing,33,906,576,32,157.29
+Pradeep Sangwan,pradeep-sangwan,batting first,10,14,22,4,63.64
+Pradeep Sangwan,pradeep-sangwan,chasing,5,12,22,4,54.55
+Praful Hinge,praful-hinge,batting first,1,0,1,0,0
+Praful Hinge,praful-hinge,chasing,1,3,8,1,37.5
+Pragyan Ojha,pragyan-ojha,batting first,13,12,30,6,40
+Pragyan Ojha,pragyan-ojha,chasing,10,4,15,6,26.67
+Prasanth Parameswaran,prasanth-parameswaran,batting first,1,1,1,0,100
+Prasanth Parameswaran,prasanth-parameswaran,chasing,1,0,1,0,0
+Prashant Chopra,prashant-chopra,chasing,1,8,6,1,133.33
+Prashant Veer,prashant-veer,batting first,3,30,26,1,115.38
+Prashant Veer,prashant-veer,chasing,2,60,41,1,146.34
+Prasidh Krishna,prasidh-krishna,batting first,5,2,8,2,25
+Prasidh Krishna,prasidh-krishna,chasing,6,13,23,1,56.52
+Praveen Dubey,praveen-dubey,batting first,1,7,13,0,53.85
+Praveen Dubey,praveen-dubey,chasing,1,16,20,1,80
+Praveen Kumar,praveen-kumar,batting first,33,188,176,22,106.82
+Praveen Kumar,praveen-kumar,chasing,26,152,138,16,110.14
+Pravin Tambe,pravin-tambe,batting first,1,2,4,0,50
+Pravin Tambe,pravin-tambe,chasing,5,16,35,2,45.71
+Prayas Ray Barman,prayas-ray-barman,chasing,1,19,24,1,79.17
+Prerak Mankad,prerak-mankad,batting first,2,26,21,2,123.81
+Prerak Mankad,prerak-mankad,chasing,4,71,52,1,136.54
+Prince Yadav,prince-yadav,chasing,3,5,11,0,45.45
+Prithvi Raj,prithvi-raj,batting first,1,0,1,0,0
+Prithvi Shaw,prithvi-shaw,batting first,37,970,664,37,146.08
+Prithvi Shaw,prithvi-shaw,chasing,42,922,619,42,148.95
+Priyam Garg,priyam-garg,batting first,9,165,134,8,123.13
+Priyam Garg,priyam-garg,chasing,10,108,107,10,100.93
+Priyansh Arya,priyansh-arya,batting first,16,594,299,16,198.66
+Priyansh Arya,priyansh-arya,chasing,15,315,172,15,183.14
+Quinton de Kock,quinton-de-kock,batting first,63,1765,1294,60,136.4
+Quinton de Kock,quinton-de-kock,chasing,55,1676,1256,50,133.44
+Rachin Ravindra,rachin-ravindra,batting first,6,88,64,6,137.5
+Rachin Ravindra,rachin-ravindra,chasing,12,325,223,11,145.74
+Rahmanullah Gurbaz,rahmanullah-gurbaz,batting first,8,236,154,8,153.25
+Rahmanullah Gurbaz,rahmanullah-gurbaz,chasing,10,127,115,9,110.43
+Rahul Chahar,rahul-chahar,batting first,14,77,76,11,101.32
+Rahul Chahar,rahul-chahar,chasing,10,52,48,5,108.33
+Rahul Dravid,rahul-dravid,batting first,36,1001,893,35,112.09
+Rahul Dravid,rahul-dravid,chasing,46,1173,989,42,118.6
+Rahul Sharma,rahul-sharma,batting first,9,40,36,7,111.11
+Rahul Sharma,rahul-sharma,chasing,11,26,39,7,66.67
+Rahul Shukla,rahul-shukla,batting first,2,3,5,0,60
+Rahul Shukla,rahul-shukla,chasing,2,16,18,1,88.89
+Rahul Tewatia,rahul-tewatia,batting first,42,441,303,24,145.54
+Rahul Tewatia,rahul-tewatia,chasing,50,861,640,31,134.53
+Rahul Tripathi,rahul-tripathi,batting first,45,1115,832,41,134.01
+Rahul Tripathi,rahul-tripathi,chasing,53,1176,830,46,141.69
+Raiphi Gomez,raiphi-gomez,batting first,8,50,50,4,100
+Raiphi Gomez,raiphi-gomez,chasing,1,0,1,1,0
+Raj Angad Bawa,raj-angad-bawa,batting first,3,35,31,2,112.9
+Raj Angad Bawa,raj-angad-bawa,chasing,1,0,1,1,0
+Rajagopal Sathish,rajagopal-sathish,batting first,13,117,109,10,107.34
+Rajagopal Sathish,rajagopal-sathish,chasing,12,153,122,7,125.41
+Rajat Bhatia,rajat-bhatia,batting first,25,168,128,13,131.25
+Rajat Bhatia,rajat-bhatia,chasing,24,174,156,17,111.54
+Rajat Patidar,rajat-patidar,batting first,29,1105,640,26,172.66
+Rajat Patidar,rajat-patidar,chasing,23,507,340,22,149.12
+Rajesh Bishnoi,rajesh-bishnoi,batting first,1,18,14,1,128.57
+Rajesh Bishnoi,rajesh-bishnoi,chasing,2,1,3,2,33.33
+Rajoo Bhatkal,rajoo-bhatkal,batting first,1,0,2,1,0
+Ramandeep Singh,ramandeep-singh,batting first,16,190,122,8,155.74
+Ramandeep Singh,ramandeep-singh,chasing,10,109,83,8,131.33
+Ramesh Powar,ramesh-powar,batting first,6,54,51,2,105.88
+Ramesh Powar,ramesh-powar,chasing,4,13,13,1,100
+Ramnaresh Sarwan,ramnaresh-sarwan,batting first,1,7,9,1,77.78
+Ramnaresh Sarwan,ramnaresh-sarwan,chasing,3,66,66,3,100
+Rashid Khan,rashid-khan,batting first,35,232,165,22,140.61
+Rashid Khan,rashid-khan,chasing,39,403,241,24,167.22
+Rasikh Salam,rasikh-salam,batting first,3,17,13,2,130.77
+Rasikh Salam,rasikh-salam,chasing,5,26,29,3,89.66
+Rassie van der Dussen,rassie-van-der-dussen,batting first,2,16,14,1,114.29
+Rassie van der Dussen,rassie-van-der-dussen,chasing,1,6,10,1,60
+Ravi Bishnoi,ravi-bishnoi,batting first,8,6,12,5,50
+Ravi Bishnoi,ravi-bishnoi,chasing,12,39,57,7,68.42
+Ravi Bopara,ravi-bopara,batting first,15,298,262,11,113.74
+Ravi Bopara,ravi-bopara,chasing,7,233,191,7,121.99
+Ravi Rampaul,ravi-rampaul,batting first,5,16,25,5,64
+Ravi Rampaul,ravi-rampaul,chasing,2,35,25,0,140
+Ravi Singh,ravi-singh,batting first,1,4,2,1,200
+Ravichandran Ashwin,ravichandran-ashwin,batting first,54,469,389,33,120.57
+Ravichandran Ashwin,ravichandran-ashwin,chasing,44,364,316,31,115.19
+Ravichandran Smaran,ravichandran-smaran,batting first,1,4,4,1,100
+Ravichandran Smaran,ravichandran-smaran,chasing,3,15,21,2,71.43
+Ravindra Jadeja,ravindra-jadeja,batting first,110,1941,1488,65,130.44
+Ravindra Jadeja,ravindra-jadeja,chasing,99,1585,1211,56,130.88
+Ravisrinivasan Sai Kishore,ravisrinivasan-sai-kishore,batting first,1,1,1,1,100
+Ravisrinivasan Sai Kishore,ravisrinivasan-sai-kishore,chasing,4,17,15,3,113.33
+Reece Topley,reece-topley,chasing,1,3,6,0,50
+Reetinder Singh Sodhi,reetinder-singh-sodhi,chasing,1,4,2,0,200
+Richard Gleeson,richard-gleeson,batting first,1,2,2,0,100
+Richard Levi,richard-levi,batting first,2,30,26,2,115.38
+Richard Levi,richard-levi,chasing,4,53,47,4,112.77
+Ricky Bhui,ricky-bhui,batting first,1,3,7,1,42.86
+Ricky Bhui,ricky-bhui,chasing,3,7,19,3,36.84
+Ricky Ponting,ricky-ponting,batting first,6,59,85,6,69.41
+Ricky Ponting,ricky-ponting,chasing,3,32,43,3,74.42
+Rilee Rossouw,rilee-rossouw,batting first,6,149,79,5,188.61
+Rilee Rossouw,rilee-rossouw,chasing,16,324,229,15,141.48
+Riley Meredith,riley-meredith,batting first,1,0,0,0,
+Riley Meredith,riley-meredith,chasing,2,0,3,0,0
+Rinku Singh,rinku-singh,batting first,35,717,517,26,138.68
+Rinku Singh,rinku-singh,chasing,27,677,438,15,154.57
+Ripal Patel,ripal-patel,batting first,3,35,26,2,134.62
+Ripal Patel,ripal-patel,chasing,4,45,47,3,95.74
+Rishabh Pant,rishabh-pant,batting first,70,2025,1353,60,149.67
+Rishabh Pant,rishabh-pant,chasing,66,1840,1280,55,143.75
+Rishi Dhawan,rishi-dhawan,batting first,15,118,86,6,137.21
+Rishi Dhawan,rishi-dhawan,chasing,9,92,101,5,91.09
+Riyan Parag,riyan-parag,batting first,45,1038,720,39,144.17
+Riyan Parag,riyan-parag,chasing,41,837,580,34,144.31
+Rob Quiney,rob-quiney,batting first,3,58,44,3,131.82
+Rob Quiney,rob-quiney,chasing,4,45,58,4,77.59
+Robin Minz,robin-minz,batting first,3,9,13,2,69.23
+Robin Minz,robin-minz,chasing,1,3,6,1,50
+Robin Peterson,robin-peterson,batting first,1,13,14,1,92.86
+Robin Peterson,robin-peterson,chasing,4,19,16,2,118.75
+Robin Uthappa,robin-uthappa,batting first,82,2120,1696,77,125
+Robin Uthappa,robin-uthappa,chasing,115,2832,2103,103,134.66
+Roelof van der Merwe,roelof-van-der-merwe,batting first,9,96,80,5,120
+Roelof van der Merwe,roelof-van-der-merwe,chasing,6,63,61,6,103.28
+Rohan Gavaskar,rohan-gavaskar,chasing,1,2,8,1,25
+Rohan Raje,rohan-raje,batting first,4,9,11,1,81.82
+Rohan Raje,rohan-raje,chasing,1,11,7,0,157.14
+Rohit Sharma,rohit-sharma,batting first,141,3880,2848,131,136.24
+Rohit Sharma,rohit-sharma,chasing,135,3449,2666,114,129.37
+Romario Shepherd,romario-shepherd,batting first,9,178,82,5,217.07
+Romario Shepherd,romario-shepherd,chasing,10,90,71,6,126.76
+Ronit More,ronit-more,batting first,1,2,2,0,100
+Ross Taylor,ross-taylor,batting first,16,308,284,14,108.45
+Ross Taylor,ross-taylor,chasing,38,709,538,26,131.78
+Rovman Powell,rovman-powell,batting first,11,203,153,9,132.68
+Rovman Powell,rovman-powell,chasing,19,352,237,16,148.52
+RP Singh,rp-singh,batting first,15,29,35,7,82.86
+RP Singh,rp-singh,chasing,15,23,41,8,56.1
+Rusty Theron,rusty-theron,batting first,1,0,1,1,0
+Rusty Theron,rusty-theron,chasing,3,10,11,1,90.91
+Ruturaj Gaikwad,ruturaj-gaikwad,batting first,46,1713,1222,42,140.18
+Ruturaj Gaikwad,ruturaj-gaikwad,chasing,38,1126,871,32,129.28
+Ryan Harris,ryan-harris,batting first,10,59,49,4,120.41
+Ryan Harris,ryan-harris,chasing,11,58,63,8,92.06
+Ryan McLaren,ryan-mclaren,batting first,8,119,118,4,100.85
+Ryan McLaren,ryan-mclaren,chasing,5,40,53,4,75.47
+Ryan Ninan,ryan-ninan,chasing,1,3,6,1,50
+Ryan Rickelton,ryan-rickelton,batting first,13,406,251,12,161.75
+Ryan Rickelton,ryan-rickelton,chasing,13,430,246,12,174.8
+Ryan ten Doeschate,ryan-ten-doeschate,batting first,10,185,130,8,142.31
+Ryan ten Doeschate,ryan-ten-doeschate,chasing,12,141,105,6,134.29
+S Sreesanth,s-sreesanth,batting first,8,18,37,3,48.65
+S Sreesanth,s-sreesanth,chasing,6,16,18,1,88.89
+Sachin Baby,sachin-baby,batting first,5,93,75,4,124
+Sachin Baby,sachin-baby,chasing,6,51,43,5,118.6
+Sachin Rana,sachin-rana,batting first,5,53,51,2,103.92
+Sachin Rana,sachin-rana,chasing,3,38,30,2,126.67
+Sachin Tendulkar,sachin-tendulkar,batting first,42,1237,1016,39,121.75
+Sachin Tendulkar,sachin-tendulkar,chasing,36,1097,932,28,117.7
+Sachithra Senanayake,sachithra-senanayake,batting first,1,7,13,0,53.85
+Sachithra Senanayake,sachithra-senanayake,chasing,3,3,4,1,75
+Sahil Parakh,sahil-parakh,batting first,2,24,19,2,126.32
+Sahil Parakh,sahil-parakh,chasing,2,22,14,2,157.14
+Sai Sudharsan,sai-sudharsan,batting first,26,1295,852,24,152
+Sai Sudharsan,sai-sudharsan,chasing,31,1220,834,28,146.28
+Sakib Hussain,sakib-hussain,chasing,1,5,7,0,71.43
+Salil Arora,salil-arora,batting first,6,57,46,5,123.91
+Salil Arora,salil-arora,chasing,5,99,52,2,190.38
+Salman Butt,salman-butt,batting first,5,162,135,5,120
+Salman Butt,salman-butt,chasing,2,31,26,2,119.23
+Sam Billings,sam-billings,batting first,13,263,213,13,123.47
+Sam Billings,sam-billings,chasing,14,240,175,13,137.14
+Sam Curran,sam-curran,batting first,24,581,413,20,140.68
+Sam Curran,sam-curran,chasing,29,416,318,20,130.82
+Sameer Rizvi,sameer-rizvi,batting first,7,99,81,6,122.22
+Sameer Rizvi,sameer-rizvi,chasing,11,325,212,8,153.3
+Samuel Badree,samuel-badree,batting first,1,3,3,1,100
+Samuel Badree,samuel-badree,chasing,4,10,20,4,50
+Sanath Jayasuriya,sanath-jayasuriya,batting first,17,449,326,17,137.73
+Sanath Jayasuriya,sanath-jayasuriya,chasing,13,319,206,11,154.85
+Sandeep Lamichhane,sandeep-lamichhane,chasing,1,0,1,1,0
+Sandeep Sharma,sandeep-sharma,batting first,9,6,16,2,37.5
+Sandeep Sharma,sandeep-sharma,chasing,19,54,59,4,91.53
+Sanjay Bangar,sanjay-bangar,batting first,5,28,38,5,73.68
+Sanjay Bangar,sanjay-bangar,chasing,3,21,20,2,105
+Sanjay Yadav,sanjay-yadav,chasing,1,0,2,1,0
+Sanju Samson,sanju-samson,batting first,83,2538,1749,74,145.11
+Sanju Samson,sanju-samson,chasing,103,2643,1922,89,137.51
+Sanvir Singh,sanvir-singh,batting first,3,12,11,1,109.09
+Sanvir Singh,sanvir-singh,chasing,2,13,10,1,130
+Sarabjit Ladda,sarabjit-ladda,chasing,2,0,9,1,0
+Sarfaraz Khan,sarfaraz-khan,batting first,24,500,324,15,154.32
+Sarfaraz Khan,sarfaraz-khan,chasing,20,246,219,18,112.33
+Sarvesh Kumar,sarvesh-kumar,chasing,1,1,2,0,50
+Satyanarayana Raju,satyanarayana-raju,batting first,1,1,1,0,100
+Saurabh Dubey,saurabh-dubey,chasing,1,4,2,0,200
+Saurabh Tiwary,saurabh-tiwary,batting first,39,864,664,28,130.12
+Saurabh Tiwary,saurabh-tiwary,chasing,34,630,580,24,108.62
+Saurav Chauhan,saurav-chauhan,batting first,2,18,14,2,128.57
+Saurav Chauhan,saurav-chauhan,chasing,1,0,1,1,0
+Scott Styris,scott-styris,batting first,6,59,50,4,118
+Scott Styris,scott-styris,chasing,4,72,83,3,86.75
+Sean Abbott,sean-abbott,batting first,1,14,9,1,155.56
+Sean Abbott,sean-abbott,chasing,2,8,9,2,88.89
+Sediqullah Atal,sediqullah-atal,chasing,1,22,16,1,137.5
+Shadab Jakati,shadab-jakati,batting first,8,28,29,1,96.55
+Shahbaz Ahmed,shahbaz-ahmed,batting first,24,342,261,14,131.03
+Shahbaz Ahmed,shahbaz-ahmed,chasing,16,261,228,15,114.47
+Shahbaz Nadeem,shahbaz-nadeem,batting first,8,9,29,5,31.03
+Shahbaz Nadeem,shahbaz-nadeem,chasing,14,30,58,9,51.72
+Shahid Afridi,shahid-afridi,batting first,5,27,23,5,117.39
+Shahid Afridi,shahid-afridi,chasing,4,54,23,3,234.78
+Shahrukh Khan,shahrukh-khan,batting first,32,472,332,22,142.17
+Shahrukh Khan,shahrukh-khan,chasing,22,303,192,16,157.81
+Shai Hope,shai-hope,batting first,6,124,79,6,156.96
+Shai Hope,shai-hope,chasing,3,59,43,2,137.21
+Shaik Rasheed,shaik-rasheed,batting first,3,30,33,3,90.91
+Shaik Rasheed,shaik-rasheed,chasing,2,41,30,2,136.67
+Shakib Al Hasan,shakib-al-hasan,batting first,28,461,376,22,122.61
+Shakib Al Hasan,shakib-al-hasan,chasing,24,332,261,18,127.2
+Shalabh Srivastava,shalabh-srivastava,batting first,3,5,4,0,125
+Shalabh Srivastava,shalabh-srivastava,chasing,1,0,1,1,0
+Shams Mulani,shams-mulani,chasing,1,1,1,0,100
+Shane Bond,shane-bond,chasing,1,1,2,1,50
+Shane Harwood,shane-harwood,batting first,1,6,7,0,85.71
+Shane Harwood,shane-harwood,chasing,1,3,7,0,42.86
+Shane Warne,shane-warne,batting first,15,83,103,11,80.58
+Shane Warne,shane-warne,chasing,14,115,111,9,103.6
+Shane Watson,shane-watson,batting first,63,1712,1275,58,134.27
+Shane Watson,shane-watson,chasing,78,2162,1534,67,140.94
+Shardul Thakur,shardul-thakur,batting first,21,181,126,16,143.65
+Shardul Thakur,shardul-thakur,chasing,24,168,137,14,122.63
+Shashank Singh,shashank-singh,batting first,17,337,214,10,157.48
+Shashank Singh,shashank-singh,chasing,25,568,346,15,164.16
+Shaun Marsh,shaun-marsh,batting first,40,1417,1095,37,129.41
+Shaun Marsh,shaun-marsh,chasing,29,1060,771,25,137.48
+Shaun Pollock,shaun-pollock,batting first,5,108,74,5,145.95
+Shaun Pollock,shaun-pollock,chasing,3,39,37,3,105.41
+Shaun Tait,shaun-tait,batting first,4,12,14,2,85.71
+Shaun Tait,shaun-tait,chasing,1,11,12,1,91.67
+Sheldon Cottrell,sheldon-cottrell,chasing,1,0,2,1,0
+Sheldon Jackson,sheldon-jackson,batting first,4,22,24,4,91.67
+Sheldon Jackson,sheldon-jackson,chasing,4,39,33,2,118.18
+Sherfane Rutherford,sherfane-rutherford,batting first,8,92,72,6,127.78
+Sherfane Rutherford,sherfane-rutherford,chasing,19,428,292,15,146.58
+Shikhar Dhawan,shikhar-dhawan,batting first,127,3926,3082,115,127.38
+Shikhar Dhawan,shikhar-dhawan,chasing,94,2843,2242,77,126.81
+Shimron Hetmyer,shimron-hetmyer,batting first,46,781,562,30,138.97
+Shimron Hetmyer,shimron-hetmyer,chasing,40,779,483,27,161.28
+Shivam Dube,shivam-dube,batting first,50,1269,823,39,154.19
+Shivam Dube,shivam-dube,chasing,37,860,641,29,134.17
+Shivam Mavi,shivam-mavi,batting first,4,12,16,3,75
+Shivam Mavi,shivam-mavi,chasing,8,39,40,6,97.5
+Shivam Sharma,shivam-sharma,batting first,2,5,3,1,166.67
+Shivam Singh,shivam-singh,batting first,1,2,3,0,66.67
+Shivang Kumar,shivang-kumar,batting first,4,22,16,4,137.5
+Shivang Kumar,shivang-kumar,chasing,2,31,30,2,103.33
+Shivil Kaushik,shivil-kaushik,chasing,2,0,1,1,0
+Shivnarine Chanderpaul,shivnarine-chanderpaul,batting first,1,2,9,1,22.22
+Shivnarine Chanderpaul,shivnarine-chanderpaul,chasing,2,23,22,2,104.55
+Shoaib Ahmed,shoaib-ahmed,batting first,1,0,3,1,0
+Shoaib Ahmed,shoaib-ahmed,chasing,2,1,3,1,33.33
+Shoaib Akhtar,shoaib-akhtar,batting first,1,2,7,1,28.57
+Shoaib Malik,shoaib-malik,batting first,4,28,25,3,112
+Shoaib Malik,shoaib-malik,chasing,1,24,22,1,109.09
+Shoaib Shaikh,shoaib-shaikh,chasing,1,6,7,1,85.71
+Shreevats Goswami,shreevats-goswami,batting first,15,243,239,14,101.67
+Shreevats Goswami,shreevats-goswami,chasing,6,50,56,6,89.29
+Shreyas Gopal,shreyas-gopal,batting first,10,94,92,7,102.17
+Shreyas Gopal,shreyas-gopal,chasing,12,86,77,7,111.69
+Shreyas Iyer,shreyas-iyer,batting first,76,2127,1602,69,132.77
+Shreyas Iyer,shreyas-iyer,chasing,69,2102,1491,49,140.98
+Shrikant Wagh,shrikant-wagh,batting first,1,2,2,1,100
+Shrikant Wagh,shrikant-wagh,chasing,1,0,1,1,0
+Shubham Dubey,shubham-dubey,batting first,6,44,45,5,97.78
+Shubham Dubey,shubham-dubey,chasing,11,176,98,5,179.59
+Shubman Gill,shubman-gill,batting first,63,2295,1564,58,146.74
+Shubman Gill,shubman-gill,chasing,68,2303,1672,56,137.74
+Siddarth Kaul,siddarth-kaul,batting first,5,10,15,2,66.67
+Siddarth Kaul,siddarth-kaul,chasing,7,10,21,2,47.62
+Siddharth Chitnis,siddharth-chitnis,batting first,5,62,58,4,106.9
+Siddharth Chitnis,siddharth-chitnis,chasing,3,37,31,3,119.35
+Siddharth Trivedi,siddharth-trivedi,batting first,8,21,29,5,72.41
+Siddharth Trivedi,siddharth-trivedi,chasing,7,21,30,2,70
+Siddhesh Lad,siddhesh-lad,chasing,1,15,13,1,115.38
+Sikandar Raza,sikandar-raza,batting first,4,33,28,3,117.86
+Sikandar Raza,sikandar-raza,chasing,5,149,108,4,137.96
+Simarjeet Singh,simarjeet-singh,batting first,4,8,12,2,66.67
+Simarjeet Singh,simarjeet-singh,chasing,2,2,3,1,66.67
+Simon Katich,simon-katich,batting first,2,11,12,2,91.67
+Simon Katich,simon-katich,chasing,9,230,174,8,132.18
+Sohail Tanvir,sohail-tanvir,batting first,3,14,14,2,100
+Sohail Tanvir,sohail-tanvir,chasing,2,22,15,1,146.67
+Sourav Ganguly,sourav-ganguly,batting first,32,721,684,32,105.41
+Sourav Ganguly,sourav-ganguly,chasing,24,628,579,21,108.46
+Spencer Johnson,spencer-johnson,batting first,3,3,5,0,60
+Spencer Johnson,spencer-johnson,chasing,3,5,7,1,71.43
+Sreenath Aravind,sreenath-aravind,batting first,4,9,17,2,52.94
+Sreenath Aravind,sreenath-aravind,chasing,8,50,40,2,125
+Sridharan Sriram,sridharan-sriram,chasing,2,31,36,2,86.11
+Stephen Fleming,stephen-fleming,batting first,5,54,64,5,84.38
+Stephen Fleming,stephen-fleming,chasing,5,142,101,4,140.59
+Steve Smith,steve-smith,batting first,38,1151,843,29,136.54
+Steve Smith,steve-smith,chasing,55,1334,1097,43,121.6
+Stuart Binny,stuart-binny,batting first,33,421,314,25,134.08
+Stuart Binny,stuart-binny,chasing,35,459,369,21,124.39
+Subramaniam Badrinath,subramaniam-badrinath,batting first,41,908,759,26,119.63
+Subramaniam Badrinath,subramaniam-badrinath,chasing,26,533,453,21,117.66
+Sudeep Tyagi,sudeep-tyagi,batting first,2,0,0,1,
+Sudeep Tyagi,sudeep-tyagi,chasing,1,3,4,0,75
+Sumit Kumar,sumit-kumar,batting first,1,2,9,1,22.22
+Sumit Kumar,sumit-kumar,chasing,2,16,15,1,106.67
+Sumit Narwal,sumit-narwal,batting first,3,25,18,2,138.89
+Sumit Narwal,sumit-narwal,chasing,1,12,9,1,133.33
+Sunil Joshi,sunil-joshi,batting first,1,3,8,1,37.5
+Sunil Joshi,sunil-joshi,chasing,1,3,6,1,50
+Sunil Narine,sunil-narine,batting first,61,951,592,51,160.64
+Sunil Narine,sunil-narine,chasing,65,869,509,53,170.73
+Sunny Gupta,sunny-gupta,chasing,1,0,1,1,0
+Sunny Singh,sunny-singh,batting first,2,17,11,1,154.55
+Sunny Singh,sunny-singh,chasing,3,26,20,3,130
+Sunny Sohal,sunny-sohal,batting first,10,184,153,10,120.26
+Sunny Sohal,sunny-sohal,chasing,10,184,139,10,132.37
+Suraj Randiv,suraj-randiv,chasing,1,2,4,1,50
+Suresh Raina,suresh-raina,batting first,109,3194,2355,99,135.63
+Suresh Raina,suresh-raina,chasing,91,2334,1688,71,138.27
+Suryakumar Yadav,suryakumar-yadav,batting first,85,2378,1644,72,144.65
+Suryakumar Yadav,suryakumar-yadav,chasing,79,2203,1439,64,153.09
+Suryansh Shedge,suryansh-shedge,batting first,5,93,48,3,193.75
+Suryansh Shedge,suryansh-shedge,chasing,5,72,53,4,135.85
+Sushant Mishra,sushant-mishra,batting first,1,1,3,0,33.33
+Suyash Prabhudessai,suyash-prabhudessai,batting first,5,37,43,5,86.05
+Suyash Prabhudessai,suyash-prabhudessai,chasing,5,89,63,5,141.27
+Swapnil Asnodkar,swapnil-asnodkar,batting first,8,264,197,8,134.01
+Swapnil Asnodkar,swapnil-asnodkar,chasing,12,159,142,12,111.97
+Swapnil Singh,swapnil-singh,batting first,6,34,31,4,109.68
+Swapnil Singh,swapnil-singh,chasing,3,17,14,1,121.43
+Syed Mohammad,syed-mohammad,chasing,5,29,26,2,111.54
+T Natarajan,t-natarajan,chasing,5,4,7,0,57.14
+Tabraiz Shamsi,tabraiz-shamsi,chasing,1,2,4,0,50
+Tanmay Srivastava,tanmay-srivastava,batting first,1,1,1,0,100
+Tanmay Srivastava,tanmay-srivastava,chasing,2,7,10,1,70
+Tanush Kotian,tanush-kotian,chasing,1,24,31,1,77.42
+Taruwar Kohli,taruwar-kohli,batting first,4,11,19,3,57.89
+Tatenda Taibu,tatenda-taibu,batting first,3,31,26,3,119.23
+Tejasvi Dahiya,tejasvi-dahiya,chasing,2,12,15,2,80
+Thalaivan Sargunam,thalaivan-sargunam,batting first,1,10,17,1,58.82
+Thilan Thushara,thilan-thushara,batting first,2,9,13,2,69.23
+Thilan Thushara,thilan-thushara,chasing,2,3,5,0,60
+Thisara Perera,thisara-perera,batting first,19,217,169,13,128.4
+Thisara Perera,thisara-perera,chasing,11,205,138,9,148.55
+Tilak Varma,tilak-varma,batting first,29,843,593,24,142.16
+Tilak Varma,tilak-varma,chasing,36,1015,691,28,146.89
+Tillakaratne Dilshan,tillakaratne-dilshan,batting first,20,573,509,17,112.57
+Tillakaratne Dilshan,tillakaratne-dilshan,chasing,30,580,498,26,116.47
+Tim David,tim-david,batting first,28,593,348,18,170.4
+Tim David,tim-david,chasing,31,558,302,17,184.77
+Tim Paine,tim-paine,batting first,1,2,9,1,22.22
+Tim Paine,tim-paine,chasing,1,8,17,1,47.06
+Tim Seifert,tim-seifert,batting first,3,21,21,3,100
+Tim Seifert,tim-seifert,chasing,3,24,20,3,120
+Tim Southee,tim-southee,batting first,11,81,65,7,124.62
+Tim Southee,tim-southee,chasing,9,39,42,6,92.86
+Tirumalasetti Suman,tirumalasetti-suman,batting first,17,286,218,13,131.19
+Tirumalasetti Suman,tirumalasetti-suman,chasing,23,390,357,19,109.24
+Tom Banton,tom-banton,batting first,1,10,8,1,125
+Tom Banton,tom-banton,chasing,1,8,12,1,66.67
+Tom Curran,tom-curran,batting first,6,36,37,3,97.3
+Tom Curran,tom-curran,chasing,4,91,70,2,130
+Tom Kohler-Cadmore,tom-kohler-cadmore,batting first,1,18,23,1,78.26
+Tom Kohler-Cadmore,tom-kohler-cadmore,chasing,2,30,31,2,96.77
+TP Sudhindra,tp-sudhindra,chasing,1,0,0,0,
+Travis Birt,travis-birt,batting first,2,47,28,2,167.86
+Travis Birt,travis-birt,chasing,3,28,30,3,93.33
+Travis Head,travis-head,batting first,35,1170,690,33,169.57
+Travis Head,travis-head,chasing,17,386,225,15,171.56
+Trent Boult,trent-boult,batting first,18,82,58,7,141.38
+Trent Boult,trent-boult,chasing,13,11,27,3,40.74
+Tristan Stubbs,tristan-stubbs,batting first,19,436,279,11,156.27
+Tristan Stubbs,tristan-stubbs,chasing,24,544,369,14,147.43
+Tushar Deshpande,tushar-deshpande,batting first,4,3,5,0,60
+Tushar Deshpande,tushar-deshpande,chasing,6,51,31,4,164.52
+Tymal Mills,tymal-mills,batting first,1,0,3,1,0
+Tymal Mills,tymal-mills,chasing,4,8,11,3,72.73
+Tyron Henderson,tyron-henderson,batting first,1,0,1,1,0
+Tyron Henderson,tyron-henderson,chasing,1,11,15,1,73.33
+Uday Kaul,uday-kaul,chasing,1,0,1,0,0
+Udit Birla,udit-birla,chasing,1,7,14,1,50
+Umar Gul,umar-gul,batting first,2,13,6,1,216.67
+Umar Gul,umar-gul,chasing,2,26,13,2,200
+Umesh Yadav,umesh-yadav,batting first,19,46,64,6,71.88
+Umesh Yadav,umesh-yadav,chasing,33,162,137,15,118.25
+Umran Malik,umran-malik,batting first,2,0,1,1,0
+Umran Malik,umran-malik,chasing,4,23,15,1,153.33
+Unmukt Chand,unmukt-chand,batting first,10,124,132,10,93.94
+Unmukt Chand,unmukt-chand,chasing,10,176,168,10,104.76
+Urvil Patel,urvil-patel,batting first,5,60,39,5,153.85
+Urvil Patel,urvil-patel,chasing,5,137,57,5,240.35
+Usman Khawaja,usman-khawaja,batting first,2,37,23,2,160.87
+Usman Khawaja,usman-khawaja,chasing,4,90,77,4,116.88
+Vaibhav Arora,vaibhav-arora,batting first,8,8,16,2,50
+Vaibhav Arora,vaibhav-arora,chasing,4,2,11,2,18.18
+Vaibhav Suryavanshi,vaibhav-suryavanshi,batting first,10,474,213,10,222.54
+Vaibhav Suryavanshi,vaibhav-suryavanshi,chasing,13,554,236,13,234.75
+Varun Aaron,varun-aaron,batting first,7,25,36,3,69.44
+Varun Aaron,varun-aaron,chasing,6,25,36,2,69.44
+Varun Chakravarthy,varun-chakravarthy,batting first,6,15,28,3,53.57
+Varun Chakravarthy,varun-chakravarthy,chasing,9,16,25,3,64
+Veer Pratap Singh,veer-pratap-singh,batting first,1,0,1,1,0
+Venkatesh Iyer,venkatesh-iyer,batting first,32,808,567,28,142.5
+Venkatesh Iyer,venkatesh-iyer,chasing,30,869,614,25,141.53
+Vidyut Sivaramakrishnan,vidyut-sivaramakrishnan,batting first,5,99,76,5,130.26
+Vidyut Sivaramakrishnan,vidyut-sivaramakrishnan,chasing,3,46,33,3,139.39
+Vijay Shankar,vijay-shankar,batting first,27,504,368,17,136.96
+Vijay Shankar,vijay-shankar,chasing,38,729,582,30,125.26
+Vijay Zol,vijay-zol,batting first,2,29,26,2,111.54
+Vijayakanth Viyaskanth,vijayakanth-viyaskanth,batting first,1,7,5,0,140
+Vijaykumar Vyshak,vijaykumar-vyshak,batting first,3,1,5,2,20
+Vijaykumar Vyshak,vijaykumar-vyshak,chasing,3,15,11,0,136.36
+Vikramjeet Malik,vikramjeet-malik,batting first,1,6,5,1,120
+Vikramjeet Malik,vikramjeet-malik,chasing,1,1,2,0,50
+Vinay Kumar,vinay-kumar,batting first,24,152,118,15,128.81
+Vinay Kumar,vinay-kumar,chasing,22,158,156,13,101.28
+Vipraj Nigam,vipraj-nigam,batting first,5,34,29,3,117.24
+Vipraj Nigam,vipraj-nigam,chasing,5,123,60,5,205
+Virat Kohli,virat-kohli,batting first,142,4961,3732,129,132.93
+Virat Kohli,virat-kohli,chasing,133,4375,3194,102,136.98
+Virat Singh,virat-singh,chasing,2,15,26,2,57.69
+Virender Sehwag,virender-sehwag,batting first,49,1301,880,48,147.84
+Virender Sehwag,virender-sehwag,chasing,55,1427,875,51,163.09
+Vishnu Vinod,vishnu-vinod,batting first,5,64,54,4,118.52
+Vishnu Vinod,vishnu-vinod,chasing,2,7,11,2,63.64
+Vivrant Sharma,vivrant-sharma,batting first,1,69,47,1,146.81
+VRV Singh,vrv-singh,batting first,1,4,2,1,200
+VRV Singh,vrv-singh,chasing,1,0,1,1,0
+VS Yeligati,vs-yeligati,chasing,1,2,2,1,100
+VVS Laxman,vvs-laxman,batting first,12,147,145,11,101.38
+VVS Laxman,vvs-laxman,chasing,8,135,122,7,110.66
+Wanindu Hasaranga,wanindu-hasaranga,batting first,10,43,54,7,79.63
+Wanindu Hasaranga,wanindu-hasaranga,chasing,9,38,34,8,111.76
+Washington Sundar,washington-sundar,batting first,31,429,334,20,128.44
+Washington Sundar,washington-sundar,chasing,30,459,322,23,142.55
+Wasim Jaffer,wasim-jaffer,batting first,3,52,50,3,104
+Wasim Jaffer,wasim-jaffer,chasing,5,78,71,5,109.86
+Wayne Parnell,wayne-parnell,batting first,8,51,52,4,98.08
+Wayne Parnell,wayne-parnell,chasing,6,14,28,6,50
+Wiaan Mulder,wiaan-mulder,batting first,1,9,11,1,81.82
+Wilkin Mota,wilkin-mota,batting first,6,48,61,4,78.69
+Wilkin Mota,wilkin-mota,chasing,2,8,14,2,57.14
+Will Jacks,will-jacks,batting first,14,270,180,13,150
+Will Jacks,will-jacks,chasing,12,332,199,9,166.83
+Wriddhiman Saha,wriddhiman-saha,batting first,81,1681,1300,67,129.31
+Wriddhiman Saha,wriddhiman-saha,chasing,64,1253,1000,54,125.3
+Xavier Bartlett,xavier-bartlett,batting first,3,29,23,2,126.09
+Xavier Bartlett,xavier-bartlett,chasing,1,11,5,0,220
+Yalaka Venugopal Rao,yalaka-venugopal-rao,batting first,29,521,460,24,113.26
+Yalaka Venugopal Rao,yalaka-venugopal-rao,chasing,25,464,376,20,123.4
+Yash Dayal,yash-dayal,batting first,3,1,3,2,33.33
+Yash Dayal,yash-dayal,chasing,1,3,6,1,50
+Yash Dhull,yash-dhull,batting first,1,2,4,1,50
+Yash Dhull,yash-dhull,chasing,2,14,19,2,73.68
+Yashasvi Jaiswal,yashasvi-jaiswal,batting first,40,1196,794,39,150.63
+Yashasvi Jaiswal,yashasvi-jaiswal,chasing,42,1397,903,38,154.71
+Yashpal Singh,yashpal-singh,batting first,1,13,20,1,65
+Yashpal Singh,yashpal-singh,chasing,3,34,46,3,73.91
+Yo Mahesh,yo-mahesh,batting first,2,6,6,0,100
+Yo Mahesh,yo-mahesh,chasing,3,9,21,2,42.86
+Yogesh Nagar,yogesh-nagar,batting first,9,152,159,7,95.6
+Yogesh Nagar,yogesh-nagar,chasing,11,133,100,7,133
+Yogesh Takawale,yogesh-takawale,batting first,6,62,60,4,103.33
+Yogesh Takawale,yogesh-takawale,chasing,4,130,118,4,110.17
+Younis Khan,younis-khan,chasing,1,3,7,1,42.86
+Yudhvir Singh,yudhvir-singh,batting first,2,1,2,2,50
+Yudhvir Singh,yudhvir-singh,chasing,2,21,14,2,150
+Yusuf Abdulla,yusuf-abdulla,batting first,1,0,1,0,0
+Yusuf Pathan,yusuf-pathan,batting first,73,1325,1004,53,131.97
+Yusuf Pathan,yusuf-pathan,chasing,81,1879,1237,57,151.9
+Yuvraj Singh,yuvraj-singh,batting first,66,1510,1091,61,138.41
+Yuvraj Singh,yuvraj-singh,chasing,60,1240,1029,50,120.51
+Yuzvendra Chahal,yuzvendra-chahal,batting first,7,9,22,2,40.91
+Yuzvendra Chahal,yuzvendra-chahal,chasing,13,28,64,5,43.75
+Zaheer Khan,zaheer-khan,batting first,16,61,56,4,108.93
+Zaheer Khan,zaheer-khan,chasing,16,56,85,10,65.88

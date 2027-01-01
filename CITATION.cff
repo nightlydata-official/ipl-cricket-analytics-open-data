@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "IPL Cricket Analytics Open Data"
+abstract: "Indian Premier League (IPL) cricket worked out from every ball since 2008: careers and seasons, batter against bowler, powerplay, middle and death overs, partnerships, grounds, toss, chases, league tables recomputed, what each player was worth in runs and in win chance, results with and without a player."
+authors:
+  - name: "Cricket Nightly"
+    website: "https://cricketnightly.com"
+version: "2027.01.01"
+date-released: "2027-01-01"
+license: CC-BY-4.0
+url: "https://cricketnightly.com/open-data"
+repository: "https://github.com/nightlydata-official/ipl-cricket-analytics-open-data"
+keywords:
+  - "cricket"
+  - "ipl"
+  - "indian premier league"
+  - "t20"
+  - "sports"
+  - "sports analytics"
+  - "tabular"
+  - "open data"

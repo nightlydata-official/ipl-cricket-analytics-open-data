@@ -1,0 +1,84 @@
+team_a,team_b,matches,team_a_won,team_b_won,playoff_matches,first_season,last_season
+Chennai Super Kings,Mumbai Indians,41,20,21,9,2008,2026
+Delhi Capitals,Mumbai Indians,38,17,21,2,2008,2026
+Punjab Kings,Royal Challengers Bengaluru,38,18,20,2,2008,2026
+Delhi Capitals,Punjab Kings,37,18,18,0,2008,2026
+Kolkata Knight Riders,Mumbai Indians,37,12,25,2,2008,2026
+Delhi Capitals,Kolkata Knight Riders,36,16,20,2,2008,2026
+Kolkata Knight Riders,Punjab Kings,36,21,13,2,2008,2026
+Kolkata Knight Riders,Royal Challengers Bengaluru,36,20,16,1,2008,2026
+Mumbai Indians,Punjab Kings,36,18,18,1,2008,2026
+Mumbai Indians,Royal Challengers Bengaluru,36,19,17,2,2008,2026
+Chennai Super Kings,Royal Challengers Bengaluru,35,21,14,4,2008,2026
+Delhi Capitals,Royal Challengers Bengaluru,35,13,21,0,2008,2026
+Royal Challengers Bengaluru,Rajasthan Royals,34,17,15,3,2008,2026
+Chennai Super Kings,Delhi Capitals,33,21,12,3,2008,2026
+Chennai Super Kings,Punjab Kings,33,16,17,2,2008,2026
+Chennai Super Kings,Kolkata Knight Riders,32,21,11,2,2008,2026
+Chennai Super Kings,Rajasthan Royals,32,16,16,1,2008,2026
+Delhi Capitals,Rajasthan Royals,32,17,15,1,2008,2026
+Kolkata Knight Riders,Sunrisers Hyderabad,32,21,11,5,2013,2026
+Mumbai Indians,Rajasthan Royals,32,16,16,1,2008,2026
+Kolkata Knight Riders,Rajasthan Royals,31,17,14,1,2008,2026
+Punjab Kings,Rajasthan Royals,31,13,18,0,2008,2026
+Delhi Capitals,Sunrisers Hyderabad,27,12,14,2,2013,2026
+Royal Challengers Bengaluru,Sunrisers Hyderabad,27,12,15,2,2013,2026
+Mumbai Indians,Sunrisers Hyderabad,26,15,11,0,2013,2026
+Punjab Kings,Sunrisers Hyderabad,26,8,18,0,2013,2026
+Chennai Super Kings,Sunrisers Hyderabad,24,15,9,2,2013,2026
+Rajasthan Royals,Sunrisers Hyderabad,24,10,14,3,2013,2026
+Deccan Chargers,Royal Challengers Bengaluru,11,6,5,2,2008,2012
+Delhi Capitals,Deccan Chargers,11,7,4,1,2008,2012
+Gujarat Titans,Rajasthan Royals,11,8,3,3,2022,2026
+Chennai Super Kings,Deccan Chargers,10,6,4,1,2008,2012
+Chennai Super Kings,Gujarat Titans,10,4,6,2,2022,2026
+Deccan Chargers,Mumbai Indians,10,4,6,0,2008,2012
+Deccan Chargers,Punjab Kings,10,3,7,0,2008,2012
+Gujarat Titans,Royal Challengers Bengaluru,10,4,6,2,2022,2026
+Deccan Chargers,Kolkata Knight Riders,9,2,7,0,2008,2012
+Deccan Chargers,Rajasthan Royals,9,2,7,0,2008,2012
+Gujarat Titans,Mumbai Indians,9,5,4,2,2022,2026
+Lucknow Super Giants,Mumbai Indians,9,6,3,1,2022,2026
+Chennai Super Kings,Lucknow Super Giants,8,3,4,0,2022,2026
+Delhi Capitals,Gujarat Titans,8,3,5,0,2022,2026
+Delhi Capitals,Lucknow Super Giants,8,5,3,0,2022,2026
+Gujarat Titans,Lucknow Super Giants,8,5,3,0,2022,2026
+Gujarat Titans,Punjab Kings,8,4,4,0,2022,2026
+Kolkata Knight Riders,Lucknow Super Giants,8,3,5,0,2022,2026
+Lucknow Super Giants,Punjab Kings,8,3,5,0,2022,2026
+Lucknow Super Giants,Rajasthan Royals,8,2,6,0,2022,2026
+Lucknow Super Giants,Royal Challengers Bengaluru,8,3,5,1,2022,2026
+Gujarat Titans,Sunrisers Hyderabad,7,6,1,0,2022,2026
+Lucknow Super Giants,Sunrisers Hyderabad,7,5,2,0,2022,2026
+Chennai Super Kings,Pune Warriors,6,4,2,0,2011,2013
+Delhi Capitals,Pune Warriors,6,3,2,0,2011,2013
+Gujarat Titans,Kolkata Knight Riders,6,4,2,0,2022,2026
+Mumbai Indians,Pune Warriors,6,5,1,0,2011,2013
+Mumbai Indians,Rising Pune Supergiant,6,2,4,2,2016,2017
+Punjab Kings,Pune Warriors,6,3,3,0,2011,2013
+Gujarat Lions,Royal Challengers Bengaluru,5,2,3,1,2016,2017
+Gujarat Lions,Sunrisers Hyderabad,5,0,5,1,2016,2017
+Kolkata Knight Riders,Pune Warriors,5,4,1,0,2011,2013
+Pune Warriors,Rajasthan Royals,5,1,4,0,2011,2013
+Pune Warriors,Royal Challengers Bengaluru,5,0,5,0,2011,2013
+Deccan Chargers,Pune Warriors,4,3,1,0,2011,2012
+Delhi Capitals,Gujarat Lions,4,3,1,0,2016,2017
+Delhi Capitals,Rising Pune Supergiant,4,2,2,0,2016,2017
+Gujarat Lions,Kolkata Knight Riders,4,3,1,0,2016,2017
+Gujarat Lions,Mumbai Indians,4,2,2,0,2016,2017
+Gujarat Lions,Punjab Kings,4,2,2,0,2016,2017
+Gujarat Lions,Rising Pune Supergiant,4,3,1,0,2016,2017
+Kolkata Knight Riders,Rising Pune Supergiant,4,3,1,0,2016,2017
+Punjab Kings,Rising Pune Supergiant,4,2,2,0,2016,2017
+Rising Pune Supergiant,Sunrisers Hyderabad,4,3,1,0,2016,2017
+Royal Challengers Bengaluru,Rising Pune Supergiant,4,2,2,0,2016,2017
+Chennai Super Kings,Kochi Tuskers Kerala,2,1,1,0,2011,2011
+Delhi Capitals,Kochi Tuskers Kerala,2,1,1,0,2011,2011
+Kochi Tuskers Kerala,Rajasthan Royals,2,1,1,0,2011,2011
+Kochi Tuskers Kerala,Royal Challengers Bengaluru,2,0,2,0,2011,2011
+Kolkata Knight Riders,Kochi Tuskers Kerala,2,0,2,0,2011,2011
+Pune Warriors,Sunrisers Hyderabad,2,0,2,0,2013,2013
+Deccan Chargers,Kochi Tuskers Kerala,1,1,0,0,2011,2011
+Kochi Tuskers Kerala,Mumbai Indians,1,1,0,0,2011,2011
+Kochi Tuskers Kerala,Pune Warriors,1,0,1,0,2011,2011
+Kochi Tuskers Kerala,Punjab Kings,1,0,1,0,2011,2011

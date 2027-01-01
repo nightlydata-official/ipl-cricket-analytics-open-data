@@ -1,0 +1,250 @@
+team,player,player_slug,came_by,captain
+Chennai Super Kings,Akeal Hosein,akeal-hosein,retained,false
+Chennai Super Kings,Anshul Kamboj,anshul-kamboj,retained,false
+Chennai Super Kings,Ayush Mhatre,ayush-mhatre,retained,false
+Chennai Super Kings,Dewald Brevis,dewald-brevis,retained,false
+Chennai Super Kings,Gurjapneet Singh,gurjapneet-singh,retained,false
+Chennai Super Kings,Jack Edwards,,traded,false
+Chennai Super Kings,Jamie Overton,jamie-overton,retained,false
+Chennai Super Kings,Kartik Sharma,kartik-sharma,retained,false
+Chennai Super Kings,Mukesh Choudhary,mukesh-choudhary,retained,false
+Chennai Super Kings,Noor Ahmad,noor-ahmad,retained,false
+Chennai Super Kings,Rahul Chahar,rahul-chahar,retained,false
+Chennai Super Kings,Ramakrishna Ghosh,ramakrishna-ghosh,retained,false
+Chennai Super Kings,Ruturaj Gaikwad,ruturaj-gaikwad,retained,true
+Chennai Super Kings,Sanju Samson,sanju-samson,retained,false
+Chennai Super Kings,Sarfaraz Khan,sarfaraz-khan,retained,false
+Chennai Super Kings,Shivam Dube,shivam-dube,retained,false
+Chennai Super Kings,Shreyas Gopal,shreyas-gopal,retained,false
+Chennai Super Kings,Urvil Patel,urvil-patel,retained,false
+Chennai Super Kings,Samant Jakhar,,bought,false
+Chennai Super Kings,Avesh Khan,avesh-khan,bought,false
+Chennai Super Kings,Tushar Deshpande,tushar-deshpande,bought,false
+Chennai Super Kings,Nathan Smith,,bought,false
+Chennai Super Kings,Nitish Rana,nitish-rana,bought,false
+Chennai Super Kings,Prashant Veer,prashant-veer,bought,false
+Chennai Super Kings,Daksh Kamra,,bought,false
+Mumbai Indians,Arshdeep Singh,arshdeep-singh,traded,false
+Mumbai Indians,Ashwani Kumar,ashwani-kumar,retained,false
+Mumbai Indians,Corbin Bosch,corbin-bosch,retained,false
+Mumbai Indians,Jasprit Bumrah,jasprit-bumrah,retained,false
+Mumbai Indians,Mitchell Santner,mitchell-santner,retained,false
+Mumbai Indians,Naman Dhir,naman-dhir,retained,false
+Mumbai Indians,Quinton de Kock,quinton-de-kock,retained,false
+Mumbai Indians,Raghu Sharma,raghu-sharma,retained,false
+Mumbai Indians,Raj Angad Bawa,raj-angad-bawa,retained,false
+Mumbai Indians,Rohit Sharma,rohit-sharma,retained,true
+Mumbai Indians,Ryan Rickelton,ryan-rickelton,retained,false
+Mumbai Indians,Shardul Thakur,shardul-thakur,retained,false
+Mumbai Indians,Sherfane Rutherford,sherfane-rutherford,retained,false
+Mumbai Indians,Suryakumar Yadav,suryakumar-yadav,retained,false
+Mumbai Indians,Tilak Varma,tilak-varma,retained,false
+Mumbai Indians,Will Jacks,will-jacks,retained,false
+Mumbai Indians,Matheesha Pathirana,matheesha-pathirana,bought,false
+Mumbai Indians,Krish Bhagat,krish-bhagat,bought,false
+Mumbai Indians,SDNV Prasad,,bought,false
+Mumbai Indians,Jhathavedh Subramanyan,,bought,false
+Mumbai Indians,Rahul Kumar,,bought,false
+Mumbai Indians,Kartik Yadav,,bought,false
+Mumbai Indians,Navpreet Singh,,bought,false
+Mumbai Indians,Divyansh Joshi,,bought,false
+Royal Challengers Bengaluru,Abhinandan Singh,abhinandan-singh,retained,false
+Royal Challengers Bengaluru,Bhuvneshwar Kumar,bhuvneshwar-kumar,retained,false
+Royal Challengers Bengaluru,Devdutt Padikkal,devdutt-padikkal,retained,false
+Royal Challengers Bengaluru,Jacob Duffy,jacob-duffy,retained,false
+Royal Challengers Bengaluru,Jitesh Sharma,jitesh-sharma,retained,false
+Royal Challengers Bengaluru,Jordan Cox,,retained,false
+Royal Challengers Bengaluru,Josh Hazlewood,josh-hazlewood,retained,false
+Royal Challengers Bengaluru,Kanishk Chouhan,,retained,false
+Royal Challengers Bengaluru,Krunal Pandya,krunal-pandya,retained,false
+Royal Challengers Bengaluru,Nuwan Thushara,nuwan-thushara,retained,false
+Royal Challengers Bengaluru,Phil Salt,phil-salt,retained,false
+Royal Challengers Bengaluru,Rajat Patidar,rajat-patidar,retained,true
+Royal Challengers Bengaluru,Rasikh Salam,rasikh-salam,retained,false
+Royal Challengers Bengaluru,Romario Shepherd,romario-shepherd,retained,false
+Royal Challengers Bengaluru,Suyash Sharma,suyash-sharma,retained,false
+Royal Challengers Bengaluru,Tim David,tim-david,retained,false
+Royal Challengers Bengaluru,Venkatesh Iyer,venkatesh-iyer,retained,false
+Royal Challengers Bengaluru,Vicky Ostwal,,retained,false
+Royal Challengers Bengaluru,Virat Kohli,virat-kohli,retained,false
+Royal Challengers Bengaluru,Yash Dayal,yash-dayal,retained,false
+Royal Challengers Bengaluru,Tom Curran,tom-curran,bought,false
+Royal Challengers Bengaluru,Shahrukh Khan,shahrukh-khan,bought,false
+Royal Challengers Bengaluru,Pratyush Kumar,,bought,false
+Royal Challengers Bengaluru,Badal Rawat,,bought,false
+Royal Challengers Bengaluru,Manvanth Kumar,,bought,false
+Kolkata Knight Riders,Angkrish Raghuvanshi,angkrish-raghuvanshi,retained,false
+Kolkata Knight Riders,Anukul Roy,anukul-roy,retained,false
+Kolkata Knight Riders,Cameron Green,cameron-green,retained,false
+Kolkata Knight Riders,Finn Allen,finn-allen,retained,false
+Kolkata Knight Riders,Harshit Rana,harshit-rana,retained,false
+Kolkata Knight Riders,Kartik Tyagi,kartik-tyagi,retained,false
+Kolkata Knight Riders,Manish Pandey,manish-pandey,retained,false
+Kolkata Knight Riders,Prashant Solanki,prashant-solanki,retained,false
+Kolkata Knight Riders,Ramandeep Singh,ramandeep-singh,retained,false
+Kolkata Knight Riders,Rinku Singh,rinku-singh,retained,false
+Kolkata Knight Riders,Rovman Powell,rovman-powell,retained,false
+Kolkata Knight Riders,Sarthak Ranjan,,retained,false
+Kolkata Knight Riders,Saurabh Dubey,saurabh-dubey,retained,false
+Kolkata Knight Riders,Sunil Narine,sunil-narine,retained,false
+Kolkata Knight Riders,Tim Seifert,tim-seifert,retained,false
+Kolkata Knight Riders,Vaibhav Arora,vaibhav-arora,retained,false
+Kolkata Knight Riders,Varun Chakravarthy,varun-chakravarthy,retained,false
+Kolkata Knight Riders,Ben Stokes,ben-stokes,bought,true
+Kolkata Knight Riders,Dan Lawrence,,bought,false
+Kolkata Knight Riders,Nehal Wadhera,nehal-wadhera,bought,false
+Kolkata Knight Riders,Shamar Joseph,shamar-joseph,bought,false
+Kolkata Knight Riders,Rahul Tripathi,rahul-tripathi,bought,false
+Kolkata Knight Riders,Onkar Tarmale,,bought,false
+Kolkata Knight Riders,Yudhvir Singh,yudhvir-singh,bought,false
+Kolkata Knight Riders,Sairaj Patil,,bought,false
+Rajasthan Royals,Aman Rao Perala,,retained,false
+Rajasthan Royals,Brijesh Sharma,brijesh-sharma,retained,false
+Rajasthan Royals,Dasun Shanaka,dasun-shanaka,retained,false
+Rajasthan Royals,Dhruv Jurel,dhruv-jurel,retained,false
+Rajasthan Royals,Donavon Ferreira,donavon-ferreira,retained,false
+Rajasthan Royals,Jofra Archer,jofra-archer,retained,false
+Rajasthan Royals,Lhuan-dre Pretorius,lhuan-dre-pretorius,retained,false
+Rajasthan Royals,Manimaran Siddharth,manimaran-siddharth,traded,false
+Rajasthan Royals,Mohammed Shami,mohammed-shami,traded,false
+Rajasthan Royals,Nandre Burger,nandre-burger,retained,false
+Rajasthan Royals,Ravi Bishnoi,ravi-bishnoi,retained,false
+Rajasthan Royals,Ravindra Jadeja,ravindra-jadeja,retained,false
+Rajasthan Royals,Riyan Parag,riyan-parag,retained,true
+Rajasthan Royals,Sandeep Sharma,sandeep-sharma,retained,false
+Rajasthan Royals,Shubham Dubey,shubham-dubey,retained,false
+Rajasthan Royals,Sushant Mishra,sushant-mishra,retained,false
+Rajasthan Royals,Vaibhav Suryavanshi,vaibhav-suryavanshi,retained,false
+Rajasthan Royals,Yash Raj Punja,yash-raj-punja,retained,false
+Rajasthan Royals,Yashasvi Jaiswal,yashasvi-jaiswal,retained,false
+Rajasthan Royals,Nahid Rana,,bought,false
+Rajasthan Royals,James Coles,,bought,false
+Rajasthan Royals,Vikalp Tiwari,,bought,false
+Rajasthan Royals,Pukhraj Mann,,bought,false
+Rajasthan Royals,Kodimela Himateja,,bought,false
+Rajasthan Royals,JJ Basson,,bought,false
+Sunrisers Hyderabad,Abhishek Sharma,abhishek-sharma,retained,false
+Sunrisers Hyderabad,Aniket Verma,aniket-verma,retained,false
+Sunrisers Hyderabad,Brydon Carse,,retained,false
+Sunrisers Hyderabad,Eshan Malinga,eshan-malinga,retained,false
+Sunrisers Hyderabad,Harsh Dubey,harsh-dubey,retained,false
+Sunrisers Hyderabad,Heinrich Klaasen,heinrich-klaasen,retained,false
+Sunrisers Hyderabad,Ishan Kishan,ishan-kishan,retained,false
+Sunrisers Hyderabad,Khaleel Ahmed,khaleel-ahmed,traded,false
+Sunrisers Hyderabad,Krains Fuletra,,retained,false
+Sunrisers Hyderabad,Nathan Ellis,nathan-ellis,traded,false
+Sunrisers Hyderabad,Nithish Kumar Reddy,nithish-kumar-reddy,retained,false
+Sunrisers Hyderabad,Pat Cummins,pat-cummins,retained,true
+Sunrisers Hyderabad,Praful Hinge,praful-hinge,retained,false
+Sunrisers Hyderabad,Sakib Hussain,sakib-hussain,retained,false
+Sunrisers Hyderabad,Salil Arora,salil-arora,retained,false
+Sunrisers Hyderabad,Shivang Kumar,shivang-kumar,retained,false
+Sunrisers Hyderabad,Ravichandran Smaran,ravichandran-smaran,retained,false
+Sunrisers Hyderabad,T Natarajan,t-natarajan,traded,false
+Sunrisers Hyderabad,Bailapudi Yeswanth,,bought,false
+Sunrisers Hyderabad,Shai Hope,shai-hope,bought,false
+Sunrisers Hyderabad,Ravi Singh,ravi-singh,bought,false
+Sunrisers Hyderabad,Abishek Porel,abishek-porel,bought,false
+Sunrisers Hyderabad,Rachin Ravindra,rachin-ravindra,bought,false
+Sunrisers Hyderabad,Shimron Hetmyer,shimron-hetmyer,bought,false
+Sunrisers Hyderabad,Abhilash Shetty,,bought,false
+Delhi Capitals,Ashutosh Sharma,ashutosh-sharma,retained,false
+Delhi Capitals,Auqib Nabi,auqib-nabi,retained,false
+Delhi Capitals,Axar Patel,axar-patel,retained,false
+Delhi Capitals,David Miller,david-miller,retained,false
+Delhi Capitals,KL Rahul,kl-rahul,retained,true
+Delhi Capitals,Kyle Jamieson,kyle-jamieson,retained,false
+Delhi Capitals,Lungi Ngidi,lungi-ngidi,retained,false
+Delhi Capitals,Madhav Tiwari,madhav-tiwari,retained,false
+Delhi Capitals,Mukesh Kumar,mukesh-kumar,retained,false
+Delhi Capitals,Prithvi Shaw,prithvi-shaw,retained,false
+Delhi Capitals,Rishabh Pant,rishabh-pant,traded,false
+Delhi Capitals,Sameer Rizvi,sameer-rizvi,retained,false
+Delhi Capitals,Tripurana Vijay,tripurana-vijay,retained,false
+Delhi Capitals,Tristan Stubbs,tristan-stubbs,retained,false
+Delhi Capitals,Vipraj Nigam,vipraj-nigam,retained,false
+Delhi Capitals,Zeeshan Ansari,zeeshan-ansari,traded,false
+Delhi Capitals,Sonny Baker,,bought,false
+Delhi Capitals,Paul Walter,,bought,false
+Delhi Capitals,Mahli Beardman,,bought,false
+Delhi Capitals,Sukhdeep Singh Bajwa,,bought,false
+Delhi Capitals,Jaydev Unadkat,jaydev-unadkat,bought,false
+Delhi Capitals,Ashwin Hebbar,,bought,false
+Delhi Capitals,Vivek Shelar,,bought,false
+Delhi Capitals,Aryaman Singh,,bought,false
+Delhi Capitals,Sahil Parakh,sahil-parakh,bought,false
+Punjab Kings,Azmatullah Omarzai,azmatullah-omarzai,retained,false
+Punjab Kings,Ben Dwarshuis,ben-dwarshuis,retained,false
+Punjab Kings,Cooper Connolly,cooper-connolly,retained,false
+Punjab Kings,Hardik Pandya,hardik-pandya,traded,false
+Punjab Kings,Harnoor Pannu,,retained,false
+Punjab Kings,Harpreet Brar,harpreet-brar,retained,false
+Punjab Kings,Marcus Stoinis,marcus-stoinis,retained,false
+Punjab Kings,Musheer Khan,musheer-khan,retained,false
+Punjab Kings,Prabhsimran Singh,prabhsimran-singh,retained,false
+Punjab Kings,Priyansh Arya,priyansh-arya,retained,false
+Punjab Kings,Shashank Singh,shashank-singh,retained,false
+Punjab Kings,Shreyas Iyer,shreyas-iyer,retained,true
+Punjab Kings,Vishnu Vinod,vishnu-vinod,retained,false
+Punjab Kings,Vijaykumar Vyshak,vijaykumar-vyshak,retained,false
+Punjab Kings,Xavier Bartlett,xavier-bartlett,retained,false
+Punjab Kings,Yash Thakur,yash-thakur,retained,false
+Punjab Kings,Yuzvendra Chahal,yuzvendra-chahal,retained,false
+Punjab Kings,Gurnoor Brar,gurnoor-brar,traded,false
+Punjab Kings,Trent Boult,trent-boult,bought,false
+Punjab Kings,Akash Deep,akash-deep,bought,false
+Punjab Kings,Richard Gleeson,richard-gleeson,bought,false
+Punjab Kings,Nikhil Chaudhary,,bought,false
+Punjab Kings,Tejasvi Dahiya,tejasvi-dahiya,bought,false
+Punjab Kings,Kartik Chadha,,bought,false
+Punjab Kings,Aman Hakim Khan,aman-hakim-khan,bought,false
+Gujarat Titans,Anuj Rawat,anuj-rawat,retained,false
+Gujarat Titans,Ashok Sharma,ashok-sharma,retained,false
+Gujarat Titans,Glenn Phillips,glenn-phillips,retained,false
+Gujarat Titans,Harshal Patel,harshal-patel,traded,false
+Gujarat Titans,Jason Holder,jason-holder,retained,false
+Gujarat Titans,Jayant Yadav,jayant-yadav,retained,false
+Gujarat Titans,Jos Buttler,jos-buttler,retained,false
+Gujarat Titans,Kagiso Rabada,kagiso-rabada,retained,false
+Gujarat Titans,Kumar Kushagra,kumar-kushagra,retained,false
+Gujarat Titans,Manav Suthar,manav-suthar,retained,false
+Gujarat Titans,Mohammed Siraj,mohammed-siraj,retained,false
+Gujarat Titans,Arshad Khan,arshad-khan,retained,false
+Gujarat Titans,Nishant Sindhu,nishant-sindhu,retained,false
+Gujarat Titans,Prasidh Krishna,prasidh-krishna,retained,false
+Gujarat Titans,Ravisrinivasan Sai Kishore,ravisrinivasan-sai-kishore,retained,false
+Gujarat Titans,Rahul Tewatia,rahul-tewatia,retained,false
+Gujarat Titans,Rashid Khan,rashid-khan,retained,false
+Gujarat Titans,Sai Sudharsan,sai-sudharsan,retained,false
+Gujarat Titans,Shubman Gill,shubman-gill,retained,true
+Gujarat Titans,Tom Banton,tom-banton,retained,false
+Gujarat Titans,Washington Sundar,washington-sundar,retained,false
+Gujarat Titans,Suryansh Shedge,suryansh-shedge,traded,false
+Gujarat Titans,Anrich Nortje,anrich-nortje,bought,false
+Gujarat Titans,Yash Rathod,,bought,false
+Gujarat Titans,Md Kounain Quraishi,,bought,false
+Lucknow Super Giants,Abdul Samad,abdul-samad,retained,false
+Lucknow Super Giants,Aiden Markram,aiden-markram,retained,false
+Lucknow Super Giants,Akash Singh,akash-singh,retained,false
+Lucknow Super Giants,Akshat Raghuwanshi,akshat-raghuwanshi,retained,false
+Lucknow Super Giants,Arjun Tendulkar,arjun-tendulkar,retained,false
+Lucknow Super Giants,Arshin Kulkarni,arshin-kulkarni,retained,false
+Lucknow Super Giants,Ayush Badoni,ayush-badoni,retained,false
+Lucknow Super Giants,Digvesh Rathi,digvesh-rathi,retained,false
+Lucknow Super Giants,Josh Inglis,josh-inglis,retained,false
+Lucknow Super Giants,Kuldeep Yadav,kuldeep-yadav,traded,false
+Lucknow Super Giants,Mayank Yadav,mayank-yadav,retained,false
+Lucknow Super Giants,Mohsin Khan,mohsin-khan,retained,false
+Lucknow Super Giants,Mukul Choudhary,mukul-choudhary,retained,false
+Lucknow Super Giants,Nicholas Pooran,nicholas-pooran,retained,true
+Lucknow Super Giants,Prince Yadav,prince-yadav,retained,false
+Lucknow Super Giants,Sam Curran,sam-curran,traded,false
+Lucknow Super Giants,Shahbaz Ahmed,shahbaz-ahmed,retained,false
+Lucknow Super Giants,Siddharth Joon,,bought,false
+Lucknow Super Giants,Uday Saharan,,bought,false
+Lucknow Super Giants,Deepak Chahar,deepak-chahar,bought,false
+Lucknow Super Giants,Spencer Johnson,spencer-johnson,bought,false
+Lucknow Super Giants,Dushmantha Chameera,dushmantha-chameera,bought,false
+Lucknow Super Giants,Raj Limbani,,bought,false
+Lucknow Super Giants,Emanjot Singh Chahal,,bought,false
+Lucknow Super Giants,Rohan Rana,,bought,false
