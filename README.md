@@ -3,7 +3,7 @@
 
 Indian Premier League (IPL) cricket worked out from every ball since 2008: careers and seasons, batter against bowler, powerplay, middle and death overs, partnerships, grounds, toss, chases, league tables recomputed, what each player was worth in runs and in win chance, results with and without a player.
 
-Last update: **2027-01-01** · last match counted: **2026-05-31** · 52 tables · 54,397 rows · **CC BY 4.0** · from [cricketnightly.com](https://cricketnightly.com/open-data?utm_source=github)
+Last update: **2027-01-01** · last match counted: **2026-05-31** · 52 tables · 54,505 rows · **CC BY 4.0** · from [cricketnightly.com](https://cricketnightly.com/open-data?utm_source=github)
 
 ## Quick start
 
@@ -33,7 +33,7 @@ duels = load_dataset("nightlydata/ipl-cricket-analytics-open-data", "duels")
 | table | rows | what it holds |
 |---|---|---|
 | [`player-value`](data/player-value.csv) | 2,804 | Every player in every season: runs beyond an ordinary player on the same balls and win chance added, batting and bowling |
-| [`batting-pairs-value`](data/batting-pairs-value.csv) | 12 | Batting pairs by runs added beyond an ordinary pair, last three seasons |
+| [`batting-pairs-value`](data/batting-pairs-value.csv) | 120 | Batting pairs by runs added beyond an ordinary pair, last three seasons |
 | [`with-and-without`](data/with-and-without.csv) | 59 | Each side's wins with and without its players, last three seasons |
 | [`ground-factors`](data/ground-factors.csv) | 15 | Runs, sixes and wickets at each ground against an ordinary one (100), since 2022 |
 | [`toss-by-season`](data/toss-by-season.csv) | 19 | Toss choice and results by season |

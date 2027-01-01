@@ -1,4 +1,4 @@
-venue,venue_slug,city,matches,runs_factor,sixes_factor,wickets_factor,average_first_innings
+ground,venue_slug,city,matches,runs_factor,sixes_factor,wickets_factor,average_first_innings
 Himachal Pradesh Cricket Association Stadium,hpca-dharamsala,Dharamsala,9,110,119,103,205
 Brabourne Stadium,brabourne-mumbai,Mumbai,16,109,85,104,177
 Eden Gardens,eden-gardens-kolkata,Kolkata,28,107,112,100,190

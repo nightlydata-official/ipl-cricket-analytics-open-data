@@ -3,7 +3,7 @@
  "title": "IPL Cricket Analytics Open Data",
  "description": "Indian Premier League (IPL) cricket worked out from every ball since 2008: careers and seasons, batter against bowler, powerplay, middle and death overs, partnerships, grounds, toss, chases, league tables recomputed, what each player was worth in runs and in win chance, results with and without a player.",
  "version": "2027.01.01",
- "created": "2027-01-01T15:52:20.234Z",
+ "created": "2027-01-01T16:15:21.090Z",
  "homepage": "https://cricketnightly.com/open-data",
  "licenses": [
   {
@@ -37,7 +37,7 @@
   "open data"
  ],
  "point_in_time": {
-  "as_of_utc": "2027-01-01T15:52:20.234Z",
+  "as_of_utc": "2027-01-01T16:15:21.090Z",
   "data_as_of_utc": "2026-12-31T12:12:43.671Z",
   "last_match_date": "2026-05-31",
   "code_version": null,
@@ -208,8 +208,8 @@
    "schema": {
     "fields": [
      {
-      "name": "venue",
-      "description": "Venue",
+      "name": "ground",
+      "description": "Ground (latest name)",
       "type": "string"
      },
      {

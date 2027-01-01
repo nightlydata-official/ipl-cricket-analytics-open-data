@@ -52,7 +52,7 @@ Runs, sixes and wickets at each ground against an ordinary one (100), since 2022
 
 | column | type | meaning |
 |---|---|---|
-| `venue` | string | Venue |
+| `ground` | string | Ground (latest name) |
 | `venue_slug` | string | Address of the ground on cricketnightly.com/grounds/ |
 | `city` | string | City |
 | `matches` | integer | Matches |
